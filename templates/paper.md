@@ -29,9 +29,23 @@ Từ nào làm việc gì, nối với câu trước ra sao.
 
 --8<-- "SLUG.html"
 
-| Đoạn | Nhiệm vụ | Móc sang đoạn sau |
-|---|---|---|
-| [1 ↗](https://arxiv.org/html/IDvN#S1.p1.1) |  |  |
+<div class="cau" markdown>
+
+**[Đoạn 1 ↗](https://arxiv.org/html/IDvN#S1.p1.1)** Nhiệm vụ của đoạn <small>0 câu, 0 từ</small>
+{ .nhan #i1 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/IDvN#S1.p1.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>việc của câu 1</span></li>
+<li><b>2</b><span>việc của câu 2</span></li>
+</ul>
+
+Đoạn này hiệu quả nhờ đâu, câu nào làm việc nặng nhất.
+
+<small>**Nối sang đoạn sau:** ...</small>
+
+</div>
 
 ## Văn phong
 

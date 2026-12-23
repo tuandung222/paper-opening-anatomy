@@ -1,6 +1,6 @@
 # Giải phẫu abstract và introduction
 
-Trang này dạy **scientific writing** qua việc mổ xẻ **abstract** và **introduction** của 13 paper được giải tại ICLR, ICML, NeurIPS và CVPR 2025-2026. Câu hỏi duy nhất: **vì sao đọc chúng lại dễ theo dõi đến vậy?**
+Trang này phân tích cách viết **abstract** và **introduction** của 13 paper được giải tại ICLR, ICML, NeurIPS và CVPR 2025-2026. Câu hỏi duy nhất: **vì sao đọc chúng lại dễ theo dõi đến vậy?**
 
 ## Câu trả lời ngắn
 
@@ -46,10 +46,10 @@ Không phải vì câu ngắn. Trung bình mỗi câu trong intro của 13 bài 
 
 ## Quy ước
 
-- **A3** là câu thứ 3 của abstract. **I2.5** là câu thứ 5, đoạn thứ 2 của introduction. Trong trang từng paper, số đoạn của introduction là link mở đúng đoạn đó trên arXiv.
+- **A3** là câu thứ 3 của abstract. **I2.5** là câu thứ 5, đoạn thứ 2 của introduction. Trong trang từng paper, nút **Mở bản gốc tại đây** hiện đúng đoạn đó của introduction.
 - Biểu đồ nhịp câu: mỗi cột là một câu, cột càng cao câu càng dài, số bên dưới là số đoạn. <span class="key key-short"></span> ≤12 từ, <span class="key key-mid"></span> 13-34 từ, <span class="key key-long"></span> ≥35 từ.
 - **Abstract được trích nguyên văn**, vì arXiv phát hành phần mô tả bài báo, gồm cả abstract, theo [CC0](https://info.arxiv.org/help/license/index.html). Chỗ ==tô vàng== là cụm đáng học.
-- **Introduction không được chép lại**, vì vẫn thuộc bản quyền tác giả. Hãy bấm số đoạn để đọc bản gốc song song.
+- **Introduction không được chép vào đây**, vì vẫn thuộc bản quyền tác giả. Bản gốc hiện ra khi bấm nút là do arXiv phục vụ, và chỉ tải khi bạn bấm.
 - Các khung *Mẫu*, câu điền thử và bài tập là do trang này tự viết, trừ khi có ghi nguồn.
 
 ## Giới hạn

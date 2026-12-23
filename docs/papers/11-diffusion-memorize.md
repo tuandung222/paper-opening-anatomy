@@ -120,16 +120,139 @@ Hai loại căn cứ, hai vế song song: *by numerical experiments* và *by a t
 
 --8<-- "11-diffusion-memorize.html"
 
-Bấm số đoạn để mở đúng đoạn đó trên arXiv, rồi đọc song song với phần phân tích.
+Bấm **Mở bản gốc tại đây** để đọc nguyên văn đoạn đó, tải trực tiếp từ arXiv. Đọc bản gốc trước, rồi mới đọc phần mổ xẻ. Số ở đầu mỗi dòng là số câu trong đoạn.
 
-| Đoạn | Nhiệm vụ | Móc sang đoạn sau |
-|---|---|---|
-| [1 ↗](https://arxiv.org/html/2505.17638v2#S1.p1.1) | Diffusion là gì, hoạt động ra sao | Hiểu được sự khái quát là vấn đề trung tâm |
-| [2 ↗](https://arxiv.org/html/2505.17638v2#S1.p2.1) | Câu đố, các lời giải thích có sẵn, vì sao chưa đủ | Cơ chế nằm ở chỗ khác |
-| [3 ↗](https://arxiv.org/html/2505.17638v2#S1.SS0.SSS0.Px1.p1.1) | Bức tranh lý thuyết đầy đủ, bám hình 1 | Dựa trên những gì? |
-| [4 ↗](https://arxiv.org/html/2505.17638v2#S1.SS0.SSS0.Px1.p2.1) | Các đóng góp và cách chúng ghép lại | Người khác đã làm gì? |
-| [5-8 ↗](https://arxiv.org/html/2505.17638v2#S1.I1.i1.p1.1) | Công trình liên quan | Cần ký hiệu |
-| [9-14 ↗](https://arxiv.org/html/2505.17638v2#S1.SS0.SSS0.Px3.p1.1) | Thiết lập toán học, quay lại câu hỏi ở câu cuối | Hết intro |
+<div class="cau" markdown>
+
+**[Đoạn 1 ↗](https://arxiv.org/html/2505.17638v2#S1.p1.1)** Diffusion là gì, hoạt động ra sao <small>4 câu, 121 từ</small>
+{ .nhan #i1 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2505.17638v2#S1.p1.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>thành tựu</span></li>
+<li><b>2</b><span>cách hoạt động, hai giai đoạn</span></li>
+<li><b>3</b><span>giai đoạn ngược là gì</span></li>
+<li><b>4</b><span>một biến thể khác</span></li>
+</ul>
+
+Đoạn nền cho người ngoài ngành. Nó chưa hé ra vấn đề nào nên hơi tĩnh; các bài khác thường để lộ vấn đề ngay cuối đoạn 1.
+
+<small>**Nối sang đoạn sau:** Hiểu được sự khái quát là vấn đề trung tâm</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 2 ↗](https://arxiv.org/html/2505.17638v2#S1.p2.1)** Câu đố, các lời giải thích có sẵn, vì sao chưa đủ <small>8 câu, 215 từ</small>
+{ .nhan #i2 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2505.17638v2#S1.p2.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>vấn đề trung tâm</span></li>
+<li><b>2</b><span>về lý thuyết thì mô hình phải học thuộc</span></li>
+<li><b>3</b><span>thực tế chỉ học thuộc khi ít dữ liệu</span></li>
+<li><b>4</b><span>hiểu được sự chuyển đổi này là thách thức</span></li>
+<li><b>5</b><span>các lời giải thích đã có</span></li>
+<li><b>6</b><span><em>However</em>: chưa đủ</span></li>
+<li><b>7</b><span>nên nguyên nhân chính ở chỗ khác</span></li>
+<li><b>8</b><span>luận điểm của bài</span></li>
+</ul>
+
+Đoạn hay nhất của intro này. Câu 2 và 3 tạo câu đố bằng cách đặt lý thuyết cạnh thực tế. Câu 7 ngắn (15 từ) dọn chỗ cho câu 8 dài (45 từ).
+
+<span class="mau">Khung đoạn</span> In theory, [X] should [bad outcome]. In practice, this happens only when [condition]. Known explanations include [A] and [B]. However, [effect] persists even without them. This suggests that the main cause lies elsewhere. We show that [cause].
+{ .dongmau }
+
+<small>**Nối sang đoạn sau:** Cơ chế nằm ở chỗ khác</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 3 ↗](https://arxiv.org/html/2505.17638v2#S1.SS0.SSS0.Px1.p1.1)** Bức tranh lý thuyết đầy đủ, bám hình 1 <small>11 câu, 407 từ</small>
+{ .nhan #i3 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2505.17638v2#S1.SS0.SSS0.Px1.p1.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>nghiên cứu điều gì</span></li>
+<li><b>2</b><span>trỏ hình 1</span></li>
+<li><b>3</b><span>hai tham số, ba chế độ</span></li>
+<li><b>4-5</b><span>chế độ một</span></li>
+<li><b>6-7</b><span>chế độ hai: hai mốc và khoảng ở giữa</span></li>
+<li><b>8</b><span>ý nghĩa</span></li>
+<li><b>9-11</b><span>cơ chế bên dưới</span></li>
+</ul>
+
+Có trật tự, nhưng 11 câu dài liên tiếp. Không câu nào dưới 20 từ. Nên tách thành ba đoạn: bức tranh, ý nghĩa, cơ chế.
+
+<small>**Nối sang đoạn sau:** Dựa trên những gì?</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 4 ↗](https://arxiv.org/html/2505.17638v2#S1.SS0.SSS0.Px1.p2.1)** Các đóng góp và cách chúng ghép lại <small>8 câu, 199 từ</small>
+{ .nhan #i4 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2505.17638v2#S1.SS0.SSS0.Px1.p2.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>dựa trên những công trình nào</span></li>
+<li><b>2-4</b><span>phần thí nghiệm</span></li>
+<li><b>5-8</b><span>phần lý thuyết</span></li>
+</ul>
+
+Cả hai nửa thí nghiệm và lý thuyết đều quay về hình 1 (câu 3 và câu 8), nên người đọc biết chúng khớp nhau.
+
+<small>**Nối sang đoạn sau:** Người khác đã làm gì?</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 5-8 ↗](https://arxiv.org/html/2505.17638v2#S1.I1.i1.p1.1)** Công trình liên quan <small>13 câu, 356 từ</small>
+{ .nhan #i5 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2505.17638v2#S1.I1.i1.p1.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>Đoạn 5</b><span>học thuộc trong thực tế</span></li>
+<li><b>Đoạn 6</b><span>lý thuyết về học thuộc</span></li>
+<li><b>Đoạn 7</b><span>các nguồn điều chuẩn khác</span></li>
+<li><b>Đoạn 8</b><span>thiên lệch phổ</span></li>
+</ul>
+
+Mỗi đoạn một nhóm công trình. Ba trong bốn đoạn (5, 6, 8) kết bằng mối liên hệ với bài này, đúng cách viết related work.
+
+<span class="mau">Khung đoạn</span> A series of studies has examined [topic], showing [finding]. In particular, [closest work] [does what]. Our work extends this by [difference].
+{ .dongmau }
+
+<small>**Nối sang đoạn sau:** Cần ký hiệu</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 9-14 ↗](https://arxiv.org/html/2505.17638v2#S1.SS0.SSS0.Px3.p1.1)** Thiết lập toán học, quay lại câu hỏi ở câu cuối <small>16 câu, 351 từ</small>
+{ .nhan #i9 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2505.17638v2#S1.SS0.SSS0.Px3.p1.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>Đoạn 9</b><span>quá trình thuận</span></li>
+<li><b>Đoạn 10</b><span>đảo ngược thời gian</span></li>
+<li><b>Đoạn 11</b><span>cách học score</span></li>
+<li><b>Đoạn 12</b><span>dùng dữ liệu hữu hạn</span></li>
+<li><b>Đoạn 13</b><span>cực tiểu là gì</span></li>
+<li><b>Đoạn 14</b><span>quay lại câu hỏi trung tâm</span></li>
+</ul>
+
+Phần này là thiết lập toán, không phải intro theo nghĩa thường. Đoạn 14 đáng chú ý vì nó buộc công thức vào lại câu hỏi ở đoạn 2.
+
+</div>
 
 ## Văn phong
 

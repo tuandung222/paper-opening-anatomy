@@ -107,16 +107,137 @@ Ba câu đi từ rộng đến hẹp: hướng nghiên cứu, rồi *For instanc
 
 --8<-- "01-safety-alignment.html"
 
-Bấm số đoạn để mở đúng đoạn đó trên arXiv, rồi đọc song song với phần phân tích.
+Bấm **Mở bản gốc tại đây** để đọc nguyên văn đoạn đó, tải trực tiếp từ arXiv. Đọc bản gốc trước, rồi mới đọc phần mổ xẻ. Số ở đầu mỗi dòng là số câu trong đoạn.
 
-| Đoạn | Nhiệm vụ | Móc sang đoạn sau |
-|---|---|---|
-| [1 ↗](https://arxiv.org/html/2406.05946v1#S1.p1.1) | Alignment quan trọng nhưng dễ vỡ | Câu cuối nói cần hiểu *vì sao* nó dễ vỡ, nên đoạn 2 buộc phải trả lời |
-| [2 ↗](https://arxiv.org/html/2406.05946v1#S1.p2.1) | Trả lời: chỉ sâu vài token. Ví dụ, đặt tên, nêu khái niệm đối lập | Câu cuối báo trước có ba đóng góp |
-| [3 ↗](https://arxiv.org/html/2406.05946v1#S1.p3.1) | Đóng góp 1: chứng minh vấn đề có thật | Đoạn sau mở bằng *Second* |
-| [4 ↗](https://arxiv.org/html/2406.05946v1#S1.p4.1) | Đóng góp 2: làm alignment sâu hơn | Đoạn sau mở bằng *Third* |
-| [5 ↗](https://arxiv.org/html/2406.05946v1#S1.p5.1) | Đóng góp 3: bảo vệ các token đầu | Đoạn sau mở bằng *Overall* |
-| [6 ↗](https://arxiv.org/html/2406.05946v1#S1.p6.1) | Gói lại quanh cặp nông/sâu | Khép bài |
+<div class="cau" markdown>
+
+**[Đoạn 1 ↗](https://arxiv.org/html/2406.05946v1#S1.p1.1)** Alignment quan trọng nhưng dễ vỡ <small>5 câu, 146 từ</small>
+{ .nhan #i1 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2406.05946v1#S1.p1.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>alignment là gì, gồm những kỹ thuật nào</span></li>
+<li><b>2</b><span>nó nhằm mục đích gì</span></li>
+<li><b>3</b><span><em>However</em>: nó có lỗ hổng</span></li>
+<li><b>4</b><span>ba kiểu tấn công làm ví dụ</span></li>
+<li><b>5</b><span>vì vậy phải hiểu <em>vì sao</em> nó dễ vỡ</span></li>
+</ul>
+
+Câu 3 ngắn nhất đoạn (12 từ) và là chỗ đổi hướng. Câu 5 không kết chung chung kiểu "cần nghiên cứu thêm", mà nêu đúng hai việc: hiểu nguyên nhân và tìm cách sửa. Cả bài làm đúng hai việc đó.
+
+<span class="mau">Khung đoạn</span> [X] relies heavily on [Y]. [Y] aims to [goal]. However, recent studies find that [Y] suffers from [weakness]. For example, [case 1], [case 2], or [case 3]. Given the role of [Y], we need to understand why this happens.
+{ .dongmau }
+
+<small>**Nối sang đoạn sau:** Câu cuối nói cần hiểu *vì sao* nó dễ vỡ, nên đoạn 2 buộc phải trả lời</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 2 ↗](https://arxiv.org/html/2406.05946v1#S1.p2.1)** Trả lời: chỉ sâu vài token. Ví dụ, đặt tên, nêu khái niệm đối lập <small>7 câu, 161 từ</small>
+{ .nhan #i2 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2406.05946v1#S1.p2.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>luận điểm, kèm <em>i.e.</em> để nói lại cho rõ</span></li>
+<li><b>2</b><span>hệ quả của nó</span></li>
+<li><b>3</b><span>một tình huống cụ thể</span></li>
+<li><b>4</b><span>điều xảy ra trong tình huống đó</span></li>
+<li><b>5</b><span>đặt tên cho vấn đề</span></li>
+<li><b>6</b><span>đặt tên cho mặt đối lập</span></li>
+<li><b>7</b><span>báo trước ba đóng góp</span></li>
+</ul>
+
+Đoạn mẫu mực để giới thiệu một khái niệm mới: nói ý, cho ví dụ, rồi mới đặt tên. Đến câu 5 thì người đọc đã hiểu, cái tên chỉ còn là nhãn dán.
+
+<span class="mau">Khung đoạn</span> We examine one underlying problem: [idea], i.e., [plain restatement]. Consequently, [effect]. For example, consider [small scenario]. In this case, [what happens]. We refer to this as [name]. We call the opposite case [opposite name].
+{ .dongmau }
+
+<small>**Nối sang đoạn sau:** Câu cuối báo trước có ba đóng góp</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 3 ↗](https://arxiv.org/html/2406.05946v1#S1.p3.1)** Đóng góp 1: chứng minh vấn đề có thật <small>7 câu, 185 từ</small>
+{ .nhan #i3 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2406.05946v1#S1.p3.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span><em>First</em>: làm gì</span></li>
+<li><b>2</b><span>phát hiện chính</span></li>
+<li><b>3</b><span>một phần nguyên nhân</span></li>
+<li><b>4</b><span>ví dụ gây bất ngờ</span></li>
+<li><b>5</b><span>giải thích được những kiểu tấn công nào</span></li>
+<li><b>6</b><span><em>Moreover</em>: cả tấn công bằng fine-tune</span></li>
+<li><b>7</b><span>điều đó nghĩa là gì</span></li>
+</ul>
+
+Bằng chứng mạnh nhất (câu 4) là một thao tác rất nhỏ: chỉ cần viết sẵn vài chữ đầu của câu trả lời. Ví dụ càng nhỏ, kết luận càng thuyết phục.
+
+<small>**Nối sang đoạn sau:** Đoạn sau mở bằng *Second*</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 4 ↗](https://arxiv.org/html/2406.05946v1#S1.p4.1)** Đóng góp 2: làm alignment sâu hơn <small>4 câu, 92 từ</small>
+{ .nhan #i4 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2406.05946v1#S1.p4.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span><em>Second</em>: quan điểm</span></li>
+<li><b>2</b><span>phương pháp để kiểm chứng quan điểm</span></li>
+<li><b>3</b><span>cách làm và điều quan sát được</span></li>
+<li><b>4</b><span>lợi ích thực tế</span></li>
+</ul>
+
+Quan điểm trước, phương pháp sau, nối bằng *To support this idea*. Phương pháp có lý do để tồn tại, không phải tự nhiên xuất hiện.
+
+<span class="mau">Khung đoạn</span> Second, we argue that [position]. To support this idea, we introduce [method]. By [doing X], we show that [observation]. Importantly, this leads to [practical benefit].
+{ .dongmau }
+
+<small>**Nối sang đoạn sau:** Đoạn sau mở bằng *Third*</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 5 ↗](https://arxiv.org/html/2406.05946v1#S1.p5.1)** Đóng góp 3: bảo vệ các token đầu <small>2 câu, 54 từ</small>
+{ .nhan #i5 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2406.05946v1#S1.p5.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span><em>Third</em>: phương pháp thứ hai và tác dụng</span></li>
+<li><b>2</b><span>kết quả này có hai ý nghĩa</span></li>
+</ul>
+
+Đoạn ngắn nhất trong ba đóng góp. Câu 2 nối nó về luận điểm chung, nên không thành một mẩu rời.
+
+<small>**Nối sang đoạn sau:** Đoạn sau mở bằng *Overall*</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 6 ↗](https://arxiv.org/html/2406.05946v1#S1.p6.1)** Gói lại quanh cặp nông/sâu <small>2 câu, 58 từ</small>
+{ .nhan #i6 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2406.05946v1#S1.p6.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>gói cả ba đóng góp vào một câu</span></li>
+<li><b>2</b><span>lời kêu gọi, gần trùng tiêu đề</span></li>
+</ul>
+
+Ba động từ trong câu 1 (*pitches, demonstrates, provides*) ứng với ba đóng góp. Câu cuối gần như lặp lại tiêu đề, nên người đọc dễ nhớ bài.
+
+</div>
 
 ## Văn phong
 

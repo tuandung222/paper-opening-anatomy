@@ -112,15 +112,117 @@ Từ mô hình đồ chơi bước ra LLM thật. Câu này dùng *confirmed* �
 
 --8<-- "12-superposition.html"
 
-Bấm số đoạn để mở đúng đoạn đó trên arXiv, rồi đọc song song với phần phân tích.
+Bấm **Mở bản gốc tại đây** để đọc nguyên văn đoạn đó, tải trực tiếp từ arXiv. Đọc bản gốc trước, rồi mới đọc phần mổ xẻ. Số ở đầu mỗi dòng là số câu trong đoạn.
 
-| Đoạn | Nhiệm vụ | Móc sang đoạn sau |
-|---|---|---|
-| [1 ↗](https://arxiv.org/html/2505.10465v4#S1.p1.1) | Quy luật tỷ lệ và tầm quan trọng của nó | Vì sao một quy luật đơn giản lại xuất hiện? |
-| [2 ↗](https://arxiv.org/html/2505.10465v4#S1.p2.1) | Các lời giải thích đã có và điểm yếu chung | Chúng có hợp với LLM không? |
-| [3 ↗](https://arxiv.org/html/2505.10465v4#S1.p3.1) | Điều bị bỏ qua: chỗ chứa có hạn. Kết bằng câu hỏi đóng khung | Câu hỏi hiện ra riêng một khối |
-| [4 ↗](https://arxiv.org/html/2505.10465v4#S1.p5.1) | Mô hình đồ chơi, trường hợp yếu, trường hợp mạnh, LLM thật | Khung kết quả chính |
-| [5 ↗](https://arxiv.org/html/2505.10465v4#S1.p7.1) | Bố cục | Hết intro |
+<div class="cau" markdown>
+
+**[Đoạn 1 ↗](https://arxiv.org/html/2505.10465v4#S1.p1.1)** Quy luật tỷ lệ và tầm quan trọng của nó <small>4 câu, 115 từ</small>
+{ .nhan #i1 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2505.10465v4#S1.p1.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>mô hình lớn hơn thì tốt hơn</span></li>
+<li><b>2</b><span>đúng ở nhiều việc</span></li>
+<li><b>3</b><span>gọi đó là quy luật tỷ lệ</span></li>
+<li><b>4</b><span>nó dẫn đường, và đặt ra câu hỏi vì sao</span></li>
+</ul>
+
+Hiện tượng trước, tên sau. Câu 4 dùng *not only... but also* để chuyển từ ích lợi sang câu hỏi.
+
+<span class="mau">Khung đoạn</span> [Success] has been driven by the observation that [pattern]. This holds across [A], [B], and [C]. Known as [name], this pattern has not only shaped [practice] but also raised the question of why it emerges.
+{ .dongmau }
+
+<small>**Nối sang đoạn sau:** Vì sao một quy luật đơn giản lại xuất hiện?</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 2 ↗](https://arxiv.org/html/2505.10465v4#S1.p2.1)** Các lời giải thích đã có và điểm yếu chung <small>5 câu, 121 từ</small>
+{ .nhan #i2 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2505.10465v4#S1.p2.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>quan trọng mà chưa rõ nguồn gốc</span></li>
+<li><b>2</b><span>các lời giải thích đã có</span></li>
+<li><b>3</b><span>chúng cần giả định gì</span></li>
+<li><b>4</b><span>nên kết quả phụ thuộc vào dữ liệu</span></li>
+<li><b>5</b><span><em>Moreover</em>: chưa rõ có đúng với LLM thật không</span></li>
+</ul>
+
+Không bác bỏ lời giải thích nào. Chỉ nêu *điều kiện* để chúng đúng, rồi nói mối liên hệ với LLM thật còn phải kiểm tra thêm.
+
+<span class="mau">Khung đoạn</span> Various explanations have been proposed, including [A] and [B]. Many of them predict [X], provided that [assumption]. It remains unclear whether this holds for [real system].
+{ .dongmau }
+
+<small>**Nối sang đoạn sau:** Chúng có hợp với LLM không?</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 3 ↗](https://arxiv.org/html/2505.10465v4#S1.p3.1)** Điều bị bỏ qua: chỗ chứa có hạn. Kết bằng câu hỏi đóng khung <small>6 câu, 191 từ</small>
+{ .nhan #i3 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2505.10465v4#S1.p3.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>điều bị bỏ qua: cách biểu diễn</span></li>
+<li><b>2</b><span>LLM phải làm gì với token</span></li>
+<li><b>3</b><span>phần nào của mạng lo việc biểu diễn</span></li>
+<li><b>4</b><span>chỗ chứa có hạn, kèm con số</span></li>
+<li><b>5</b><span>các bài trước ngầm giả định chồng chập yếu</span></li>
+<li><b>6</b><span>dẫn vào câu hỏi đóng khung</span></li>
+</ul>
+
+Câu 4 làm ý trừu tượng thành cụ thể bằng hai con số. Nhưng câu 4 và 5 dài 43 và 45 từ, đúng chỗ cần dễ đọc nhất.
+
+<small>**Nối sang đoạn sau:** Câu hỏi hiện ra riêng một khối</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 4 ↗](https://arxiv.org/html/2505.10465v4#S1.p5.1)** Mô hình đồ chơi, trường hợp yếu, trường hợp mạnh, LLM thật <small>10 câu, 194 từ</small>
+{ .nhan #i4 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2505.10465v4#S1.p5.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1-3</b><span>mô hình đồ chơi</span></li>
+<li><b>4-5</b><span>yếu nghĩa là gì, hình 1a</span></li>
+<li><b>6</b><span>kết quả khi yếu</span></li>
+<li><b>7</b><span>mạnh nghĩa là gì, hình 1c</span></li>
+<li><b>8</b><span>kết quả khi mạnh</span></li>
+<li><b>9</b><span>LLM thật cũng vậy, 10 từ</span></li>
+<li><b>10</b><span>dẫn vào khung đóng góp</span></li>
+</ul>
+
+Hai trường hợp đi cùng một thứ tự: định nghĩa, hình, kết quả. Hiểu cách đọc trường hợp đầu là tự đọc được trường hợp sau.
+
+<span class="mau">Khung đoạn</span> [Weak case] means that [definition] (Figure 1a). In this case, [result]. By contrast, [strong case] [definition] (Figure 1c). In this regime, [result]. Remarkably, [real systems] behave like the second case.
+{ .dongmau }
+
+<small>**Nối sang đoạn sau:** Khung kết quả chính</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 5 ↗](https://arxiv.org/html/2505.10465v4#S1.p7.1)** Bố cục <small>5 câu, 60 từ</small>
+{ .nhan #i5 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2505.10465v4#S1.p7.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1-5</b><span>từng mục nói gì</span></li>
+</ul>
+
+Bố cục chuẩn thì không cần đoạn này.
+
+</div>
 
 ## Văn phong
 

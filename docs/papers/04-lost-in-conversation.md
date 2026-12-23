@@ -112,18 +112,162 @@ Ba động từ tả hành vi như tả người: đoán vội, chốt vội, r�
 
 --8<-- "04-lost-in-conversation.html"
 
-Bấm số đoạn để mở đúng đoạn đó trên arXiv, rồi đọc song song với phần phân tích.
+Bấm **Mở bản gốc tại đây** để đọc nguyên văn đoạn đó, tải trực tiếp từ arXiv. Đọc bản gốc trước, rồi mới đọc phần mổ xẻ. Số ở đầu mỗi dòng là số câu trong đoạn.
 
-| Đoạn | Nhiệm vụ | Móc sang đoạn sau |
-|---|---|---|
-| [1 ↗](https://arxiv.org/html/2505.06120v1#S1.p1.1) | LLM dùng để trò chuyện, người dùng hay nói thiếu, nhưng benchmark lại giả định nói đủ | Câu cuối là khoảng trống |
-| [2 ↗](https://arxiv.org/html/2505.06120v1#S1.p2.1) | Benchmark nhiều lượt đã có, nhưng các lượt tách rời nhau | Chặn câu hỏi "đã có người làm rồi mà?" |
-| [3 ↗](https://arxiv.org/html/2505.06120v1#S1.p3.1) | Cách làm: chia yêu cầu thành mảnh, mỗi lượt lộ một mảnh | Đã có công cụ |
-| [4 ↗](https://arxiv.org/html/2505.06120v1#S1.p4.1) | Kết quả: từ 90% xuống 65%, ở mọi mô hình | Giảm vì đâu? |
-| [5 ↗](https://arxiv.org/html/2505.06120v1#S1.p5.1) | Tách thành năng lực và độ ổn định, đặt tên hiện tượng | Vì sao xảy ra? |
-| [6 ↗](https://arxiv.org/html/2505.06120v1#S1.p6.1) | Bốn nguyên nhân trong một câu | Có quan trọng không? |
-| [7 ↗](https://arxiv.org/html/2505.06120v1#S1.p7.1) | Ý nghĩa với người dùng thật | Chuyển sang bố cục |
-| [8 ↗](https://arxiv.org/html/2505.06120v1#S1.p8.1) | Giới thiệu các mục | Hết intro |
+<div class="cau" markdown>
+
+**[Đoạn 1 ↗](https://arxiv.org/html/2505.06120v1#S1.p1.1)** LLM dùng để trò chuyện, người dùng hay nói thiếu, nhưng benchmark lại giả định nói đủ <small>4 câu, 96 từ</small>
+{ .nhan #i1 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2505.06120v1#S1.p1.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>LLM là giao diện trò chuyện</span></li>
+<li><b>2</b><span>giúp được cả người chưa biết rõ mình cần gì</span></li>
+<li><b>3</b><span>họ thường bắt đầu bằng yêu cầu còn thiếu</span></li>
+<li><b>4</b><span><em>Though</em>: thực tế như vậy, nhưng đánh giá lại dùng yêu cầu đầy đủ</span></li>
+</ul>
+
+Đi từ cái ai cũng thấy (câu 1-3) tới sự lệch nhau (câu 4). Khoảng trống không được tuyên bố, nó tự hiện ra.
+
+<span class="mau">Khung đoạn</span> [X] is used for [real use]. In practice, users often [messy behavior]. Though this is common, [X] is typically evaluated in [clean setting].
+{ .dongmau }
+
+<small>**Nối sang đoạn sau:** Câu cuối là khoảng trống</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 2 ↗](https://arxiv.org/html/2505.06120v1#S1.p2.1)** Benchmark nhiều lượt đã có, nhưng các lượt tách rời nhau <small>2 câu, 72 từ</small>
+{ .nhan #i2 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2505.06120v1#S1.p2.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>đã có người đánh giá nhiều lượt, nhưng các lượt tách rời nhau</span></li>
+<li><b>2</b><span>vì sao như thế là chưa đủ</span></li>
+</ul>
+
+Đoạn trả lời câu "đã có người làm rồi mà?". Tác giả thừa nhận công trình trước, đặt tên cho điểm chung của chúng (*episodic*), rồi nói điểm đó bỏ sót gì. Tiếc là câu 1 dài tới 56 từ.
+
+<span class="mau">Khung đoạn</span> A growing body of work studies [X]. However, most of it treats [X] as [simplification]. This misses [what matters in practice].
+{ .dongmau }
+
+<small>**Nối sang đoạn sau:** Chặn câu hỏi "đã có người làm rồi mà?"</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 3 ↗](https://arxiv.org/html/2505.06120v1#S1.p3.1)** Cách làm: chia yêu cầu thành mảnh, mỗi lượt lộ một mảnh <small>3 câu, 88 từ</small>
+{ .nhan #i3 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2505.06120v1#S1.p3.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>lấp khoảng trống bằng công cụ gì</span></li>
+<li><b>2</b><span>bước một: chia nhỏ yêu cầu</span></li>
+<li><b>3</b><span>bước hai: mỗi lượt chỉ lộ một mảnh</span></li>
+</ul>
+
+Mỗi thuật ngữ mới có định nghĩa ngay trong câu. Đọc xong đoạn này là hình dung được thí nghiệm, chưa cần tới mục 3.
+
+<small>**Nối sang đoạn sau:** Đã có công cụ</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 4 ↗](https://arxiv.org/html/2505.06120v1#S1.p4.1)** Kết quả: từ 90% xuống 65%, ở mọi mô hình <small>2 câu, 69 từ</small>
+{ .nhan #i4 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2505.06120v1#S1.p4.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>con số chính, có mốc so sánh</span></li>
+<li><b>2</b><span><em>Notably</em>: đúng cả khi chỉ có hai lượt, ở mọi mô hình</span></li>
+</ul>
+
+Câu 1 cho mức độ, câu 2 cho độ phủ. Hai câu trả lời hai nghi ngờ khác nhau: có nhiều không, và có phải chỉ vài mô hình không.
+
+<span class="mau">Khung đoạn</span> [Systems] in [setting] achieve [number], a [difference] drop from [baseline]. Notably, this holds even in [mild case], and across all [systems] we test.
+{ .dongmau }
+
+<small>**Nối sang đoạn sau:** Giảm vì đâu?</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 5 ↗](https://arxiv.org/html/2505.06120v1#S1.p5.1)** Tách thành năng lực và độ ổn định, đặt tên hiện tượng <small>4 câu, 80 từ</small>
+{ .nhan #i5 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2505.06120v1#S1.p5.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>tách mức giảm thành hai phần</span></li>
+<li><b>2</b><span>ở một lượt, hai phần đi cùng nhau</span></li>
+<li><b>3</b><span>ở nhiều lượt thì không</span></li>
+<li><b>4</b><span>đặt tên hiện tượng và giải nghĩa</span></li>
+</ul>
+
+Câu 2 dựng một quy luật, câu 3 phá nó. Nhờ có câu 2, người đọc mới thấy câu 3 là lạ.
+
+<small>**Nối sang đoạn sau:** Vì sao xảy ra?</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 6 ↗](https://arxiv.org/html/2505.06120v1#S1.p6.1)** Bốn nguyên nhân trong một câu <small>1 câu, 46 từ</small>
+{ .nhan #i6 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2505.06120v1#S1.p6.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>bốn cách giải thích, đánh số trong một câu</span></li>
+</ul>
+
+46 từ nhưng vẫn đọc được nhờ (1)-(4) và bốn cụm cùng khuôn động từ.
+
+<small>**Nối sang đoạn sau:** Có quan trọng không?</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 7 ↗](https://arxiv.org/html/2505.06120v1#S1.p7.1)** Ý nghĩa với người dùng thật <small>2 câu, 55 từ</small>
+{ .nhan #i7 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2505.06120v1#S1.p7.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>khoảng cách giữa cách dùng và cách đánh giá</span></li>
+<li><b>2</b><span>hậu quả với người dùng mới</span></li>
+</ul>
+
+Quay lại đúng người dùng ở đoạn 1. Vòng tròn khép lại trước khi vào phần bố cục.
+
+<small>**Nối sang đoạn sau:** Chuyển sang bố cục</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 8 ↗](https://arxiv.org/html/2505.06120v1#S1.p8.1)** Giới thiệu các mục <small>6 câu, 141 từ</small>
+{ .nhan #i8 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2505.06120v1#S1.p8.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1-5</b><span>từng mục nói gì</span></li>
+<li><b>6</b><span>lời kêu gọi</span></li>
+</ul>
+
+Phần dễ bỏ nhất. Câu 6 có ý hay nhưng bị chôn sau năm câu mục lục.
+
+</div>
 
 ## Văn phong
 

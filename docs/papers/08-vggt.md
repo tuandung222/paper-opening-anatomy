@@ -76,17 +76,157 @@ Bốn bài toán liệt kê thẳng, không tính từ. Khi kết quả đã m�
 
 --8<-- "08-vggt.html"
 
-Bấm số đoạn để mở đúng đoạn đó trên arXiv, rồi đọc song song với phần phân tích.
+Bấm **Mở bản gốc tại đây** để đọc nguyên văn đoạn đó, tải trực tiếp từ arXiv. Đọc bản gốc trước, rồi mới đọc phần mổ xẻ. Số ở đầu mỗi dòng là số câu trong đoạn.
 
-| Đoạn | Nhiệm vụ | Móc sang đoạn sau |
-|---|---|---|
-| [1 ↗](https://arxiv.org/html/2503.11651v1#S1.p1.1) | Bài toán trong một câu, rồi lịch sử: hình học trước, học máy lấn dần | Câu cuối: hình học vẫn còn đó và tốn kém |
-| [2 ↗](https://arxiv.org/html/2503.11651v1#S1.p2.1) | Câu hỏi: bỏ hẳn hình học được chưa? Những bước đầu và giới hạn của chúng | Đi tiếp bước nữa |
-| [3 ↗](https://arxiv.org/html/2503.11651v1#S1.p3.1) | VGGT làm được gì, nhanh ra sao, khác gì | Chắc phải thiết kế đặc biệt? |
-| [4 ↗](https://arxiv.org/html/2503.11651v1#S1.p4.1) | Không: transformer gần như tiêu chuẩn, cộng nhiều dữ liệu | Có ai làm giống vậy chưa? |
-| [5 ↗](https://arxiv.org/html/2503.11651v1#S1.p5.1) | So với mô hình 3D lớn khác: họ làm một việc, đây làm tất cả | Tổng kết |
-| [6 ↗](https://arxiv.org/html/2503.11651v1#S1.p6.1) | Ba đóng góp, viết liền trong một đoạn | Công bố mã nguồn |
-| [7 ↗](https://arxiv.org/html/2503.11651v1#S1.p7.1) | Mã nguồn, kỳ vọng | Khép bài |
+<div class="cau" markdown>
+
+**[Đoạn 1 ↗](https://arxiv.org/html/2503.11651v1#S1.p1.1)** Bài toán trong một câu, rồi lịch sử: hình học trước, học máy lấn dần <small>5 câu, 109 từ</small>
+{ .nhan #i1 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2503.11651v1#S1.p1.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>bài toán, trong một câu</span></li>
+<li><b>2</b><span>cách truyền thống</span></li>
+<li><b>3</b><span>học máy giúp được phần nào</span></li>
+<li><b>4</b><span>hai bên ngày càng gắn chặt</span></li>
+<li><b>5</b><span><em>Even so</em>: vẫn phức tạp và tốn kém</span></li>
+</ul>
+
+Lịch sử cả lĩnh vực trong bốn câu. Bí quyết là mỗi câu một mốc, và các mốc cùng chạy về một phía.
+
+<span class="mau">Khung đoạn</span> We consider the problem of [task]. Traditionally, [approach A]. [Approach B] has helped with [part]. The two have grown closer: [example]. Even so, [A] still [cost].
+{ .dongmau }
+
+<small>**Nối sang đoạn sau:** Câu cuối: hình học vẫn còn đó và tốn kém</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 2 ↗](https://arxiv.org/html/2503.11651v1#S1.p2.1)** Câu hỏi: bỏ hẳn hình học được chưa? Những bước đầu và giới hạn của chúng <small>2 câu, 61 từ</small>
+{ .nhan #i2 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2503.11651v1#S1.p2.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>câu hỏi nghiên cứu</span></li>
+<li><b>2</b><span>bước đầu đã có, và hai giới hạn của nó</span></li>
+</ul>
+
+Câu 2 vừa khen (*promising results in this direction*) vừa chỉ ra chỗ dừng. Công trình trước thành bậc thang, không thành đối thủ.
+
+<span class="mau">Khung đoạn</span> As [trend], we ask if [old component] can be dropped entirely. Recent work such as [A] has shown promising results, but it [limit 1] and [limit 2].
+{ .dongmau }
+
+<small>**Nối sang đoạn sau:** Đi tiếp bước nữa</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 3 ↗](https://arxiv.org/html/2503.11651v1#S1.p3.1)** VGGT làm được gì, nhanh ra sao, khác gì <small>6 câu, 108 từ</small>
+{ .nhan #i3 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2503.11651v1#S1.p3.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>đi tiếp một bước</span></li>
+<li><b>2</b><span>tên, loại, đầu vào</span></li>
+<li><b>3</b><span>đầu ra</span></li>
+<li><b>4</b><span>nhanh, 10 từ</span></li>
+<li><b>5</b><span>tốt, 10 từ</span></li>
+<li><b>6</b><span>khác các bài trước ở đâu</span></li>
+</ul>
+
+Câu 3 đến 5 giữ nguyên chủ ngữ (*VGGT, It, it*), nên ba thông tin đi liền một mạch. Hai câu ngắn nhất dành cho hai điều đáng khoe nhất.
+
+<span class="mau">Khung đoạn</span> We take a further step towards [goal]. We introduce [Name], which [does what] from [input]. It predicts [outputs]. It does so in [time]. Remarkably, it often outperforms [alternatives]. This departs from [prior work], which still needs [cost].
+{ .dongmau }
+
+<small>**Nối sang đoạn sau:** Chắc phải thiết kế đặc biệt?</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 4 ↗](https://arxiv.org/html/2503.11651v1#S1.p4.1)** Không: transformer gần như tiêu chuẩn, cộng nhiều dữ liệu <small>5 câu, 124 từ</small>
+{ .nhan #i4 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2503.11651v1#S1.p4.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>không cần mạng đặc biệt</span></li>
+<li><b>2</b><span><em>Instead</em>: dùng transformer gần như tiêu chuẩn</span></li>
+<li><b>3</b><span>cùng khuôn với GPT, CLIP...</span></li>
+<li><b>4</b><span>những mô hình đó rất đa dụng</span></li>
+<li><b>5</b><span><em>Similarly</em>: mô hình này cũng vậy</span></li>
+</ul>
+
+Một phép loại suy ba bước: giống họ về cách làm, họ đa dụng, nên ta cũng đa dụng. Rồi đưa bằng chứng.
+
+<small>**Nối sang đoạn sau:** Có ai làm giống vậy chưa?</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 5 ↗](https://arxiv.org/html/2503.11651v1#S1.p5.1)** So với mô hình 3D lớn khác: họ làm một việc, đây làm tất cả <small>5 câu, 102 từ</small>
+{ .nhan #i5 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2503.11651v1#S1.p5.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>đã có những mô hình 3D lớn</span></li>
+<li><b>2</b><span><em>However</em>: mỗi cái chỉ làm một việc</span></li>
+<li><b>3</b><span><em>In contrast</em>: bài này làm tất cả</span></li>
+<li><b>4</b><span>học chung còn tốt hơn</span></li>
+<li><b>5</b><span>thêm một phát hiện phụ</span></li>
+</ul>
+
+Ba câu đầu là một khuôn định vị rất gọn: có gì, thiếu gì, mình khác gì.
+
+<span class="mau">Khung đoạn</span> There are several recent [systems], including [A] and [B]. However, they focus on [single task]. In contrast, [Name] [does all of them] together.
+{ .dongmau }
+
+<small>**Nối sang đoạn sau:** Tổng kết</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 6 ↗](https://arxiv.org/html/2503.11651v1#S1.p6.1)** Ba đóng góp, viết liền trong một đoạn <small>3 câu, 111 từ</small>
+{ .nhan #i6 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2503.11651v1#S1.p6.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>đóng góp một: dự đoán mọi thứ</span></li>
+<li><b>2</b><span>đóng góp hai: dùng được ngay</span></li>
+<li><b>3</b><span>đóng góp ba: thêm tối ưu thì tốt nhất</span></li>
+</ul>
+
+Ba mức tăng dần: làm được, dùng được ngay, và nếu cần thì còn tốt hơn nữa.
+
+<small>**Nối sang đoạn sau:** Công bố mã nguồn</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 7 ↗](https://arxiv.org/html/2503.11651v1#S1.p7.1)** Mã nguồn, kỳ vọng <small>2 câu, 39 từ</small>
+{ .nhan #i7 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2503.11651v1#S1.p7.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>công bố mã nguồn</span></li>
+<li><b>2</b><span>kỳ vọng</span></li>
+</ul>
+
+Câu 2 nói chung chung, bỏ được.
+
+</div>
 
 ## Văn phong
 

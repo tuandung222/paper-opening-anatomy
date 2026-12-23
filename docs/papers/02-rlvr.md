@@ -119,16 +119,137 @@ Mỗi câu một phép phân tích. A6 ghép hai động từ *originate from* v
 
 --8<-- "02-rlvr.html"
 
-Bấm số đoạn để mở đúng đoạn đó trên arXiv, rồi đọc song song với phần phân tích.
+Bấm **Mở bản gốc tại đây** để đọc nguyên văn đoạn đó, tải trực tiếp từ arXiv. Đọc bản gốc trước, rồi mới đọc phần mổ xẻ. Số ở đầu mỗi dòng là số câu trong đoạn.
 
-| Đoạn | Nhiệm vụ | Móc sang đoạn sau |
-|---|---|---|
-| [1 ↗](https://arxiv.org/html/2504.13837v5#S1.p1.1) | Kể công bằng về RLVR và lý do người ta tin nó | Kết ở đỉnh kỳ vọng |
-| [2 ↗](https://arxiv.org/html/2504.13837v5#S1.p2.1) | *However*, rồi câu hỏi nghiên cứu hai vế | Câu hỏi treo lại, chưa trả lời |
-| [3 ↗](https://arxiv.org/html/2504.13837v5#S1.p3.1) | Vì sao thước đo cũ không trả lời được, vì sao cần pass@k | Đã có công cụ, giờ dùng nó |
-| [4 ↗](https://arxiv.org/html/2504.13837v5#S1.p4.1) | Quy mô thí nghiệm, báo trước có phát hiện bất ngờ | Dấu hai chấm mở danh sách |
-| [5-8 ↗](https://arxiv.org/html/2504.13837v5#S1.p5.1) | Bốn phát hiện, mỗi cái một đoạn | Câu đầu mỗi đoạn là một kết luận trọn vẹn |
-| [9 ↗](https://arxiv.org/html/2504.13837v5#S1.p9.1) | Kết luận và điều cần làm tiếp | Khép bài |
+<div class="cau" markdown>
+
+**[Đoạn 1 ↗](https://arxiv.org/html/2504.13837v5#S1.p1.1)** Kể công bằng về RLVR và lý do người ta tin nó <small>8 câu, 210 từ</small>
+{ .nhan #i1 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2504.13837v5#S1.p1.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>mô hình suy luận đang tiến nhanh</span></li>
+<li><b>2</b><span>động lực chính là RLVR</span></li>
+<li><b>3-4</b><span>RLVR hoạt động ra sao</span></li>
+<li><b>5</b><span>vì sao được ưa chuộng</span></li>
+<li><b>6</b><span>RL truyền thống từng tự tìm ra chiến lược mới</span></li>
+<li><b>7</b><span>nên nhiều người tin RLVR cũng vậy</span></li>
+<li><b>8</b><span>kỳ vọng rất lớn</span></li>
+</ul>
+
+Câu 7 mở bằng *Inspired by this success*: niềm tin được trình bày như một suy luận có lý, không phải sự ngây thơ. Người đang tin sẽ thấy mình được hiểu đúng.
+
+<span class="mau">Khung đoạn</span> [Recent success] has advanced [field]. The key driver is [X]. [X] works by [one-line mechanism]. In [related area], a similar idea led to [impressive result]. Inspired by this, it is widely believed that [X] also [belief].
+{ .dongmau }
+
+<small>**Nối sang đoạn sau:** Kết ở đỉnh kỳ vọng</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 2 ↗](https://arxiv.org/html/2504.13837v5#S1.p2.1)** *However*, rồi câu hỏi nghiên cứu hai vế <small>2 câu, 49 từ</small>
+{ .nhan #i2 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2504.13837v5#S1.p2.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span><em>However</em>: hiệu quả thật chưa được kiểm tra kỹ</span></li>
+<li><b>2</b><span>câu hỏi nghiên cứu, có hai cửa</span></li>
+</ul>
+
+Chỉ hai câu. Đoạn ngắn sau đoạn tám câu khiến câu hỏi nổi hẳn lên. Từ *genuinely* đặt cạnh *simply* cho biết hai cửa khác nhau ở đâu.
+
+<span class="mau">Khung đoạn</span> However, despite its success, [aspect] of [X] remains underexamined. This raises a question: does [X] genuinely [A], or does it merely [B]?
+{ .dongmau }
+
+<small>**Nối sang đoạn sau:** Câu hỏi treo lại, chưa trả lời</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 3 ↗](https://arxiv.org/html/2504.13837v5#S1.p3.1)** Vì sao thước đo cũ không trả lời được, vì sao cần pass@k <small>7 câu, 162 từ</small>
+{ .nhan #i3 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2504.13837v5#S1.p3.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>muốn trả lời thì phải đo gì</span></li>
+<li><b>2</b><span>thước đo quen thuộc</span></li>
+<li><b>3</b><span><em>However</em>: nó đánh giá thấp mô hình</span></li>
+<li><b>4</b><span><em>To overcome</em>: chuyển sang pass@k</span></li>
+<li><b>5</b><span>pass@k cho biết gì</span></li>
+<li><b>6</b><span>lấy trung bình thì nghĩa là gì</span></li>
+<li><b>7</b><span>vì sao phép thử này chặt</span></li>
+</ul>
+
+Đoạn này biện minh cho thước đo *trước khi* có kết quả. Nếu để sau, người đọc sẽ nghi tác giả chọn thước đo cho hợp ý mình.
+
+<span class="mau">Khung đoạn</span> To answer this question, we must first measure [X]. Standard metrics [do Y]. However, they miss [Z]. To overcome this, we use [metric], which [plain meaning]. This tells us whether [question].
+{ .dongmau }
+
+<small>**Nối sang đoạn sau:** Đã có công cụ, giờ dùng nó</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 4 ↗](https://arxiv.org/html/2504.13837v5#S1.p4.1)** Quy mô thí nghiệm, báo trước có phát hiện bất ngờ <small>2 câu, 64 từ</small>
+{ .nhan #i4 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2504.13837v5#S1.p4.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>thí nghiệm rộng đến đâu</span></li>
+<li><b>2</b><span>báo trước các phát hiện</span></li>
+</ul>
+
+Đoạn chuyển. Câu 2 hứa có bất ngờ, và bốn đoạn sau trả lời hứa đó.
+
+<small>**Nối sang đoạn sau:** Dấu hai chấm mở danh sách</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 5-8 ↗](https://arxiv.org/html/2504.13837v5#S1.p5.1)** Bốn phát hiện, mỗi cái một đoạn <small>18 câu, 384 từ</small>
+{ .nhan #i5 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2504.13837v5#S1.p5.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>Đoạn 5</b><span>kết luận, số liệu hai phía, diễn giải, rồi kiểm tra bằng tay</span></li>
+<li><b>Đoạn 6</b><span>kết luận, phân tích phân bố, diễn giải</span></li>
+<li><b>Đoạn 7</b><span>kết luận, định nghĩa thước đo, số liệu</span></li>
+<li><b>Đoạn 8</b><span>kết luận, so với chưng cất, hệ quả</span></li>
+</ul>
+
+Bốn đoạn, một khuôn: câu đầu là **kết luận trọn vẹn**, sau đó mới đến bằng chứng và diễn giải. Người vội chỉ đọc bốn câu đầu là đủ.
+
+<span class="mau">Khung đoạn</span> [Finding as a full sentence]. [Evidence, with its condition]. This suggests that [interpretation]. [Extra check] supports this.
+{ .dongmau }
+
+<small>**Nối sang đoạn sau:** Đoạn 9 mở bằng *In conclusion*</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 9 ↗](https://arxiv.org/html/2504.13837v5#S1.p9.1)** Kết luận và điều cần làm tiếp <small>2 câu, 56 từ</small>
+{ .nhan #i9 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2504.13837v5#S1.p9.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>nhắc lại kết luận</span></li>
+<li><b>2</b><span>còn cách mục tiêu bao xa, nên đi hướng nào</span></li>
+</ul>
+
+Câu 2 liệt kê bốn hướng đi. Bài phản biện nhờ vậy kết bằng việc cần làm, không kết bằng lời chê.
+
+</div>
 
 ## Văn phong
 

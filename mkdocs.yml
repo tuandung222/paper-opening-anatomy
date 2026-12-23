@@ -29,6 +29,9 @@ theme:
       accent: deep orange
       toggle: {icon: material/weather-sunny, name: Chuyển sang nền sáng}
 
+extra_javascript:
+  - javascripts/ban-goc.js
+
 extra_css: [stylesheets/extra.css]
 
 plugins:

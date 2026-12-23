@@ -87,19 +87,192 @@ Dấu chấm phẩy đặt hai phía cạnh nhau. *Myopic* (cận thị) là m�
 
 --8<-- "07-roll-the-dice.html"
 
-Bấm số đoạn để mở đúng đoạn đó trên arXiv, rồi đọc song song với phần phân tích.
+Bấm **Mở bản gốc tại đây** để đọc nguyên văn đoạn đó, tải trực tiếp từ arXiv. Đọc bản gốc trước, rồi mới đọc phần mổ xẻ. Số ở đầu mỗi dòng là số câu trong đoạn.
 
-| Đoạn | Nhiệm vụ | Móc sang đoạn sau |
-|---|---|---|
-| [1 ↗](https://arxiv.org/html/2504.15266v4#S1.p1.1) | Có loại trí tuệ không nằm ở đúng sai. Ba ví dụ prompt | Cần một cú nhảy |
-| [2 ↗](https://arxiv.org/html/2504.15266v4#S1.p2.1) | Cú nhảy sáng tạo, rồi luận điểm nói thẳng | Cú nhảy là gì? |
-| [3 ↗](https://arxiv.org/html/2504.15266v4#S1.p3.1) | Định nghĩa | Lẽ ra nên đo trên việc thật |
-| [4 ↗](https://arxiv.org/html/2504.15266v4#S1.p4.1) | Vì sao không đo trên việc thật | Đi hướng khác |
-| [5 ↗](https://arxiv.org/html/2504.15266v4#S1.p5.1) | Bài toán tối giản | Cụ thể là gì? |
-| [6 ↗](https://arxiv.org/html/2504.15266v4#S1.p6.1) | Đóng góp 1: hai loại sáng tạo, một thước đo | Đo ra gì? |
-| [7-8 ↗](https://arxiv.org/html/2504.15266v4#S1.p7.1) | Hai giới hạn của cách làm hiện nay | Có ý nghĩa gì? |
-| [9-10 ↗](https://arxiv.org/html/2504.15266v4#S1.p9.1) | Hai hướng đóng góp | Tóm tắt |
-| [11-14 ↗](https://arxiv.org/html/2504.15266v4#S1.I1.i1.p1.1) | Danh sách đóng góp | Khép bài |
+<div class="cau" markdown>
+
+**[Đoạn 1 ↗](https://arxiv.org/html/2504.15266v4#S1.p1.1)** Có loại trí tuệ không nằm ở đúng sai. Ba ví dụ prompt <small>5 câu, 146 từ</small>
+{ .nhan #i1 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2504.15266v4#S1.p1.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>mở bằng một câu phủ định, 12 từ</span></li>
+<li><b>2</b><span>điều còn thiếu là sáng tạo</span></li>
+<li><b>3</b><span>ba ví dụ prompt</span></li>
+<li><b>4</b><span>rút ra các tiêu chí</span></li>
+<li><b>5</b><span>vì sao sắp trở nên quan trọng</span></li>
+</ul>
+
+Đi từ ý, sang ví dụ, rồi mới tới tiêu chí. Nếu nêu tiêu chí trước, người đọc phải tự đoán chúng áp vào đâu.
+
+<span class="mau">Khung đoạn</span> Not all [X] is about [common criterion]. In [setting], what also matters is [other criterion]. For instance, consider [example 1], [example 2], or [example 3]. Such tasks require [criteria].
+{ .dongmau }
+
+<small>**Nối sang đoạn sau:** Cần một cú nhảy</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 2 ↗](https://arxiv.org/html/2504.15266v4#S1.p2.1)** Cú nhảy sáng tạo, rồi luận điểm nói thẳng <small>4 câu, 129 từ</small>
+{ .nhan #i2 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2504.15266v4#S1.p2.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>nhiều việc sáng tạo cần một cú nhảy ý tưởng</span></li>
+<li><b>2</b><span><strong>luận điểm của cả bài</strong></span></li>
+<li><b>3</b><span>sẽ trình bày bằng cách nào</span></li>
+<li><b>4</b><span>sẽ chứng minh và chữa ra sao</span></li>
+</ul>
+
+Câu 2 nói thẳng *The thesis of this paper is that*. Ít bài dám viết vậy, nhưng người đọc rất biết ơn.
+
+<small>**Nối sang đoạn sau:** Cú nhảy là gì?</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 3 ↗](https://arxiv.org/html/2504.15266v4#S1.p3.1)** Định nghĩa <small>3 câu, 83 từ</small>
+{ .nhan #i3 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2504.15266v4#S1.p3.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span><em>Concretely</em>: định nghĩa trong phạm vi bài này</span></li>
+<li><b>2</b><span>nó ẩn trong văn bản</span></li>
+<li><b>3</b><span>vài ví dụ</span></li>
+</ul>
+
+*For the scope of this paper* là cụm cứu mạng khi phải định nghĩa một từ quá rộng như *sáng tạo*.
+
+<span class="mau">Khung đoạn</span> Concretely, for the scope of this paper, [term] refers to [narrow definition]. Typically, [property]. Examples include [A], [B], and [C].
+{ .dongmau }
+
+<small>**Nối sang đoạn sau:** Lẽ ra nên đo trên việc thật</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 4 ↗](https://arxiv.org/html/2504.15266v4#S1.p4.1)** Vì sao không đo trên việc thật <small>4 câu, 90 từ</small>
+{ .nhan #i4 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2504.15266v4#S1.p4.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span><em>Ideally</em>: nên nghiên cứu việc thật</span></li>
+<li><b>2</b><span>đã có người làm</span></li>
+<li><b>3</b><span>nhưng có hai trở ngại</span></li>
+<li><b>4</b><span>nên kết luận dễ gây tranh cãi</span></li>
+</ul>
+
+Nói ra điều người phản biện sẽ nói, rồi cho thấy vì sao nó khó. Đến đoạn sau, bài toán nhỏ trở thành lựa chọn có lý.
+
+<span class="mau">Khung đoạn</span> Ideally, one would study [real task]. Indeed, recent work does so. However, [obstacle 1], and [obstacle 2]. Conclusions therefore remain open to debate.
+{ .dongmau }
+
+<small>**Nối sang đoạn sau:** Đi hướng khác</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 5 ↗](https://arxiv.org/html/2504.15266v4#S1.p5.1)** Bài toán tối giản <small>5 câu, 112 từ</small>
+{ .nhan #i5 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2504.15266v4#S1.p5.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>đi hướng khác: bài toán nhỏ, đo được</span></li>
+<li><b>2</b><span>có tiền lệ</span></li>
+<li><b>3</b><span>đặt tên, 8 từ</span></li>
+<li><b>4</b><span>mục tiêu</span></li>
+<li><b>5</b><span>dùng nó để hỏi gì</span></li>
+</ul>
+
+Câu 1 nối thẳng đoạn trước bằng *In search of more definitive conclusions*. Câu 4 so với số học trong nghiên cứu suy luận, một phép loại suy ai trong ngành cũng hiểu.
+
+<small>**Nối sang đoạn sau:** Cụ thể là gì?</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 6 ↗](https://arxiv.org/html/2504.15266v4#S1.p6.1)** Đóng góp 1: hai loại sáng tạo, một thước đo <small>5 câu, 119 từ</small>
+{ .nhan #i6 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2504.15266v4#S1.p6.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>đóng góp một: hai loại sáng tạo</span></li>
+<li><b>2</b><span>loại một, có ví dụ</span></li>
+<li><b>3</b><span>loại hai, có ví dụ</span></li>
+<li><b>4</b><span>đo được những gì</span></li>
+<li><b>5</b><span>đặt tên cho thước đo</span></li>
+</ul>
+
+Câu 2 và 3 cùng khuôn: *The first class... The second class...*, tên, nghĩa, ví dụ, hình.
+
+<small>**Nối sang đoạn sau:** Đo ra gì?</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 7-8 ↗](https://arxiv.org/html/2504.15266v4#S1.p7.1)** Hai giới hạn của cách làm hiện nay <small>10 câu, 205 từ</small>
+{ .nhan #i7 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2504.15266v4#S1.p7.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>Đoạn 7</b><span>báo có hai giới hạn, nêu giới hạn một và lý do</span></li>
+<li><b>Đoạn 8</b><span><em>Next</em>: giới hạn hai, cách thay thế, kết quả bất ngờ, trực giác giải thích</span></li>
+</ul>
+
+Mỗi đoạn đi theo trình tự: phát hiện trước, lập luận *vì sao* theo ngay sau.
+
+<small>**Nối sang đoạn sau:** Có ý nghĩa gì?</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 9-10 ↗](https://arxiv.org/html/2504.15266v4#S1.p9.1)** Hai hướng đóng góp <small>9 câu, 220 từ</small>
+{ .nhan #i9 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2504.15266v4#S1.p9.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>Đoạn 9</b><span>góp thêm vào cuộc tranh luận nào, khác công trình trước ở đâu</span></li>
+<li><b>Đoạn 10</b><span>mở ra hướng nghiên cứu gì</span></li>
+</ul>
+
+Đoạn 9 quá chi tiết cho intro: phải biết công trình được so sánh mới theo nổi.
+
+<small>**Nối sang đoạn sau:** Tóm tắt</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 11-14 ↗](https://arxiv.org/html/2504.15266v4#S1.I1.i1.p1.1)** Danh sách đóng góp <small>6 câu, 105 từ</small>
+{ .nhan #i11 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2504.15266v4#S1.I1.i1.p1.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>Đoạn 11</b><span>bài toán</span></li>
+<li><b>Đoạn 12</b><span>dự đoán nhiều token</span></li>
+<li><b>Đoạn 13</b><span>lập luận mới</span></li>
+<li><b>Đoạn 14</b><span>đưa nhiễu vào đầu vào</span></li>
+</ul>
+
+Lần thứ ba nói về cùng các đóng góp. Có thể bỏ mà không mất gì.
+
+</div>
 
 ## Văn phong
 

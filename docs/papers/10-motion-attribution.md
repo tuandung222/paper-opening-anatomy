@@ -98,15 +98,123 @@ Con số có đủ mốc: hơn *mô hình gốc*, đo bằng *người chấm*. 
 
 --8<-- "10-motion-attribution.html"
 
-Bấm số đoạn để mở đúng đoạn đó trên arXiv, rồi đọc song song với phần phân tích.
+Bấm **Mở bản gốc tại đây** để đọc nguyên văn đoạn đó, tải trực tiếp từ arXiv. Đọc bản gốc trước, rồi mới đọc phần mổ xẻ. Số ở đầu mỗi dòng là số câu trong đoạn.
 
-| Đoạn | Nhiệm vụ | Móc sang đoạn sau |
-|---|---|---|
-| [1 ↗](https://arxiv.org/html/2601.08828v2#S1.p1.1) | Chuyển động là linh hồn của video. Câu hỏi nghiên cứu tách riêng một dòng | Vì sao phải quan tâm? |
-| [2 ↗](https://arxiv.org/html/2601.08828v2#S1.p1.3) | **Why it matters.** Dữ liệu định hình mô hình, chuyển động cũng vậy | Cách cũ không đủ sao? |
-| [3 ↗](https://arxiv.org/html/2601.08828v2#S1.p2.1) | **Why existing methods are limited.** Ba khó khăn, đánh số | Vậy làm thế nào? |
-| [4 ↗](https://arxiv.org/html/2601.08828v2#S1.p3.1) | **Our method.** Cơ chế, tác dụng | Đóng góp cụ thể |
-| [5-8 ↗](https://arxiv.org/html/2601.08828v2#S1.I1.i1.p1.1) | Bốn đóng góp, ý nào cũng trỏ tới đúng mục, ý cuối có số liệu | Khép bài |
+<div class="cau" markdown>
+
+**[Đoạn 1 ↗](https://arxiv.org/html/2601.08828v2#S1.p1.1)** Chuyển động là linh hồn của video. Câu hỏi nghiên cứu tách riêng một dòng <small>3 câu, 41 từ</small>
+{ .nhan #i1 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2601.08828v2#S1.p1.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>lời khẳng định, 7 từ</span></li>
+<li><b>2</b><span>khác ảnh tĩnh ở đâu</span></li>
+<li><b>3</b><span><em>Yet</em>: còn một câu hỏi, tách riêng thành một dòng</span></li>
+</ul>
+
+Ba câu: cái gì là cốt lõi, vì sao, và điều chưa biết. Câu hỏi đứng riêng một dòng nên lướt qua cũng thấy.
+
+<span class="mau">Khung đoạn</span> [X] is the defining element of [Y]. Unlike [simpler case], [Y] must [harder thing]. Yet even with rapid progress, a fundamental question remains: [question]?
+{ .dongmau }
+
+<small>**Nối sang đoạn sau:** Vì sao phải quan tâm?</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 2 ↗](https://arxiv.org/html/2601.08828v2#S1.p1.3)** **Why it matters.** Dữ liệu định hình mô hình, chuyển động cũng vậy <small>8 câu, 145 từ</small>
+{ .nhan #i2 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2601.08828v2#S1.p1.3">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>nhãn <em>Why it matters</em></span></li>
+<li><b>2</b><span>mô hình phụ thuộc vào dữ liệu</span></li>
+<li><b>3</b><span>dữ liệu quyết định những tính chất nào</span></li>
+<li><b>4</b><span>chuyển động cũng vậy, 4 từ</span></li>
+<li><b>5</b><span>chuyển động là gì</span></li>
+<li><b>6</b><span>nên truy ngược được thì có ích</span></li>
+<li><b>7-8</b><span>nhất là khi fine-tune</span></li>
+</ul>
+
+Suy luận ba nấc: đúng với A, đúng với B, vậy C cũng thế. Câu 4 là nấc quyết định và chỉ có 4 từ.
+
+<span class="mau">Khung đoạn</span> [X] is shaped by [Y]. Prior work shows this for [property 1] and [property 2]. [Property 3] is no exception. If so, then tracing [property 3] back to [Y] would [benefit].
+{ .dongmau }
+
+<small>**Nối sang đoạn sau:** Cách cũ không đủ sao?</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 3 ↗](https://arxiv.org/html/2601.08828v2#S1.p2.1)** **Why existing methods are limited.** Ba khó khăn, đánh số <small>5 câu, 100 từ</small>
+{ .nhan #i3 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2601.08828v2#S1.p2.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>nhãn <em>Why existing methods are limited</em></span></li>
+<li><b>2</b><span>cách cũ chỉ hợp với ảnh</span></li>
+<li><b>3</b><span>đem sang video thì sai ở đâu</span></li>
+<li><b>4</b><span>ba khó khăn, đánh số</span></li>
+<li><b>5</b><span>vì vậy cần một phương pháp thế nào</span></li>
+</ul>
+
+Câu 3 trả lời câu "sao không dùng luôn cách cũ?". Câu 5 viết sẵn đề bài cho đoạn sau.
+
+<span class="mau">Khung đoạn</span> Prior methods focus on [A]. Extending them naively to [B] [fails how]. Three challenges drive this gap: (i) [..], (ii) [..], and (iii) [..]. Addressing them requires [property].
+{ .dongmau }
+
+<small>**Nối sang đoạn sau:** Vậy làm thế nào?</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 4 ↗](https://arxiv.org/html/2601.08828v2#S1.p3.1)** **Our method.** Cơ chế, tác dụng <small>7 câu, 75 từ</small>
+{ .nhan #i4 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2601.08828v2#S1.p3.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>nhãn <em>Our method</em></span></li>
+<li><b>2</b><span>tên và loại</span></li>
+<li><b>3</b><span>cơ chế, 6 từ</span></li>
+<li><b>4</b><span>nhờ vậy được gì</span></li>
+<li><b>5</b><span>chạy được ở quy mô lớn</span></li>
+<li><b>6</b><span>dùng vào việc gì</span></li>
+<li><b>7</b><span>dẫn vào danh sách</span></li>
+</ul>
+
+Câu 3 chỉ 6 từ cho cơ chế. Người đọc nắm được ý trước khi gặp chi tiết.
+
+<span class="mau">Khung đoạn</span> We introduce [Name], a [type] that [goal]. [Name] [mechanism in one short clause]. As a result, [effect]. [Approximation] makes it practical for [scale]. This enables [use].
+{ .dongmau }
+
+<small>**Nối sang đoạn sau:** Đóng góp cụ thể</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 5-8 ↗](https://arxiv.org/html/2601.08828v2#S1.I1.i1.p1.1)** Bốn đóng góp, ý nào cũng trỏ tới đúng mục, ý cuối có số liệu <small>4 câu, 102 từ</small>
+{ .nhan #i5 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2601.08828v2#S1.I1.i1.p1.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>Đoạn 5</b><span>phương pháp, có mục trỏ tới</span></li>
+<li><b>Đoạn 6</b><span>sửa một sai lệch riêng của video</span></li>
+<li><b>Đoạn 7</b><span>nhấn vào chuyển động</span></li>
+<li><b>Đoạn 8</b><span>kết quả, có con số</span></li>
+</ul>
+
+Khuôn đều tăm tắp, dễ quét. Nhưng ba ý đầu kể việc đã làm; thử đổi chúng thành điều tìm ra.
+
+</div>
 
 ## Văn phong
 

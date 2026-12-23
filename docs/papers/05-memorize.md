@@ -90,17 +90,153 @@ Kể như một câu chuyện có thời gian: tăng dữ liệu, học thuộc,
 
 --8<-- "05-memorize.html"
 
-Bấm số đoạn để mở đúng đoạn đó trên arXiv, rồi đọc song song với phần phân tích.
+Bấm **Mở bản gốc tại đây** để đọc nguyên văn đoạn đó, tải trực tiếp từ arXiv. Đọc bản gốc trước, rồi mới đọc phần mổ xẻ. Số ở đầu mỗi dòng là số câu trong đoạn.
 
-| Đoạn | Nhiệm vụ | Móc sang đoạn sau |
-|---|---|---|
-| [1 ↗](https://arxiv.org/html/2505.24832v3#S1.p1.1) | Đặt hai con số cạnh nhau: mô hình 32GB, dữ liệu 7TB | Vậy nó nhớ được bao nhiêu? |
-| [2 ↗](https://arxiv.org/html/2505.24832v3#S1.p2.1) | Hai cách nghiên cứu hiện có | Đoạn sau xét kỹ cách thứ nhất |
-| [3 ↗](https://arxiv.org/html/2505.24832v3#S1.p3.1) | Vì sao sinh ra được chưa chắc là đã thuộc, kết bằng ví dụ phép cộng | Cần định nghĩa khác |
-| [4 ↗](https://arxiv.org/html/2505.24832v3#S1.p4.1) | Định nghĩa mới bằng độ nén, tách hai thành phần | Đo thử xem |
-| [5 ↗](https://arxiv.org/html/2505.24832v3#S1.p5.1) | Thử trên chuỗi ngẫu nhiên, ra con số | Còn văn bản thật? |
-| [6 ↗](https://arxiv.org/html/2505.24832v3#S1.p6.1) | Văn bản thật: đầy rồi mới khái quát | Dùng được gì? |
-| [7 ↗](https://arxiv.org/html/2505.24832v3#S1.p7.1) | Quy luật dự đoán | Khép bài |
+<div class="cau" markdown>
+
+**[Đoạn 1 ↗](https://arxiv.org/html/2505.24832v3#S1.p1.1)** Đặt hai con số cạnh nhau: mô hình 32GB, dữ liệu 7TB <small>2 câu, 50 từ</small>
+{ .nhan #i1 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2505.24832v3#S1.p1.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>dữ liệu tăng mãi, số tham số thì không</span></li>
+<li><b>2</b><span>ví dụ bằng hai dung lượng</span></li>
+</ul>
+
+Hai câu là đủ gợi tò mò. Tác giả không nói "điều này đáng ngạc nhiên"; hai con số tự nói.
+
+<span class="mau">Khung đoạn</span> For years, [A] has grown while [B] has stayed the same. For example, [system] has [small number] but is trained on [large number].
+{ .dongmau }
+
+<small>**Nối sang đoạn sau:** Vậy nó nhớ được bao nhiêu?</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 2 ↗](https://arxiv.org/html/2505.24832v3#S1.p2.1)** Hai cách nghiên cứu hiện có <small>2 câu, 57 từ</small>
+{ .nhan #i2 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2505.24832v3#S1.p2.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>nhiều người đã đặt câu hỏi này</span></li>
+<li><b>2</b><span>hai cách tiếp cận, mỗi cách một định nghĩa ngắn</span></li>
+</ul>
+
+Câu 2 dài nhưng có *either... or* làm khung, và mỗi thuật ngữ đi kèm nghĩa.
+
+<small>**Nối sang đoạn sau:** Đoạn sau xét kỹ cách thứ nhất</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 3 ↗](https://arxiv.org/html/2505.24832v3#S1.p3.1)** Vì sao sinh ra được chưa chắc là đã thuộc, kết bằng ví dụ phép cộng <small>6 câu, 133 từ</small>
+{ .nhan #i3 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2505.24832v3#S1.p3.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>quan điểm hiện nay</span></li>
+<li><b>2</b><span><em>We argue</em>: như thế chưa đủ</span></li>
+<li><b>3</b><span>lý do</span></li>
+<li><b>4</b><span>người khác đã vá thế nào</span></li>
+<li><b>5</b><span><em>However</em>: vẫn chưa phân biệt được</span></li>
+<li><b>6</b><span>ví dụ phép cộng</span></li>
+</ul>
+
+Một phản biện đầy đủ: nêu quan điểm, bác, lý do, xét cả cách vá, rồi chốt bằng ví dụ nhỏ nhất. Bỏ bước 4, người đọc sẽ hỏi ngay "nhưng họ đã sửa rồi mà?".
+
+<span class="mau">Khung đoạn</span> Prior work argues that [definition]. We argue that this is not sufficient. [Reason]. Some have tried [fix]. However, none of these can distinguish [A] from [B]. For example, [tiny example].
+{ .dongmau }
+
+<small>**Nối sang đoạn sau:** Cần định nghĩa khác</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 4 ↗](https://arxiv.org/html/2505.24832v3#S1.p4.1)** Định nghĩa mới bằng độ nén, tách hai thành phần <small>6 câu, 172 từ</small>
+{ .nhan #i4 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2505.24832v3#S1.p4.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>đề xuất định nghĩa mới</span></li>
+<li><b>2</b><span>giải nghĩa bằng độ nén</span></li>
+<li><b>3</b><span>dựa trên lý thuyết nào</span></li>
+<li><b>4</b><span>tách thành hai phần</span></li>
+<li><b>5</b><span>giống công trình nào</span></li>
+<li><b>6</b><span><em>However</em>: khác ở đâu</span></li>
+</ul>
+
+Câu 2 dùng dấu hai chấm để đổi thuật ngữ thành hình ảnh: nén được ngắn hơn nghĩa là đã nhớ. Câu 5-6 nên chuyển sang Related Work.
+
+<small>**Nối sang đoạn sau:** Đo thử xem</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 5 ↗](https://arxiv.org/html/2505.24832v3#S1.p5.1)** Thử trên chuỗi ngẫu nhiên, ra con số <small>5 câu, 103 từ</small>
+{ .nhan #i5 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2505.24832v3#S1.p5.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>thí nghiệm tổng thể</span></li>
+<li><b>2</b><span>loại bỏ hẳn một yếu tố</span></li>
+<li><b>3</b><span>nhờ vậy đo được chính xác</span></li>
+<li><b>4</b><span>phép đo này cho ta điều gì</span></li>
+<li><b>5</b><span>con số</span></li>
+</ul>
+
+Con số đến ở câu cuối, sau khi người đọc đã hiểu nó đo cái gì. Đưa số lên đầu đoạn thì không ai biết nó lớn hay nhỏ.
+
+<span class="mau">Khung đoạn</span> To isolate [A], we first remove [B] by [setup]. In this setting, we can measure [quantity] exactly. We find that [number].
+{ .dongmau }
+
+<small>**Nối sang đoạn sau:** Còn văn bản thật?</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 6 ↗](https://arxiv.org/html/2505.24832v3#S1.p6.1)** Văn bản thật: đầy rồi mới khái quát <small>3 câu, 72 từ</small>
+{ .nhan #i6 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2505.24832v3#S1.p6.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>lặp lại với văn bản thật</span></li>
+<li><b>2</b><span>điều xảy ra, theo trình tự</span></li>
+<li><b>3</b><span>nối với một hiện tượng đã biết</span></li>
+</ul>
+
+Câu 3 cho một phát hiện mới chỗ đứng trong bản đồ kiến thức cũ.
+
+<small>**Nối sang đoạn sau:** Dùng được gì?</small>
+
+</div>
+
+<div class="cau" markdown>
+
+**[Đoạn 7 ↗](https://arxiv.org/html/2505.24832v3#S1.p7.1)** Quy luật dự đoán <small>3 câu, 79 từ</small>
+{ .nhan #i7 }
+
+<button class="goc" type="button" data-src="https://arxiv.org/html/2505.24832v3#S1.p7.1">Mở bản gốc tại đây</button>
+
+<ul class="mach">
+<li><b>1</b><span>dùng kết quả để dự đoán</span></li>
+<li><b>2</b><span>quy luật nói bằng lời thường</span></li>
+<li><b>3</b><span>hệ quả cho mô hình ngày nay</span></li>
+</ul>
+
+Sau dấu hai chấm ở câu 2 là hai vế rất dễ hiểu: mô hình to nhớ nhiều hơn, dữ liệu to khó dò hơn.
+
+</div>
 
 ## Văn phong
 
