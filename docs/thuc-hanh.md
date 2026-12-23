@@ -17,6 +17,9 @@ Dùng cho bản nháp đã có. Bên cạnh mỗi đoạn intro, ghi hai dòng:
 
 Đoạn nào cần hơn một dòng thì tách. Hai đoạn trả lời cùng một câu hỏi thì gộp. Đoạn không trả lời câu hỏi nào thì bỏ.
 
+!!! note "Checklist là lời khuyên, không phải tiêu chuẩn chấm"
+    Nhiều bài được giải không đạt đủ các mục dưới đây. Dùng nó để tìm chỗ cần xem lại, rồi tự quyết.
+
 ## Checklist abstract
 
 - [ ] Câu đầu không thể dùng cho paper khác
@@ -24,7 +27,7 @@ Dùng cho bản nháp đã có. Bên cạnh mỗi đoạn intro, ghi hai dòng:
 - [ ] Có đúng một ý chính, tìm thấy trong 5 giây
 - [ ] Mọi thuật ngữ mới được giải nghĩa ngay trong câu
 - [ ] Con số nào cũng có mốc so sánh, và khớp với phần thân
-- [ ] Có ít nhất một câu dưới 12 từ, đặt ở chỗ quan trọng
+- [ ] Câu quan trọng nhất ngắn hơn hẳn các câu quanh nó
 - [ ] Câu cuối nói được *vậy thì sao*
 
 ## Checklist introduction
@@ -42,7 +45,7 @@ Dùng cho bản nháp đã có. Bên cạnh mỗi đoạn intro, ghi hai dòng:
 - [ ] Đầu câu là thứ người đọc đã biết
 - [ ] *This* luôn đi kèm danh từ
 - [ ] Động từ chính nằm trong khoảng 10 từ đầu
-- [ ] Không có ba câu dài liên tiếp
+- [ ] Không có ba câu từ 35 từ trở lên đứng liền nhau
 - [ ] Không có hai từ dè dặt trong một câu
 - [ ] Đọc to lên không bị hụt hơi
 

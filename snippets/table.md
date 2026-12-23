@@ -10,6 +10,6 @@
 | [VGGT](../papers/08-vggt.md) | 132 / 5 | 654 | 7 | 23 | 11% | 14% |
 | [D4RT](../papers/09-d4rt.md) | 141 / 7 | 312 | 8 | 18 | 6% | 0% |
 | [Motion Attribution](../papers/10-motion-attribution.md) | 149 / 7 | 463 | 8 | 17 | 30% | 11% |
-| [Why Diffusion](../papers/11-diffusion-memorize.md) | 193 / 9 | 1649 | 14 | 27 | 10% | 23% |
+| [Why Diffusion](../papers/11-diffusion-memorize.md) | 193 / 9 | 1649 | 14 | 27 | 8% | 23% |
 | [Superposition](../papers/12-superposition.md) | 196 / 8 | 681 | 5 | 23 | 27% | 10% |
 | [1000 Layers](../papers/13-1000-layers.md) | 151 / 6 | 585 | 8 | 23 | 12% | 16% |

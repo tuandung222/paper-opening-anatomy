@@ -32,11 +32,11 @@
 | 4 | Khung phương pháp mượn từ khoa học xã hội | Khung có một khó khăn |
 | 5 | Cách vượt qua: lấy lựa chọn từ chính các paper cũ | Vậy ta có gì? |
 | 6 | Lưới thí nghiệm phản thực | Tổng kết |
-| 7-11 | Bốn đóng góp | Khép bài |
+| 7-11 | Câu dẫn và bốn đóng góp | Khép bài |
 
 ## Văn phong
 
-**Phễu có điểm dừng.** Đoạn 1 đi từ đánh giá AI nói chung, tới AI tạo sinh, tới tự do của người nghiên cứu. Đoạn 2 dừng ở một đề tài. Mỗi câu hẹp hơn câu trước một nấc, không nhảy cóc.
+**Phễu có điểm dừng.** Đoạn 1 đi từ tầm quan trọng của việc đánh giá AI tạo sinh, qua so sánh với AI dự đoán để thấy vì sao khó hơn, tới tự do của người nghiên cứu và những kết luận trái ngược. Đoạn 2 dừng ở đúng một đề tài. Đoạn so sánh là một bước rẽ ngang có ích: nó giải thích cái khó đến từ đâu.
 
 **Đánh số lý do.** *First*, *Second*, *Third*, *Finally* cho bốn lý do chọn ví dụ. Người phản biện khó hỏi "sao lại là đề tài này?".
 
@@ -48,6 +48,7 @@
 
 - Bốn đóng góp (đoạn 8-11) gần như lặp lại abstract.
 - Đoạn 4 kể một ví dụ của lĩnh vực khác (làm việc nhóm). Có ích cho người mới, nhưng làm đứt mạch.
+- Chỉ số R² là 0,779 ở abstract nhưng 0,767 ở intro (I11.2). Lỗi nhỏ, nhưng người đọc kỹ sẽ thấy.
 - Số liệu trên arXiv (762 thí nghiệm, 81%) khác với phần giới thiệu của NeurIPS (1.134 và 26%). Xem bản chính thức trước khi trích.
 
 ## Thử áp dụng

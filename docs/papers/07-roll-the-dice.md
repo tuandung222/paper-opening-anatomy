@@ -12,10 +12,10 @@
 | A2 | 16 | Để làm gì | *This allows us to*: công cụ gắn liền mục đích. |
 | A3 | 52 | Mô tả bài toán | Rất dài, nhưng có (a), (b) và ví dụ trong ngoặc để bám. |
 | A4 | 29 | Kết quả 1 | Dấu chấm phẩy đặt hai phía cạnh nhau. *Myopic* là một từ thay cho cả lời giải thích. |
-| A5 | 35 | Kết quả 2 | Hai ngoặc đơn: tên gọi, và giới hạn của khẳng định. |
+| A5 | 35 | Kết quả 2 | Hai ngoặc đơn: tên gọi, và một vế nói thêm rằng đôi khi còn tốt hơn. |
 | A6 | 25 | Ý nghĩa | Trả lời câu "vậy thì sao". |
 
-**Nhịp:** hai câu ngắn mở đường cho câu 52 từ, dài nhất trong mọi abstract ở đây. Nó đọc được nhờ đánh số và ví dụ, nhưng không nên bắt chước độ dài.
+**Nhịp:** hai câu gọn (17 và 16 từ) mở đường cho câu 52 từ, dài nhất trong mọi abstract ở đây. Nó đọc được nhờ đánh số và ví dụ, nhưng không nên bắt chước độ dài.
 
 ## Introduction, từng đoạn
 

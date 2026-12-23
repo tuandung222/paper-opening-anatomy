@@ -23,7 +23,7 @@ CITE = "[C]"
 
 
 def fetch(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "paper-writing-anatomy"})
+    req = urllib.request.Request(url, headers={"User-Agent": "paper-opening-anatomy"})
     with urllib.request.urlopen(req, timeout=30) as r:
         return r.read().decode("utf-8", "ignore")
 
@@ -40,7 +40,7 @@ def to_text(s):
 
 
 def split_sentences(t):
-    t = re.sub(r"\b(e\.g|i\.e|et al|Fig|Figs|Tab|Sec|Sect|Eq|cf|vs)\.", r"\1§", t)
+    t = re.sub(r"\b(e\.g|i\.e|et al|Fig|Figs|Tab|Sec|Secs|Sect|Sects|Eq|cf|vs)\.", r"\1§", t)
     parts = re.split(r"(?<=[.?!”’])\s+(?=(?!\[C\])[A-Z“‘(\[])", t)
     # Chỉ tách sau ngoặc kép đóng nếu trong ngoặc đã có dấu kết câu.
     out = []

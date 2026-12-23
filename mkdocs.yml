@@ -1,8 +1,8 @@
 site_name: Giải phẫu abstract và introduction
 site_description: Phân tích văn phong và cách dẫn người đọc của 13 paper được giải 2025-2026
-site_url: https://tuandung222.github.io/paper-writing-anatomy/
-repo_url: https://github.com/tuandung222/paper-writing-anatomy
-repo_name: paper-writing-anatomy
+site_url: https://tuandung222.github.io/paper-opening-anatomy/
+repo_url: https://github.com/tuandung222/paper-opening-anatomy
+repo_name: paper-opening-anatomy
 
 theme:
   name: material

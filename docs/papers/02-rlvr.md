@@ -34,9 +34,9 @@
 
 ## Văn phong
 
-**Dựng lên cho vững rồi mới lật.** Đoạn 1 dành tám câu để trình bày niềm tin ở dạng mạnh nhất, kèm liên hệ với Atari và Go. Người đang tin sẽ gật đầu, nên khi gặp *However* họ tò mò chứ không khó chịu.
+**Dựng lên cho vững rồi mới lật.** Đoạn 1 dành năm câu kể RLVR là gì và vì sao thành công, rồi ba câu (I1.6-I1.8) trình bày niềm tin ở dạng mạnh nhất, bắt đầu từ Atari và Go. Người đang tin sẽ gật đầu, nên khi gặp *However* họ tò mò chứ không khó chịu.
 
-**Câu hỏi có hai lựa chọn rõ ràng.** Câu I2.2 đặt hai khả năng cạnh nhau: học được điều mới, hay chỉ dùng lại thứ sẵn có. Người đọc tự chọn một phe trước khi đọc tiếp, và vì thế muốn biết đáp án.
+**Câu hỏi có hai lựa chọn rõ ràng.** Câu I2.2 đặt hai khả năng cạnh nhau: học được điều mới, hay chỉ dùng lại thứ sẵn có. Câu hỏi có hai cửa rõ ràng dễ khiến người đọc đoán thử, và muốn biết đáp án.
 
 **Đoạn 3 là một chuỗi móc xích.** Muốn trả lời thì phải đo ranh giới → cách đo quen thuộc chỉ đo trung bình → như vậy dễ đánh giá thấp → để khắc phục, dùng pass@k → nghĩa là gì → vì sao chặt chẽ. Mỗi câu xử lý đúng điều câu trước để lại.
 
@@ -45,7 +45,7 @@
 ## Chỗ còn khó đọc
 
 - Một ý được gọi bằng nhiều tên: *capacity*, *boundary*, *coverage*, *scope*, *potential*. Người mới dễ tưởng là các khái niệm khác nhau.
-- Đoạn 9 gần như lặp lại đoạn 4-8.
+- Câu I9.1 lặp lại đoạn 5-8, còn I9.2 gần trùng với A10. Đoạn kết thêm được ít điều mới.
 
 ## Thử áp dụng
 

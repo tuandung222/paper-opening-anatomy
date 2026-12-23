@@ -28,7 +28,7 @@
 | 2 | **Why it matters.** Dữ liệu định hình mô hình, chuyển động cũng vậy | Cách cũ không đủ sao? |
 | 3 | **Why existing methods are limited.** Ba khó khăn, đánh số | Vậy làm thế nào? |
 | 4 | **Our method.** Cơ chế, tác dụng | Đóng góp cụ thể |
-| 5-8 | Bốn đóng góp, ba ý đầu trỏ tới đúng mục, ý cuối có số liệu | Khép bài |
+| 5-8 | Bốn đóng góp, ý nào cũng trỏ tới đúng mục, ý cuối có số liệu | Khép bài |
 
 ## Văn phong
 
@@ -40,7 +40,7 @@
 
 **Khó khăn khớp với lời giải.** Ba khó khăn ở đoạn 3 báo trước những gì phương pháp phải xử lý. Người đọc bước vào mục 3 với danh sách kiểm tra trong đầu.
 
-**Đóng góp song song.** Bốn ý cùng bắt đầu bằng danh động từ (*Proposing*, *Addressing*, *Introducing*, *Showing*). Cấu trúc đều giúp mắt quét nhanh.
+**Đóng góp song song.** Bốn ý cùng bắt đầu bằng danh động từ (*Proposing*, *Addressing*, *Introducing*, *Showing*). Cấu trúc đều giúp mắt quét nhanh. Đổi lại, ba ý đầu kể *việc đã làm* chứ chưa nói *kết luận*. So với [bài 2](02-rlvr.md), nơi mỗi ý là một kết luận.
 
 ## Chỗ còn khó đọc
 

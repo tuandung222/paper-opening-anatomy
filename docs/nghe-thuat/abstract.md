@@ -15,16 +15,16 @@
 
 | Cách mở | Dùng khi | Ví dụ |
 |---|---|---|
-| **Bối cảnh rồi khoảng trống** | Bài phát hiện, bài phân tích | [2](../papers/02-rlvr.md), [3](../papers/03-flexibility-trap.md), [4](../papers/04-lost-in-conversation.md), [6](../papers/06-evaluation-artifacts.md), [11](../papers/11-diffusion-memorize.md), [12](../papers/12-superposition.md), [13](../papers/13-1000-layers.md) |
+| **Bối cảnh, rồi khoảng trống hoặc niềm tin** | Bài phát hiện, bài phân tích | [2](../papers/02-rlvr.md), [3](../papers/03-flexibility-trap.md), [4](../papers/04-lost-in-conversation.md), [6](../papers/06-evaluation-artifacts.md), [11](../papers/11-diffusion-memorize.md), [12](../papers/12-superposition.md), [13](../papers/13-1000-layers.md) |
 | **Vào thẳng vấn đề** | Vấn đề tự nó đã đáng lo hoặc rất rõ | [1](../papers/01-safety-alignment.md), [9](../papers/09-d4rt.md), [10](../papers/10-motion-attribution.md) |
-| **Vào thẳng đóng góp** | Người đọc đã biết rõ bài toán | [5](../papers/05-memorize.md), [7](../papers/07-roll-the-dice.md), [8](../papers/08-vggt.md) |
+| **Vào thẳng đóng góp** | Bài toán đã quen, hoặc chính công cụ mới là điểm hấp dẫn | [5](../papers/05-memorize.md), [7](../papers/07-roll-the-dice.md), [8](../papers/08-vggt.md) |
 
 Người mới viết nên chọn cách đầu. Cách thứ ba nhanh nhất nhưng dễ mất người đọc ngoài ngành.
 
 ## Câu mở đầu
 
-- **Càng ngắn càng tốt.** Bài 4 mở bằng 7 từ, bài 1 bằng 11 từ, bài 11 bằng 13 từ.
-- **Phải đúng và cụ thể.** Kiểu câu "AI đã đạt nhiều thành tựu" hợp với mọi paper, nên không nói gì về paper của bạn.
+- **Ngắn là lợi thế, không phải điều kiện.** Câu đầu của 13 bài dài 7-37 từ, ở giữa là 19. Bài 4 (7 từ) và bài 1 (11 từ) mở gọn nhất.
+- **Nên cụ thể.** Kiểu câu "X đã đạt nhiều thành tựu" hợp với mọi paper, nên không nói gì về paper của bạn. [Bài 11](../papers/11-diffusion-memorize.md) cũng mở như vậy, nhưng chỉ tốn 13 từ rồi nêu câu đố ngay ở câu hai. Nếu buộc phải mở chung chung, hãy làm nhanh như thế.
 
 ## Câu cuối
 
@@ -40,8 +40,8 @@ Câu cuối là câu được nhớ. Có bốn kiểu tốt:
 ## Con số
 
 - Một hoặc hai con số là đủ. Mỗi con số cần mốc so sánh: tăng từ đâu, hơn ai.
-- Đặt con số ở cuối câu.
-- Con số trong abstract phải khớp với intro, hình và bảng. Xem điểm trừ của [bài 4](../papers/04-lost-in-conversation.md).
+- Đặt con số ở cuối hoặc gần cuối câu.
+- Con số trong abstract phải khớp với intro, hình và bảng. Hai bài được giải vẫn để lệch: [bài 4](../papers/04-lost-in-conversation.md) và [bài 6](../papers/06-evaluation-artifacts.md).
 
 ## Khung điền
 

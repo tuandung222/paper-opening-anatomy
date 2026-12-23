@@ -2,7 +2,7 @@
 
 Phân tích cách viết abstract và introduction của 13 paper được giải tại ICLR, ICML, NeurIPS và CVPR 2025-2026: từng câu, từng đoạn, và nghệ thuật dẫn người đọc.
 
-**Trang web:** https://tuandung222.github.io/paper-writing-anatomy/
+**Trang web:** https://tuandung222.github.io/paper-opening-anatomy/
 
 ## Xem ở máy
 
@@ -12,11 +12,11 @@ python3 -m venv .venv
 .venv/bin/mkdocs serve
 ```
 
-Mở http://127.0.0.1:8000/paper-writing-anatomy/
+Mở http://127.0.0.1:8000/paper-opening-anatomy/
 
 ## Đưa lên GitHub Pages
 
-1. Tạo repo `paper-writing-anatomy` trên GitHub, để công khai (Pages cho repo riêng tư cần gói trả phí).
+1. Tạo repo `paper-opening-anatomy` trên GitHub, để công khai (Pages cho repo riêng tư cần gói trả phí).
 2. Vào **Settings → Pages → Build and deployment → Source**, chọn **GitHub Actions**. Làm bước này trước khi push, nếu không lần deploy đầu sẽ lỗi.
 3. Push nhánh `main`. Workflow `.github/workflows/deploy.yml` sẽ build và deploy. Từ đó, mỗi lần push là trang tự cập nhật.
 

@@ -14,7 +14,7 @@
 | A4 | 24 | Kết quả | Liệt kê bốn bài toán. |
 | A5 | 25 | Dùng tiếp được | Giá trị vượt ra ngoài bài này. |
 
-**Nhịp:** chỉ 5 câu, 132 từ, ngắn nhất trong 13 bài. Không có câu bối cảnh nào. Cách này hợp khi người đọc đã biết rõ bài toán.
+**Nhịp:** chỉ 5 câu, 132 từ, ngắn nhất trong 13 bài. Không câu nào chỉ dành để nêu bối cảnh. Cách này hợp khi người đọc đã biết rõ bài toán.
 
 ## Introduction, từng đoạn
 
@@ -32,7 +32,7 @@
 
 ## Văn phong
 
-**Lịch sử có hướng đi.** Đoạn 1 dùng các mốc nối nhau: *Traditionally*, *often*, *increasingly tight*, *Even so*. Đó không phải danh sách trích dẫn, mà là một xu thế đang chạy về phía bài này. Đến câu hỏi ở đoạn 2, người đọc đã nghiêng về câu trả lời có.
+**Lịch sử có hướng đi.** Đoạn 1 dùng các mốc nối nhau: *Traditionally*, *often*, *increasingly tight*, *Even so*. Đó không phải danh sách trích dẫn, mà là một xu thế đang chạy về phía bài này. Vì vậy câu hỏi ở đoạn 2 nghe như bước kế tiếp tự nhiên.
 
 **Câu ngắn đặt ở chỗ đáng khoe.** Sau hai câu 31 và 19 từ là hai câu liên tiếp 10 từ (I3.4 và I3.5): chạy một lượt, vài giây; và thường hơn cả cách tối ưu. Điểm mạnh nhất được nói bằng câu ngắn nhất.
 
@@ -43,7 +43,7 @@
 ## Chỗ còn khó đọc
 
 - Danh sách đầu ra (camera, depth, point map, track) và cụm *một, vài, hàng trăm* ảnh xuất hiện lặp lại nhiều lần trong abstract và intro.
-- Đoạn 6 gộp ba đóng góp vào ba câu dài liền nhau. Xuống dòng từng ý sẽ dễ quét hơn.
+- Đoạn 6 gộp ba đóng góp vào ba câu liền nhau (50, 26 và 35 từ). Xuống dòng từng ý sẽ dễ quét hơn.
 
 ## Thử áp dụng
 

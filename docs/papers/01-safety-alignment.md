@@ -26,18 +26,18 @@
 |---|---|---|
 | 1 | Alignment quan trọng nhưng dễ vỡ | Câu cuối nói cần hiểu *vì sao* nó dễ vỡ, nên đoạn 2 buộc phải trả lời |
 | 2 | Trả lời: chỉ sâu vài token. Ví dụ, đặt tên, nêu khái niệm đối lập | Câu cuối báo trước có ba đóng góp |
-| 3 | Đóng góp 1: chứng minh vấn đề có thật | Mở bằng *First* |
-| 4 | Đóng góp 2: làm alignment sâu hơn | Mở bằng *Second* |
-| 5 | Đóng góp 3: bảo vệ các token đầu | Mở bằng *Third* |
+| 3 | Đóng góp 1: chứng minh vấn đề có thật | Đoạn sau mở bằng *Second* |
+| 4 | Đóng góp 2: làm alignment sâu hơn | Đoạn sau mở bằng *Third* |
+| 5 | Đóng góp 3: bảo vệ các token đầu | Đoạn sau mở bằng *Overall* |
 | 6 | Gói lại quanh cặp nông/sâu | Khép bài |
 
 ## Văn phong
 
-**Ví dụ đến ngay sau câu trừu tượng.** Đoạn 2 mở bằng câu 47 từ, nặng nhất cả intro. Tác giả không giải thích thêm bằng lý thuyết mà cho ngay một tình huống: người dùng hỏi điều nguy hại và ép mô hình bắt đầu bằng lời đồng ý. Người đọc hiểu cơ chế qua ví dụ, rồi mới gặp cái tên.
+**Ví dụ đến sớm.** Đoạn 2 mở bằng câu 47 từ, nặng nhất cả intro, rồi một câu nêu hệ quả. Đến câu thứ ba đã có tình huống cụ thể: người dùng hỏi điều nguy hại và ép mô hình bắt đầu bằng lời đồng ý. Người đọc hiểu cơ chế qua ví dụ, rồi mới gặp cái tên.
 
 **Cặp đối lập làm khung.** Có *shallow* thì có ngay *deep* ở câu kế tiếp. Từ đó mỗi thí nghiệm chỉ cần nói nó thuộc phía nào.
 
-**Ẩn dụ không gian nhất quán.** Nông, sâu, làm sâu thêm: mọi động từ về sau đều cùng một hình ảnh, nên người đọc không phải học thêm từ mới.
+**Ẩn dụ không gian nhất quán.** Nông, sâu, làm sâu thêm: nhiều cụm từ về sau dùng tiếp hình ảnh này (*deeper*, *deepening*, *a few tokens deep*), nên người đọc ít phải học từ mới.
 
 **Liều lượng khẳng định.** Tác giả nói rất chắc về hiện tượng, nhưng dè dặt về phạm vi (*largely*, *many of*, *often*). Chắc chắn ở chỗ có số liệu, dè dặt ở chỗ suy rộng.
 

@@ -4,12 +4,12 @@ Trang này mổ xẻ cách viết **abstract** và **introduction** của 13 pap
 
 ## Câu trả lời ngắn
 
-Không phải vì câu ngắn. Trung bình mỗi câu trong intro của 13 bài dài **17-27 từ**, có câu hơn 50 từ. Chúng dễ đọc nhờ bốn điều:
+Không phải vì câu ngắn. Trung bình mỗi câu trong intro của 13 bài dài **17-27 từ**, có câu hơn 50 từ. Đọc kỹ thì thấy bốn điều lặp lại:
 
 1. **Mỗi câu bắt đầu từ thứ người đọc vừa biết**, rồi mới đưa ra thứ mới.
 2. **Mỗi đoạn trả lời câu hỏi mà đoạn trước vừa gợi ra.**
-3. **Câu ngắn được để dành cho chỗ quan trọng nhất.**
-4. **Mỗi ý có một cái tên, và cái tên đó không đổi.**
+3. **Câu ngắn thì hiếm, và hay nằm ở chỗ quan trọng.** Chỉ 3 trong 13 abstract có câu từ 12 từ trở xuống.
+4. **Ý chính có một cái tên, và những bài tốt nhất giữ nguyên tên đó đến cuối.**
 
 ## Đọc theo nhu cầu
 
@@ -32,7 +32,7 @@ Không phải vì câu ngắn. Trung bình mỗi câu trong intro của 13 bài 
 | [6. Evaluation Artifacts](papers/06-evaluation-artifacts.md) | NeurIPS 2026 | Thu hẹp từ rộng xuống cụ thể |
 | [7. Roll the dice](papers/07-roll-the-dice.md) | ICML 2025 | Viết chặt về điều mơ hồ |
 | [8. VGGT](papers/08-vggt.md) | CVPR 2025 | Để sự đơn giản tự nói |
-| [9. D4RT](papers/09-d4rt.md) | CVPR 2026 | Intro ngắn, đổi câu hỏi |
+| [9. D4RT](papers/09-d4rt.md) | CVPR 2026 | Intro ngắn, đổi cách nhìn bài toán |
 | [10. Motion Attribution](papers/10-motion-attribution.md) | ICML 2026 | Khuôn intro dễ dùng lại nhất |
 | [11. Why Diffusion Models Don't Memorize](papers/11-diffusion-memorize.md) | NeurIPS 2025 | Dẫn bằng phép loại trừ |
 | [12. Superposition](papers/12-superposition.md) | NeurIPS 2025 | Hai trường hợp đối xứng |
@@ -45,4 +45,9 @@ Không phải vì câu ngắn. Trung bình mỗi câu trong intro của 13 bài 
 - **A3** là câu thứ 3 của abstract. **I2.5** là câu thứ 5, đoạn thứ 2 của introduction. Hãy mở paper gốc bên cạnh khi đọc.
 - Biểu đồ nhịp câu: mỗi cột là một câu, cột càng cao câu càng dài, số bên dưới là số đoạn. <span class="key key-short"></span> ≤12 từ, <span class="key key-mid"></span> 13-34 từ, <span class="key key-long"></span> ≥35 từ.
 - Trang này diễn giải lại nội dung chứ không chép nguyên văn. Các câu tiếng Anh trong khung mẫu là do trang này tự viết.
+
+## Giới hạn
+
+- **Giải thưởng trao cho nghiên cứu, không trao cho câu văn.** Trang này cũng không so với các bài viết kém. Vì vậy hãy coi đây là quan sát từ 13 ví dụ tốt, không phải bằng chứng rằng viết như thế thì sẽ được giải.
+- **Bài được giải vẫn có chỗ viết chưa hay.** Mỗi trang đều có mục *Chỗ còn khó đọc*. Đừng bắt chước tất cả.
 - Nhận xét về văn phong là ý kiến phân tích, không phải đánh giá của hội đồng trao giải. Phân tích dựa trên bản arXiv, có thể khác bản chính thức.

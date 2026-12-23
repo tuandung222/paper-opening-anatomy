@@ -33,7 +33,7 @@
 
 ## Văn phong
 
-**Hai trường hợp, hai câu cùng khuôn.** Yếu là chỉ giữ đặc trưng hay gặp, bỏ phần còn lại. Mạnh là giữ tất cả nhưng chồng lên nhau. Người đọc chỉ cần hiểu một trường hợp, trường hợp kia tự rõ.
+**Hai trường hợp soi gương.** Rõ nhất ở A5 và A6: *When superposition is weak*, rồi *In contrast, under strong superposition*, cùng nói loss phụ thuộc vào gì. Intro lặp lại cặp này ở I4.4 và I4.7: yếu là chỉ giữ đặc trưng hay gặp, mạnh là giữ được nhiều hơn hẳn nhưng chồng lên nhau. Người đọc chỉ cần hiểu một trường hợp, trường hợp kia tự rõ.
 
 **Con số làm ý trừu tượng thành cụ thể.** Đoạn 3 nói hơn năm mươi nghìn token phải nằm trong không gian vài nghìn chiều. Không cần công thức, ai cũng thấy là chật.
 

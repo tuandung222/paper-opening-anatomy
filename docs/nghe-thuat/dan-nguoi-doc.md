@@ -1,6 +1,6 @@
 # Nghệ thuật dẫn người đọc
 
-Mười hai kỹ thuật dưới đây lặp lại nhiều lần trong 13 bài. Các ví dụ trước/sau do trang này tự viết, cùng nói về một đề tài giả định (bộ nhớ đệm cho hệ thống tìm kiếm) để bạn dễ so sánh.
+Mười hai kỹ thuật dưới đây rút ra từ 13 bài. Có kỹ thuật gặp ở nhiều bài, có kỹ thuật chỉ thấy rõ ở một bài; mục **Xem** ghi đúng chỗ. Các ví dụ trước/sau do trang này tự viết, cùng nói về một đề tài giả định (bộ nhớ đệm cho hệ thống tìm kiếm) để bạn dễ so sánh.
 
 ## Nối câu với câu
 
@@ -46,7 +46,7 @@ Trong một đoạn, giữ chủ ngữ của các câu xoay quanh một đối t
 
 > We propose FreshCache. It predicts when each entry will expire. Its predictions cut user-visible errors.
 
-**Xem:** [D4RT](../papers/09-d4rt.md), A3-A6.
+**Xem:** [D4RT](../papers/09-d4rt.md), A3-A6; [VGGT](../papers/08-vggt.md), I3.3-I3.5 với *VGGT*, *It*, *it*.
 
 ### 4. Từ nối chỉ đúng hướng
 
@@ -76,13 +76,13 @@ Câu ngắn chỉ mạnh khi đứng cạnh câu dài. Dùng nó cho tên gọi,
 
 > Across search, chat and recommendation workloads, most cached errors come from a small number of entries. We call this silent staleness.
 
-**Xem:** [Safety Alignment](../papers/01-safety-alignment.md), A3-A4 (36 rồi 9 từ); [Evaluation Artifacts](../papers/06-evaluation-artifacts.md), A8 (7 từ); [VGGT](../papers/08-vggt.md), I3.4-I3.5.
+**Xem:** [Safety Alignment](../papers/01-safety-alignment.md), A3-A4 (36 rồi 9 từ); [Evaluation Artifacts](../papers/06-evaluation-artifacts.md), A8 (7 từ); [VGGT](../papers/08-vggt.md), I3.4-I3.5. Đây là kỹ thuật để dùng một hai lần, không phải quy định: nhiều bài được giải không có câu nào dưới 13 từ trong abstract.
 
 ### 6. Đoạn một câu làm bản lề
 
 Khi câu chuyện chuyển từ *cái gì* sang *vì sao*, một câu đứng riêng báo cho mắt biết sắp có khúc quanh. Mỗi intro chỉ nên có một.
 
-**Xem:** [Flexibility Trap](../papers/03-flexibility-trap.md), đoạn 4.
+**Xem** (ví dụ duy nhất trong bộ này)**:** [Flexibility Trap](../papers/03-flexibility-trap.md), đoạn 4.
 
 ### 7. Câu dài phải có tay vịn
 
@@ -96,7 +96,7 @@ Câu dài đọc được khi có chỗ bám: dấu hai chấm, (i)(ii)(iii), ho
 
 > Existing policies fail for three reasons: (i) they treat all entries alike, (ii) they ignore query frequency, and (iii) they need manual tuning for each workload.
 
-**Xem:** [Motion Attribution](../papers/10-motion-attribution.md), đoạn 3.
+**Xem:** [Motion Attribution](../papers/10-motion-attribution.md), I3.4; [Lost in Conversation](../papers/04-lost-in-conversation.md), đoạn 6; [Roll the dice](../papers/07-roll-the-dice.md), A3.
 
 ## Giữ người đọc
 
@@ -156,4 +156,4 @@ Chắc ở chỗ có số liệu, dè dặt ở chỗ suy rộng. Một câu ch�
 
 > FreshCache cuts errors by 40% on our three workloads. We expect similar gains wherever entries expire at uneven rates.
 
-**Xem:** [Flexibility Trap](../papers/03-flexibility-trap.md), luôn ghi rõ phạm vi là toán và lập trình.
+**Xem:** [Flexibility Trap](../papers/03-flexibility-trap.md), nhắc lại phạm vi *general reasoning tasks* ở hầu hết các khẳng định chính.

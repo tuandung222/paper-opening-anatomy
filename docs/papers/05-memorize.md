@@ -24,8 +24,8 @@
 | Đoạn | Nhiệm vụ | Móc sang đoạn sau |
 |---|---|---|
 | 1 | Đặt hai con số cạnh nhau: mô hình 32GB, dữ liệu 7TB | Vậy nó nhớ được bao nhiêu? |
-| 2 | Hai cách nghiên cứu hiện có | Cả hai đều có vấn đề |
-| 3 | Vì sao cách cũ sai, kết bằng ví dụ phép cộng | Cần định nghĩa khác |
+| 2 | Hai cách nghiên cứu hiện có | Đoạn sau xét kỹ cách thứ nhất |
+| 3 | Vì sao sinh ra được chưa chắc là đã thuộc, kết bằng ví dụ phép cộng | Cần định nghĩa khác |
 | 4 | Định nghĩa mới bằng độ nén, tách hai thành phần | Đo thử xem |
 | 5 | Thử trên chuỗi ngẫu nhiên, ra con số | Còn văn bản thật? |
 | 6 | Văn bản thật: đầy rồi mới khái quát | Dùng được gì? |
@@ -37,13 +37,14 @@
 
 **Ví dụ nhỏ nhất có thể.** Để chứng minh sinh ra được chưa chắc là đã thuộc, tác giả chỉ cần phép cộng: mô hình trả lời đúng mà chưa từng thấy phép tính đó. Một câu, không cần thuật ngữ.
 
-**Hai đoạn liền nhau cùng một câu mở.** I3.4 và I4.1 đều bắt đầu bằng ý "để giải quyết vấn đề này": lần đầu là người khác vá, lần sau là tác giả đề xuất. Sự lặp lại làm nổi bật khác biệt.
+**Một cụm mở, dùng hai lần.** I3.4 và I4.1 đều bắt đầu bằng ý "để giải quyết vấn đề này": lần đầu là người khác vá, lần sau là tác giả đề xuất. Sự lặp lại làm nổi bật khác biệt.
 
 **Từ dễ đến khó.** *First eliminate*, *then repeat*, *finally*. Ba đoạn 5-7 dùng ba mốc rõ ràng, người đọc luôn biết mình ở đâu.
 
 ## Chỗ còn khó đọc
 
 - Abstract gọi hiện tượng là *grokking*, còn intro nói về *double descent*. Đây là hai thuật ngữ khác nhau, cần chọn một hoặc giải thích mối liên hệ.
+- Đoạn 2 giới thiệu hai hướng, nhưng đoạn 3 chỉ phê bình hướng *extraction*. Hướng *membership inference* bị bỏ lửng đến tận đoạn 7.
 - Cuối đoạn 4 là phần so sánh với một công trình trước ở mức chi tiết, hợp với Related Work hơn.
 
 ## Thử áp dụng

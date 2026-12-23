@@ -56,7 +56,7 @@ Hợp với bài phương pháp có kết quả mạnh.
 ## Danh sách đóng góp
 
 - **Viết thành kết luận, không viết thành công việc.** "Chúng tôi phân tích X" nói bạn bận gì. "X gây ra Y" nói người đọc nhận được gì. Xem [bài 2](../papers/02-rlvr.md), đoạn 5-8.
-- **Các ý cùng một khuôn câu**, mỗi ý trỏ tới đúng mục. Xem [bài 10](../papers/10-motion-attribution.md).
+- **Các ý cùng một khuôn câu**, mỗi ý trỏ tới đúng mục. [Bài 10](../papers/10-motion-attribution.md) làm rất đều, dù ba ý đầu còn viết theo kiểu công việc. Tốt nhất là ghép hai bài: khuôn đều của bài 10, nội dung kết luận của bài 2.
 - **Đừng chép lại abstract.** Đây là lỗi hay gặp nhất, kể cả trong các bài được giải ([6](../papers/06-evaluation-artifacts.md), [7](../papers/07-roll-the-dice.md)).
 
 ## Đoạn giới thiệu bố cục
