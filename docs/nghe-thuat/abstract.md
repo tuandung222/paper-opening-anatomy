@@ -19,6 +19,20 @@
 | **Vào thẳng vấn đề** | Vấn đề tự nó đã đáng lo hoặc rất rõ | [1](../papers/01-safety-alignment.md), [9](../papers/09-d4rt.md), [10](../papers/10-motion-attribution.md) |
 | **Vào thẳng đóng góp** | Bài toán đã quen, hoặc chính công cụ mới là điểm hấp dẫn | [5](../papers/05-memorize.md), [7](../papers/07-roll-the-dice.md), [8](../papers/08-vggt.md) |
 
+**Bối cảnh trước**
+
+> The success of today's large language models (LLMs) depends on the observation that larger models perform better.<br><small>[Superposition, A1](../papers/12-superposition.md#a1)</small>
+
+> However, the origin of this neural scaling law, that loss decreases as a power law with model size, remains unclear.<br><small>[Superposition, A2](../papers/12-superposition.md#a2)</small>
+
+**Vào thẳng vấn đề**
+
+> The safety alignment of current Large Language Models (LLMs) is vulnerable.<br><small>[Safety Alignment, A1](../papers/01-safety-alignment.md#a1)</small>
+
+**Vào thẳng đóng góp**
+
+> We present VGGT, a feed-forward neural network that directly infers all key 3D attributes of a scene, including camera parameters, point maps, depth maps, and 3D point tracks, from one, a few, or hundreds of its views.<br><small>[VGGT, A1](../papers/08-vggt.md#a1)</small>
+
 Người mới viết nên chọn cách đầu. Cách thứ ba nhanh nhất nhưng dễ mất người đọc ngoài ngành.
 
 ## Câu mở đầu
@@ -36,6 +50,18 @@ Câu cuối là câu được nhớ. Có bốn kiểu tốt:
 | Nói lại phát hiện bằng lời thường | [4](../papers/04-lost-in-conversation.md) |
 | Điều bất ngờ còn lại | [13](../papers/13-1000-layers.md) |
 | Phạm vi áp dụng rộng hơn | [8](../papers/08-vggt.md), [12](../papers/12-superposition.md) |
+
+**Thông điệp**
+
+> Overall, we advocate that future safety alignment should be made more than just a few tokens deep.<br><small>[Safety Alignment, A10](../papers/01-safety-alignment.md#a10)</small>
+
+**Lời thường**
+
+> In simpler terms, we discover that *when LLMs take a wrong turn in a conversation, they get lost and do not recover*.<br><small>[Lost in Conversation, A8](../papers/04-lost-in-conversation.md#a8)</small>
+
+**Điều bất ngờ còn lại**
+
+> Increasing the model depth not only increases success rates but also qualitatively changes the behaviors learned.<br><small>[1000 Layers, A6](../papers/13-1000-layers.md#a6)</small>
 
 ## Con số
 

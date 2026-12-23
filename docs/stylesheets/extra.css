@@ -1,5 +1,4 @@
 :root {
-  --md-text-font: "Avenir Next", "Segoe UI", system-ui, sans-serif;
   --rhythm-short: #e8590c;
   --rhythm-mid: #8fa8a4;
   --rhythm-long: #0b7a6b;
@@ -9,8 +8,32 @@
   --rhythm-mid: #5f7672;
   --rhythm-long: #38d9b9;
 }
-.md-typeset { font-size: .82rem; line-height: 1.7; }
-.md-typeset table:not([class]) { font-size: .74rem; }
+/* Chữ: 17px, dòng khoảng 75-80 ký tự, tương phản đủ để đọc lâu */
+.md-typeset { font-size: .85rem; line-height: 1.75; }
+.md-typeset :is(p, ul, ol, blockquote, .admonition) { max-width: 32rem; }
+.md-typeset td p { max-width: none; }
+.md-typeset table:not([class]) { font-size: .77rem; line-height: 1.6; }
+
+.md-typeset :is(h1, h2, h3) { color: var(--md-default-fg-color); font-weight: 700; letter-spacing: 0; }
+.md-typeset h1 { font-size: 1.6rem; line-height: 1.3; }
+.md-typeset h2 { font-size: 1.2rem; margin-top: 2.2em; }
+.md-typeset h3 { font-size: 1rem; }
+
+/* Câu mẫu tiếng Anh: đứng thẳng, đậm màu, có nền để tách khỏi lời giảng */
+.md-typeset blockquote {
+  color: var(--md-default-fg-color);
+  background: var(--md-code-bg-color);
+  padding: .4rem .9rem;
+}
+[dir] .md-typeset blockquote { border-color: var(--rhythm-long); }
+.md-typeset blockquote em { font-style: normal; }
+.md-typeset blockquote > :first-child { margin-top: 0; }
+.md-typeset blockquote > :last-child { margin-bottom: 0; }
+
+.md-typeset table:not([class]) th { min-width: 0; white-space: nowrap; }
+.md-typeset table:not([class]) tr:has(:nth-child(6)) > * { white-space: normal; padding-inline: .6em; }
+.md-typeset a:not(.headerlink) { color: var(--rhythm-long); }
+.md-typeset a:not(.headerlink):hover { color: var(--md-accent-fg-color); }
 
 .rhythm { overflow-x: auto; margin: 1.2em 0; }
 .rhythm svg { display: block; height: auto; max-width: none; }
@@ -23,3 +46,18 @@
 .key-short { background: var(--rhythm-short); }
 .key-mid { background: var(--rhythm-mid); }
 .key-long { background: var(--rhythm-long); }
+
+/* Khối phân tích từng câu: câu gốc trước, lời bình sau */
+.cau { max-width: 34rem; margin: 1.6rem 0; }
+.md-typeset .cau p { margin: .45rem 0; }
+.md-typeset .cau .nhan { color: var(--rhythm-long); }
+.md-typeset .cau .nhan small { color: var(--md-default-fg-color--light); margin-left: .3em; }
+.md-typeset .cau blockquote { font-size: .92rem; line-height: 1.7; margin: .3rem 0 .6rem; }
+.md-typeset .cau blockquote em, .md-typeset .cau blockquote i { font-style: italic; }
+.md-typeset .so { color: var(--rhythm-long); font-size: .8em; margin-right: .25em; }
+.md-typeset mark { background: #ffe8a3; color: inherit; padding: .05em .15em; border-radius: 3px; }
+[data-md-color-scheme="slate"] .md-typeset mark { background: #5c4a12; }
+.md-typeset .dongmau { font-size: .8rem; }
+.md-typeset .mau { background: var(--rhythm-long); color: #fff; font-size: .68rem; font-weight: 700; padding: .12em .5em; border-radius: 3px; margin-right: .35em; }
+[data-md-color-scheme="slate"] .md-typeset .mau { color: #10201d; }
+.md-typeset .admonition, .md-typeset details { font-size: .8rem; max-width: 34rem; }

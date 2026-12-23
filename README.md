@@ -1,6 +1,6 @@
 # Giải phẫu abstract và introduction
 
-Phân tích cách viết abstract và introduction của 13 paper được giải tại ICLR, ICML, NeurIPS và CVPR 2025-2026: từng câu, từng đoạn, và nghệ thuật dẫn người đọc.
+Học scientific writing qua abstract và introduction của 13 paper được giải tại ICLR, ICML, NeurIPS và CVPR 2025-2026: câu gốc kèm phân tích, nghệ thuật dẫn người đọc, mẫu câu, từ vựng, lỗi hay gặp và bài tập có đáp án.
 
 **Trang web:** https://tuandung222.github.io/paper-opening-anatomy/
 
@@ -31,4 +31,6 @@ Nếu dùng tài khoản hoặc tên repo khác, sửa `site_url` và `repo_url`
 
 ## Về bản quyền
 
-Repo chỉ chứa phân tích, số đo và khung câu tự viết. Không lưu nội dung hay hình của paper gốc. Bản quyền các paper thuộc về tác giả của chúng.
+- **Abstract** được trích nguyên văn từ metadata của arXiv, phát hành theo [CC0](https://info.arxiv.org/help/license/index.html).
+- **Introduction** không được chép lại; các trang chỉ phân tích và dẫn link tới đúng đoạn trên arXiv. Bản quyền thuộc về tác giả. Trước khi trích thêm, hãy xem giấy phép của từng bài ở trang arXiv.
+- Phân tích, số đo, mẫu câu và bài tập là của repo này.

@@ -1,6 +1,6 @@
 # Giải phẫu abstract và introduction
 
-Trang này mổ xẻ cách viết **abstract** và **introduction** của 13 paper được giải tại ICLR, ICML, NeurIPS và CVPR 2025-2026. Câu hỏi duy nhất: **vì sao đọc chúng lại dễ theo dõi đến vậy?**
+Trang này dạy **scientific writing** qua việc mổ xẻ **abstract** và **introduction** của 13 paper được giải tại ICLR, ICML, NeurIPS và CVPR 2025-2026. Câu hỏi duy nhất: **vì sao đọc chúng lại dễ theo dõi đến vậy?**
 
 ## Câu trả lời ngắn
 
@@ -18,7 +18,11 @@ Không phải vì câu ngắn. Trung bình mỗi câu trong intro của 13 bài 
 | Viết câu văn trôi hơn | [Nghệ thuật dẫn người đọc](nghe-thuat/dan-nguoi-doc.md) |
 | Viết abstract | [Khuôn abstract](nghe-thuat/abstract.md) |
 | Viết introduction | [Khuôn introduction](nghe-thuat/introduction.md) |
-| Sửa bản nháp đã có | [Thực hành và checklist](thuc-hanh.md) |
+| Tìm mẫu câu để dùng ngay | [Pattern và mẫu câu](luyen-viet/mau-cau.md) |
+| Chọn từ cho đúng | [Từ vựng](luyen-viet/tu-vung.md) |
+| Tránh lỗi dịch từ tiếng Việt | [Lỗi hay gặp](luyen-viet/loi-thuong-gap.md) |
+| Luyện tập | [Bài tập có đáp án](luyen-viet/bai-tap.md) |
+| Sửa bản nháp đã có | [Quy trình và checklist](thuc-hanh.md) |
 
 ## 13 paper
 
@@ -42,9 +46,11 @@ Không phải vì câu ngắn. Trung bình mỗi câu trong intro của 13 bài 
 
 ## Quy ước
 
-- **A3** là câu thứ 3 của abstract. **I2.5** là câu thứ 5, đoạn thứ 2 của introduction. Hãy mở paper gốc bên cạnh khi đọc.
+- **A3** là câu thứ 3 của abstract. **I2.5** là câu thứ 5, đoạn thứ 2 của introduction. Trong trang từng paper, số đoạn của introduction là link mở đúng đoạn đó trên arXiv.
 - Biểu đồ nhịp câu: mỗi cột là một câu, cột càng cao câu càng dài, số bên dưới là số đoạn. <span class="key key-short"></span> ≤12 từ, <span class="key key-mid"></span> 13-34 từ, <span class="key key-long"></span> ≥35 từ.
-- Trang này diễn giải lại nội dung chứ không chép nguyên văn. Các câu tiếng Anh trong khung mẫu là do trang này tự viết.
+- **Abstract được trích nguyên văn**, vì arXiv phát hành phần mô tả bài báo, gồm cả abstract, theo [CC0](https://info.arxiv.org/help/license/index.html). Chỗ ==tô vàng== là cụm đáng học.
+- **Introduction không được chép lại**, vì vẫn thuộc bản quyền tác giả. Hãy bấm số đoạn để đọc bản gốc song song.
+- Các khung *Mẫu*, câu điền thử và bài tập là do trang này tự viết, trừ khi có ghi nguồn.
 
 ## Giới hạn
 

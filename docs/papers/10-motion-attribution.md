@@ -6,15 +6,91 @@
 
 ## Abstract, từng câu
 
-| Câu | Từ | Nhiệm vụ | Vì sao đọc trôi |
-|---|--:|---|---|
-| A1 | 18 | Khoảng trống | *Despite*: tiến bộ và lỗ hổng trong cùng một câu. |
-| A2 | 24 | Phương pháp | Tên, giải nghĩa tên, loại phương pháp, quy mô. |
-| A3 | 13 | Dùng để làm gì | Câu ngắn nhất, ngay sau câu nhiều thuật ngữ. |
-| A4 | 18 | Cách hoạt động | Tách chuyển động khỏi hình thức. |
-| A5 | 21 | Tác dụng | Từ xếp hạng dữ liệu tới chọn dữ liệu. |
-| A6 | 28 | Con số | Tỷ lệ người chấm thích hơn, kèm mốc so sánh. |
-| A7 | 27 | Tính mới | *To our knowledge*: khẳng định là đầu tiên, có chừa đường lui. |
+??? quote "Đọc cả abstract một mạch trước đã"
+    Despite the rapid progress of video generation models, the role of data in influencing motion is poorly understood. We present Motive (MOTIon attribution for Video gEneration), a motion-centric, gradient-based data attribution framework that scales to modern, large, high-quality video datasets and models. We use this to study which fine-tuning clips improve or degrade temporal dynamics. Motive isolates temporal dynamics from static appearance via motion-weighted loss masks, yielding efficient and scalable motion-specific influence computation. On text-to-video models, Motive identifies clips that strongly affect motion and guides data curation that improves temporal consistency and physical plausibility. With Motive-selected high-influence data, our method improves both motion smoothness and dynamic degree on VBench, achieving a 74.1% human preference win rate compared with the pretrained base model. To our knowledge, this is the first framework to attribute motion rather than visual appearance in video generative models and to use it to curate fine-tuning data.
+
+<div class="cau" markdown>
+
+**A1** Khoảng trống <small>18 từ</small>
+{ .nhan #a1 }
+
+> ==Despite the rapid progress of== video generation models, the role of data in influencing motion ==is poorly understood==.
+
+*Despite* cho phép khen và chê trong cùng một câu. *Poorly understood* đứng cuối câu, nên khoảng trống là điều người đọc nhớ.
+
+<span class="mau">Mẫu</span> Despite rapid progress in [field], the role of [factor] is poorly understood.
+{ .dongmau }
+
+</div>
+
+<div class="cau" markdown>
+
+**A2** Phương pháp <small>24 từ</small>
+{ .nhan #a2 }
+
+> ==We present Motive== (MOTIon attribution for Video gEneration), a motion-centric, gradient-based data attribution framework ==that scales to== modern, large, high-quality video datasets and models.
+
+Tên và cách ghép tên, loại phương pháp, quy mô. *Scales to* trả lời trước câu hỏi 'chạy được trên mô hình lớn không?'. Nhiều tính từ xếp hàng trước *framework* và *datasets* làm câu hơi nặng.
+
+</div>
+
+<div class="cau" markdown>
+
+**A3** Dùng để làm gì <small>13 từ</small>
+{ .nhan #a3 }
+
+> ==We use this to study which== fine-tuning clips improve or degrade temporal dynamics.
+
+Mười ba từ, ngắn nhất abstract, ngay sau câu nhiều thuật ngữ nhất. *Improve or degrade* cho thấy phương pháp chỉ ra cả dữ liệu tốt lẫn dữ liệu hại.
+
+</div>
+
+<div class="cau" markdown>
+
+**A4** Cách hoạt động <small>18 từ</small>
+{ .nhan #a4 }
+
+> Motive ==isolates temporal dynamics from static appearance== via motion-weighted loss masks, yielding efficient and scalable ==motion-specific influence computation==.
+
+*Isolates X from Y via Z* là khuôn gọn để nói cơ chế. Phần đuôi *motion-specific influence computation* dồn ba từ chuyên môn vào một cụm; viết *computes how each clip influences motion* sẽ dễ hơn.
+
+</div>
+
+<div class="cau" markdown>
+
+**A5** Tác dụng <small>21 từ</small>
+{ .nhan #a5 }
+
+> On text-to-video models, Motive ==identifies clips that strongly affect motion== and ==guides data curation== that improves temporal consistency and physical plausibility.
+
+Hai động từ nối tiếp: *identifies* (tìm ra) rồi *guides* (dùng để chọn). Từ phân tích đi tới hành động.
+
+</div>
+
+<div class="cau" markdown>
+
+**A6** Con số <small>28 từ</small>
+{ .nhan #a6 }
+
+> With Motive-selected high-influence data, our method improves both motion smoothness and dynamic degree on VBench, achieving a ==74.1%== human preference win rate ==compared with the pretrained base model==.
+
+Con số có đủ mốc: hơn *mô hình gốc*, đo bằng *người chấm*. Thiếu một trong hai thì 74,1% không có nghĩa.
+
+</div>
+
+<div class="cau" markdown>
+
+**A7** Tính mới <small>27 từ</small>
+{ .nhan #a7 }
+
+> ==To our knowledge, this is the first== framework to attribute motion ==rather than== visual appearance in video generative models and to use it to curate fine-tuning data.
+
+*To our knowledge* chừa đường lui cho chữ *first*. *Rather than visual appearance* nói rõ đầu tiên ở điểm nào, nên khẳng định hẹp mà chắc.
+
+<span class="mau">Mẫu</span> To our knowledge, this is the first [framework] to [do X] rather than [do Y].
+{ .dongmau }
+
+</div>
 
 **Nhịp:** câu nhiều thuật ngữ (A2) đi trước câu đơn giản (A3). Người đọc được nghỉ trước khi vào cơ chế.
 
@@ -22,13 +98,15 @@
 
 --8<-- "10-motion-attribution.html"
 
+Bấm số đoạn để mở đúng đoạn đó trên arXiv, rồi đọc song song với phần phân tích.
+
 | Đoạn | Nhiệm vụ | Móc sang đoạn sau |
 |---|---|---|
-| 1 | Chuyển động là linh hồn của video. Câu hỏi nghiên cứu tách riêng một dòng | Vì sao phải quan tâm? |
-| 2 | **Why it matters.** Dữ liệu định hình mô hình, chuyển động cũng vậy | Cách cũ không đủ sao? |
-| 3 | **Why existing methods are limited.** Ba khó khăn, đánh số | Vậy làm thế nào? |
-| 4 | **Our method.** Cơ chế, tác dụng | Đóng góp cụ thể |
-| 5-8 | Bốn đóng góp, ý nào cũng trỏ tới đúng mục, ý cuối có số liệu | Khép bài |
+| [1 ↗](https://arxiv.org/html/2601.08828v2#S1.p1.1) | Chuyển động là linh hồn của video. Câu hỏi nghiên cứu tách riêng một dòng | Vì sao phải quan tâm? |
+| [2 ↗](https://arxiv.org/html/2601.08828v2#S1.p1.3) | **Why it matters.** Dữ liệu định hình mô hình, chuyển động cũng vậy | Cách cũ không đủ sao? |
+| [3 ↗](https://arxiv.org/html/2601.08828v2#S1.p2.1) | **Why existing methods are limited.** Ba khó khăn, đánh số | Vậy làm thế nào? |
+| [4 ↗](https://arxiv.org/html/2601.08828v2#S1.p3.1) | **Our method.** Cơ chế, tác dụng | Đóng góp cụ thể |
+| [5-8 ↗](https://arxiv.org/html/2601.08828v2#S1.I1.i1.p1.1) | Bốn đóng góp, ý nào cũng trỏ tới đúng mục, ý cuối có số liệu | Khép bài |
 
 ## Văn phong
 
