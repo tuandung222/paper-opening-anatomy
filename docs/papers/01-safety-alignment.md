@@ -38,7 +38,7 @@ Dài đúng bằng A1. *Relatively simple* và *even benign* làm người đọ
 
 > ==We argue that== many of these vulnerabilities are related to ==a shared underlying issue:== safety alignment can take shortcuts, wherein the alignment adapts a model's generative distribution primarily over ==only its very first few output tokens==.
 
-Câu dài đầu tiên. *Many of these vulnerabilities* nối ngược về A1-A2, còn *a shared underlying issue* báo sắp có lời giải thích. Dấu hai chấm mở ra lời giải thích đó. Ba từ *only its very first* thu hẹp dần, đến *few output tokens* thì chạm đáy.
+Câu dài đầu tiên. *Many of these vulnerabilities* nối ngược về A1-A2, còn *a shared underlying issue* báo sắp có lời giải thích. Dấu hai chấm mở ra lời giải thích đó. Bốn từ *only its very first* thu hẹp dần, đến *few output tokens* thì chạm đáy.
 
 <span class="mau">Mẫu</span> We argue that many of these [failures] share one underlying cause: [cause].
 { .dongmau }
