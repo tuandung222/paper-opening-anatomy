@@ -1,6 +1,8 @@
-# Roll the dice & look before you leap
+# Roll the dice & look before you leap: Going beyond the creative limits of next-token prediction
 
 [arXiv:2504.15266](https://arxiv.org/abs/2504.15266) · ICML 2025, Outstanding Paper · LLM
+
+<small>**Tác giả:** Vaishnavh Nagarajan, Chen Henry Wu, Charles Ding, Aditi Raghunathan<br>**Giấy phép bài gốc:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abstract trích theo CC0 của arXiv. Lời phân tích là của trang này.</small>
 
 **Đọc bài này để học:** cách viết về một khái niệm mơ hồ (sáng tạo) mà vẫn chặt chẽ, và cách đón đầu phản biện.
 

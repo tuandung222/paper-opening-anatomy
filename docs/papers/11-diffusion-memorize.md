@@ -1,6 +1,8 @@
-# Why Diffusion Models Don't Memorize
+# Why Diffusion Models Don't Memorize: The Role of Implicit Dynamical Regularization in Training
 
 [arXiv:2505.17638](https://arxiv.org/abs/2505.17638) · NeurIPS 2025, Best Paper · ML
+
+<small>**Tác giả:** Tony Bonnaire, Raphaël Urfin, Giulio Biroli, Marc Mézard<br>**Giấy phép bài gốc:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abstract trích theo CC0 của arXiv. Lời phân tích là của trang này.</small>
 
 **Đọc bài này để học:** cách dùng phép loại trừ để dẫn người đọc tới lời giải thích của mình.
 

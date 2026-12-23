@@ -2,6 +2,8 @@
 
 [arXiv:2503.11651](https://arxiv.org/abs/2503.11651) · CVPR 2025, Best Paper · CV
 
+<small>**Tác giả:** Jianyuan Wang, Minghao Chen, Nikita Karaev, Andrea Vedaldi, Christian Rupprecht, David Novotny<br>**Giấy phép bài gốc:** [giấy phép phân phối của arXiv (giữ mọi quyền khác)](https://arxiv.org/licenses/nonexclusive-distrib/1.0/). Abstract trích theo CC0 của arXiv. Lời phân tích là của trang này.</small>
+
 **Đọc bài này để học:** cách viết cho một ý tưởng đơn giản: để sự đơn giản tự nói, không phải bào chữa.
 
 ## Abstract, từng câu

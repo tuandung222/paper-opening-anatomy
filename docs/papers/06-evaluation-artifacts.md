@@ -1,6 +1,8 @@
-# Are Evaluation Outcomes Artifacts of Design Choices?
+# Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening
 
 [arXiv:2612.15599](https://arxiv.org/abs/2612.15599) · NeurIPS 2026, Runner-up (Evaluations & Datasets) · LLM
+
+<small>**Tác giả:** Nicole Meister, Hannah Cha, Mohammed Alsobay, Alexandra Chouldechova, P. Alex Dow, Carlos Guestrin, Jennifer Wortman Vaughan, Hanna Wallach, Tatsunori Hashimoto, Solon Barocas<br>**Giấy phép bài gốc:** [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). Abstract trích theo CC0 của arXiv. Lời phân tích là của trang này.</small>
 
 **Đọc bài này để học:** cách thu hẹp từ vấn đề rất rộng xuống một ví dụ cụ thể, và biện minh cho ví dụ đó.
 
@@ -107,7 +109,7 @@ Bảy từ. *This fragility* gói A7, *not always* mở một lối ra. Sau câu
 
 > ==In some settings==, we can train a model that predicts the result of unseen evaluation designs with a mean held-out predictive R² of 0.779, revealing that seemingly fragile evaluation results ==may still have== a learnable structure.
 
-*In some settings* và *may still* giữ cho khẳng định đúng mức. Để ý số 0,779 ở đây lệch với 0,767 trong intro.
+*In some settings* và *may still* giữ cho khẳng định đúng mức. Để ý số ở đây là 0,779, còn trong intro là 0,767.
 
 </div>
 
@@ -299,7 +301,7 @@ Từ câu 2, một hình ảnh (*grid*, *cell*) thay cho cả thiết kế trừ
 
 - Bốn đóng góp (đoạn 8-11) gần như lặp lại abstract.
 - Đoạn 4 kể một ví dụ của lĩnh vực khác (làm việc nhóm). Có ích cho người mới, nhưng làm đứt mạch.
-- Chỉ số R² là 0,779 ở abstract nhưng 0,767 ở intro ([I11.2](https://arxiv.org/html/2612.15599v2#S1.I1.i4.p1.1)). Lỗi nhỏ, nhưng người đọc kỹ sẽ thấy.
+- Chỉ số R² là 0,779 ở abstract nhưng 0,767 ở intro ([I11.2](https://arxiv.org/html/2612.15599v2#S1.I1.i4.p1.1)). Có thể do hai phiên bản khác nhau, nhưng người đọc kỹ sẽ thấy.
 - Số liệu trên arXiv (762 thí nghiệm, 81%) khác với phần giới thiệu của NeurIPS (1.134 và 26%). Xem bản chính thức trước khi trích.
 
 ## Thử áp dụng

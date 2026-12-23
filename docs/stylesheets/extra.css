@@ -71,3 +71,8 @@
 .md-typeset button.goc { font: inherit; font-size: .72rem; font-weight: 600; color: var(--md-typeset-a-color); border: .05rem solid currentColor; border-radius: .15rem; padding: .2rem .6rem; cursor: pointer; }
 .md-typeset button.goc:hover, .md-typeset button.goc:focus-visible { background: var(--md-code-bg-color); }
 .md-typeset iframe.goc { display: block; width: 100%; height: 22rem; margin: .5rem 0; border: .05rem solid var(--md-default-fg-color--lighter); background: #fff; }
+
+/* Ô viết ở trang thử thách */
+.md-typeset textarea.viet { display: block; width: 100%; max-width: 34rem; box-sizing: border-box; font: inherit; line-height: 1.6; color: var(--md-typeset-color); background: var(--md-default-bg-color); border: .05rem solid var(--md-default-fg-color--light); border-radius: .15rem; padding: .5rem .7rem; resize: vertical; }
+.md-typeset textarea.viet:focus { outline: .1rem solid var(--rhythm-long); }
+.md-typeset .dem { display: block; margin: .2rem 0 .8rem; color: var(--md-default-fg-color--light); }

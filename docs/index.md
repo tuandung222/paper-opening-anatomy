@@ -22,6 +22,7 @@ Không phải vì câu ngắn. Trung bình mỗi câu trong intro của 13 bài 
 | Chọn từ cho đúng | [Từ vựng](luyen-viet/tu-vung.md) |
 | Tránh lỗi dịch từ tiếng Việt | [Lỗi hay gặp](luyen-viet/loi-thuong-gap.md) |
 | Luyện tập | [Bài tập có đáp án](luyen-viet/bai-tap.md) |
+| Tự viết lại abstract của 13 bài | [Thử thách](luyen-viet/thu-thach.md) |
 | Sửa bản nháp đã có | [Quy trình và checklist](thuc-hanh.md) |
 
 ## 13 paper
@@ -50,7 +51,7 @@ Không phải vì câu ngắn. Trung bình mỗi câu trong intro của 13 bài 
 - Biểu đồ nhịp câu: mỗi cột là một câu, cột càng cao câu càng dài, số bên dưới là số đoạn. <span class="key key-short"></span> ≤12 từ, <span class="key key-mid"></span> 13-34 từ, <span class="key key-long"></span> ≥35 từ.
 - **Abstract được trích nguyên văn**, vì arXiv phát hành phần mô tả bài báo, gồm cả abstract, theo [CC0](https://info.arxiv.org/help/license/index.html). Chỗ ==tô vàng== là cụm đáng học.
 - **Introduction không được chép vào đây**, vì vẫn thuộc bản quyền tác giả. Bản gốc hiện ra khi bấm nút là do arXiv phục vụ, và chỉ tải khi bạn bấm.
-- Các khung *Mẫu*, câu điền thử và bài tập là do trang này tự viết, trừ khi có ghi nguồn.
+- Các khung *Mẫu*, câu điền thử, bản viết lại mẫu và bài tập là do trang này tự viết, trừ khi có ghi nguồn. Tên tác giả và giấy phép từng bài: [Nguồn và bản quyền](nguon.md).
 
 ## Giới hạn
 

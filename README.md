@@ -24,13 +24,14 @@ Nếu dùng tài khoản hoặc tên repo khác, sửa `site_url` và `repo_url`
 
 ## Thêm một paper
 
-1. Thêm một dòng vào `data/papers.json` (`arxiv`, `slug`, `short`).
+1. Thêm một dòng vào `data/papers.json` (`arxiv`, `slug`, `short`, `title`, `authors`, `license`).
 2. Chạy `python3 scripts/measure.py <arxiv-id>` để đo nhịp câu và vẽ biểu đồ.
 3. Chép `templates/paper.md` thành `docs/papers/<slug>.md`, thay `SLUG`, rồi viết phân tích.
-4. Thêm trang vào `nav` trong `mkdocs.yml` và vào bảng ở `docs/index.md`.
+4. Thêm trang vào `nav` trong `mkdocs.yml` và vào bảng ở `docs/index.md`, `docs/nguon.md`.
 
 ## Về bản quyền
 
 - **Abstract** được trích nguyên văn từ metadata của arXiv, phát hành theo [CC0](https://info.arxiv.org/help/license/index.html).
 - **Introduction** không được chép lại; các trang chỉ phân tích, dẫn link, và khi người đọc bấm nút thì mở đúng đoạn đó trực tiếp từ arXiv. Bản quyền thuộc về tác giả. Trước khi trích thêm, hãy xem giấy phép của từng bài ở trang arXiv.
-- Phân tích, số đo, mẫu câu và bài tập là của repo này.
+- Phân tích, số đo, khung, mẫu câu, bản viết lại mẫu và bài tập là của repo này, theo [CC BY 4.0](LICENSE). Giấy phép này không áp dụng cho abstract và nội dung của các paper.
+- Tên tác giả và giấy phép từng paper: [docs/nguon.md](docs/nguon.md).

@@ -1,0 +1,27 @@
+# Nguồn và bản quyền
+
+Trang này không thuộc về và không đại diện cho tác giả của các paper, arXiv, hay các hội nghị được nhắc tới.
+
+## 13 paper
+
+| Bài | Tiêu đề và tác giả | arXiv | Giấy phép bài gốc |
+|---|---|---|---|
+| 1 | [Safety Alignment Should Be Made More Than Just a Few Tokens Deep](papers/01-safety-alignment.md)<br><small>Xiangyu Qi, Ashwinee Panda, Kaifeng Lyu, Xiao Ma, Subhrajit Roy, Ahmad Beirami, Prateek Mittal, Peter Henderson</small> | [2406.05946](https://arxiv.org/abs/2406.05946) | [giấy phép phân phối của arXiv (giữ mọi quyền khác)](https://arxiv.org/licenses/nonexclusive-distrib/1.0/) |
+| 2 | [Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?](papers/02-rlvr.md)<br><small>Yang Yue, Zhiqi Chen, Rui Lu, Andrew Zhao, Zhaokai Wang, Yang Yue, Shiji Song, Gao Huang</small> | [2504.13837](https://arxiv.org/abs/2504.13837) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| 3 | [The Flexibility Trap: Rethinking the Value of Arbitrary Order in Diffusion Language Models](papers/03-flexibility-trap.md)<br><small>Zanlin Ni, Shenzhi Wang, Yang Yue, Tianyu Yu, Weilin Zhao, Yeguo Hua, Tianyi Chen, Jun Song, Cheng Yu, Bo Zheng, Gao Huang</small> | [2601.15165](https://arxiv.org/abs/2601.15165) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| 4 | [LLMs Get Lost In Multi-Turn Conversation](papers/04-lost-in-conversation.md)<br><small>Philippe Laban, Hiroaki Hayashi, Yingbo Zhou, Jennifer Neville</small> | [2505.06120](https://arxiv.org/abs/2505.06120) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| 5 | [How much do language models memorize?](papers/05-memorize.md)<br><small>John X. Morris, Chawin Sitawarin, Chuan Guo, Narine Kokhlikyan, G. Edward Suh, Alexander M. Rush, Kamalika Chaudhuri, Saeed Mahloujifar</small> | [2505.24832](https://arxiv.org/abs/2505.24832) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| 6 | [Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening](papers/06-evaluation-artifacts.md)<br><small>Nicole Meister, Hannah Cha, Mohammed Alsobay, Alexandra Chouldechova, P. Alex Dow, Carlos Guestrin, Jennifer Wortman Vaughan, Hanna Wallach, Tatsunori Hashimoto, Solon Barocas</small> | [2612.15599](https://arxiv.org/abs/2612.15599) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
+| 7 | [Roll the dice & look before you leap: Going beyond the creative limits of next-token prediction](papers/07-roll-the-dice.md)<br><small>Vaishnavh Nagarajan, Chen Henry Wu, Charles Ding, Aditi Raghunathan</small> | [2504.15266](https://arxiv.org/abs/2504.15266) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| 8 | [VGGT: Visual Geometry Grounded Transformer](papers/08-vggt.md)<br><small>Jianyuan Wang, Minghao Chen, Nikita Karaev, Andrea Vedaldi, Christian Rupprecht, David Novotny</small> | [2503.11651](https://arxiv.org/abs/2503.11651) | [giấy phép phân phối của arXiv (giữ mọi quyền khác)](https://arxiv.org/licenses/nonexclusive-distrib/1.0/) |
+| 9 | [Efficiently Reconstructing Dynamic Scenes One D4RT at a Time](papers/09-d4rt.md)<br><small>Chuhan Zhang, Guillaume Le Moing, Skanda Koppula, Ignacio Rocco, Liliane Momeni, Junyu Xie, Shuyang Sun, Rahul Sukthankar, Joëlle K. Barral, Raia Hadsell, Zoubin Ghahramani, Andrew Zisserman, Junlin Zhang, Mehdi S. M. Sajjadi</small> | [2512.08924](https://arxiv.org/abs/2512.08924) | [giấy phép phân phối của arXiv (giữ mọi quyền khác)](https://arxiv.org/licenses/nonexclusive-distrib/1.0/) |
+| 10 | [Motion Attribution for Video Generation](papers/10-motion-attribution.md)<br><small>Xindi Wu, Despoina Paschalidou, Jun Gao, Antonio Torralba, Laura Leal-Taixé, Olga Russakovsky, Sanja Fidler, Jonathan Lorraine</small> | [2601.08828](https://arxiv.org/abs/2601.08828) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| 11 | [Why Diffusion Models Don't Memorize: The Role of Implicit Dynamical Regularization in Training](papers/11-diffusion-memorize.md)<br><small>Tony Bonnaire, Raphaël Urfin, Giulio Biroli, Marc Mézard</small> | [2505.17638](https://arxiv.org/abs/2505.17638) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| 12 | [Superposition Yields Robust Neural Scaling](papers/12-superposition.md)<br><small>Yizhou Liu, Ziming Liu, Jeff Gore</small> | [2505.10465](https://arxiv.org/abs/2505.10465) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| 13 | [1000 Layer Networks for Self-Supervised RL: Scaling Depth Can Enable New Goal-Reaching Capabilities](papers/13-1000-layers.md)<br><small>Kevin Wang, Ishaan Javali, Michał Bortkiewicz, Tomasz Trzciński, Benjamin Eysenbach</small> | [2503.14858](https://arxiv.org/abs/2503.14858) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+## Phần nào của ai
+
+- **Abstract:** của tác giả từng paper. Trích nguyên văn từ metadata của arXiv, được phát hành theo [CC0](https://info.arxiv.org/help/license/index.html).
+- **Introduction:** của tác giả từng paper, theo giấy phép ghi ở bảng trên. Trang này không chép lại, chỉ phân tích và trích vài cụm ngắn. Nút **Mở bản gốc tại đây** hiện trang do chính arXiv phục vụ.
+- **Lời phân tích, số đo, khung, mẫu câu, câu điền thử, bản viết lại mẫu và bài tập:** của trang này, theo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Đây không phải lời của tác giả các paper.

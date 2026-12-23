@@ -2,6 +2,8 @@
 
 [arXiv:2504.13837](https://arxiv.org/abs/2504.13837) · NeurIPS 2025, Best Paper Runner-up · LLM
 
+<small>**Tác giả:** Yang Yue, Zhiqi Chen, Rui Lu, Andrew Zhao, Zhaokai Wang, Yang Yue, Shiji Song, Gao Huang<br>**Giấy phép bài gốc:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abstract trích theo CC0 của arXiv. Lời phân tích là của trang này.</small>
+
 **Đọc bài này để học:** cách phản biện một niềm tin phổ biến mà không làm người đọc phòng thủ.
 
 ## Abstract, từng câu

@@ -2,6 +2,8 @@
 
 [arXiv:2601.15165](https://arxiv.org/abs/2601.15165) · ICML 2026, Outstanding Paper · LLM
 
+<small>**Tác giả:** Zanlin Ni, Shenzhi Wang, Yang Yue, Tianyu Yu, Weilin Zhao, Yeguo Hua, Tianyi Chen, Jun Song, Cheng Yu, Bo Zheng, Gao Huang<br>**Giấy phép bài gốc:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abstract trích theo CC0 của arXiv. Lời phân tích là của trang này.</small>
+
 **Đọc bài này để học:** cách kể một nghịch lý sao cho người đọc tự đoán ra giải pháp trước khi bạn nói.
 
 ## Abstract, từng câu

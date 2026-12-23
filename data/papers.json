@@ -2,66 +2,211 @@
  {
   "arxiv": "2406.05946",
   "slug": "01-safety-alignment",
-  "short": "Safety Alignment"
+  "short": "Safety Alignment",
+  "title": "Safety Alignment Should Be Made More Than Just a Few Tokens Deep",
+  "authors": [
+   "Xiangyu Qi",
+   "Ashwinee Panda",
+   "Kaifeng Lyu",
+   "Xiao Ma",
+   "Subhrajit Roy",
+   "Ahmad Beirami",
+   "Prateek Mittal",
+   "Peter Henderson"
+  ],
+  "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
  },
  {
   "arxiv": "2504.13837",
   "slug": "02-rlvr",
-  "short": "Does RL Really"
+  "short": "Does RL Really",
+  "title": "Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?",
+  "authors": [
+   "Yang Yue",
+   "Zhiqi Chen",
+   "Rui Lu",
+   "Andrew Zhao",
+   "Zhaokai Wang",
+   "Yang Yue",
+   "Shiji Song",
+   "Gao Huang"
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/"
  },
  {
   "arxiv": "2601.15165",
   "slug": "03-flexibility-trap",
-  "short": "Flexibility Trap"
+  "short": "Flexibility Trap",
+  "title": "The Flexibility Trap: Rethinking the Value of Arbitrary Order in Diffusion Language Models",
+  "authors": [
+   "Zanlin Ni",
+   "Shenzhi Wang",
+   "Yang Yue",
+   "Tianyu Yu",
+   "Weilin Zhao",
+   "Yeguo Hua",
+   "Tianyi Chen",
+   "Jun Song",
+   "Cheng Yu",
+   "Bo Zheng",
+   "Gao Huang"
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/"
  },
  {
   "arxiv": "2505.06120",
   "slug": "04-lost-in-conversation",
-  "short": "Lost in Conversation"
+  "short": "Lost in Conversation",
+  "title": "LLMs Get Lost In Multi-Turn Conversation",
+  "authors": [
+   "Philippe Laban",
+   "Hiroaki Hayashi",
+   "Yingbo Zhou",
+   "Jennifer Neville"
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/"
  },
  {
   "arxiv": "2505.24832",
   "slug": "05-memorize",
-  "short": "How much memorize"
+  "short": "How much memorize",
+  "title": "How much do language models memorize?",
+  "authors": [
+   "John X. Morris",
+   "Chawin Sitawarin",
+   "Chuan Guo",
+   "Narine Kokhlikyan",
+   "G. Edward Suh",
+   "Alexander M. Rush",
+   "Kamalika Chaudhuri",
+   "Saeed Mahloujifar"
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/"
  },
  {
   "arxiv": "2612.15599",
   "slug": "06-evaluation-artifacts",
-  "short": "Evaluation Artifacts"
+  "short": "Evaluation Artifacts",
+  "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+  "authors": [
+   "Nicole Meister",
+   "Hannah Cha",
+   "Mohammed Alsobay",
+   "Alexandra Chouldechova",
+   "P. Alex Dow",
+   "Carlos Guestrin",
+   "Jennifer Wortman Vaughan",
+   "Hanna Wallach",
+   "Tatsunori Hashimoto",
+   "Solon Barocas"
+  ],
+  "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
  },
  {
   "arxiv": "2504.15266",
   "slug": "07-roll-the-dice",
-  "short": "Roll the dice"
+  "short": "Roll the dice",
+  "title": "Roll the dice & look before you leap: Going beyond the creative limits of next-token prediction",
+  "authors": [
+   "Vaishnavh Nagarajan",
+   "Chen Henry Wu",
+   "Charles Ding",
+   "Aditi Raghunathan"
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/"
  },
  {
   "arxiv": "2503.11651",
   "slug": "08-vggt",
-  "short": "VGGT"
+  "short": "VGGT",
+  "title": "VGGT: Visual Geometry Grounded Transformer",
+  "authors": [
+   "Jianyuan Wang",
+   "Minghao Chen",
+   "Nikita Karaev",
+   "Andrea Vedaldi",
+   "Christian Rupprecht",
+   "David Novotny"
+  ],
+  "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
  },
  {
   "arxiv": "2512.08924",
   "slug": "09-d4rt",
-  "short": "D4RT"
+  "short": "D4RT",
+  "title": "Efficiently Reconstructing Dynamic Scenes One D4RT at a Time",
+  "authors": [
+   "Chuhan Zhang",
+   "Guillaume Le Moing",
+   "Skanda Koppula",
+   "Ignacio Rocco",
+   "Liliane Momeni",
+   "Junyu Xie",
+   "Shuyang Sun",
+   "Rahul Sukthankar",
+   "Joëlle K. Barral",
+   "Raia Hadsell",
+   "Zoubin Ghahramani",
+   "Andrew Zisserman",
+   "Junlin Zhang",
+   "Mehdi S. M. Sajjadi"
+  ],
+  "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
  },
  {
   "arxiv": "2601.08828",
   "slug": "10-motion-attribution",
-  "short": "Motion Attribution"
+  "short": "Motion Attribution",
+  "title": "Motion Attribution for Video Generation",
+  "authors": [
+   "Xindi Wu",
+   "Despoina Paschalidou",
+   "Jun Gao",
+   "Antonio Torralba",
+   "Laura Leal-Taixé",
+   "Olga Russakovsky",
+   "Sanja Fidler",
+   "Jonathan Lorraine"
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/"
  },
  {
   "arxiv": "2505.17638",
   "slug": "11-diffusion-memorize",
-  "short": "Why Diffusion"
+  "short": "Why Diffusion",
+  "title": "Why Diffusion Models Don't Memorize: The Role of Implicit Dynamical Regularization in Training",
+  "authors": [
+   "Tony Bonnaire",
+   "Raphaël Urfin",
+   "Giulio Biroli",
+   "Marc Mézard"
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/"
  },
  {
   "arxiv": "2505.10465",
   "slug": "12-superposition",
-  "short": "Superposition"
+  "short": "Superposition",
+  "title": "Superposition Yields Robust Neural Scaling",
+  "authors": [
+   "Yizhou Liu",
+   "Ziming Liu",
+   "Jeff Gore"
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/"
  },
  {
   "arxiv": "2503.14858",
   "slug": "13-1000-layers",
-  "short": "1000 Layers"
+  "short": "1000 Layers",
+  "title": "1000 Layer Networks for Self-Supervised RL: Scaling Depth Can Enable New Goal-Reaching Capabilities",
+  "authors": [
+   "Kevin Wang",
+   "Ishaan Javali",
+   "Michał Bortkiewicz",
+   "Tomasz Trzciński",
+   "Benjamin Eysenbach"
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/"
  }
 ]

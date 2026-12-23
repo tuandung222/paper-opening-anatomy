@@ -2,6 +2,8 @@
 
 [arXiv:2505.10465](https://arxiv.org/abs/2505.10465) · NeurIPS 2025, Best Paper Runner-up · ML
 
+<small>**Tác giả:** Yizhou Liu, Ziming Liu, Jeff Gore<br>**Giấy phép bài gốc:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abstract trích theo CC0 của arXiv. Lời phân tích là của trang này.</small>
+
 **Đọc bài này để học:** cách dùng hai trường hợp đối xứng để giải thích một ý trừu tượng.
 
 ## Abstract, từng câu

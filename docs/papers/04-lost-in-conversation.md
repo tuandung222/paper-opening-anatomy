@@ -2,6 +2,8 @@
 
 [arXiv:2505.06120](https://arxiv.org/abs/2505.06120) · ICLR 2026, Outstanding Paper · LLM
 
+<small>**Tác giả:** Philippe Laban, Hiroaki Hayashi, Yingbo Zhou, Jennifer Neville<br>**Giấy phép bài gốc:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abstract trích theo CC0 của arXiv. Lời phân tích là của trang này.</small>
+
 **Đọc bài này để học:** cách mở đầu từ trải nghiệm ai cũng từng có, và cách chốt bằng ngôn ngữ đời thường.
 
 ## Abstract, từng câu
@@ -283,7 +285,7 @@ Phần dễ bỏ nhất. Câu 6 có ý hay nhưng bị chôn sau năm câu mục
 
 - Câu [I2.1](https://arxiv.org/html/2505.06120v1#S1.p2.1) dài 56 từ, dài nhất intro, lại nằm ở chỗ cần rõ nhất: phân biệt với công trình trước.
 - Đoạn 8 giới thiệu bố cục dài khoảng 140 từ, hơn 20% intro. Có thể rút còn hai câu.
-- Mức giảm được ghi là 39% ở abstract, 25 điểm ở intro và 35% ở hình 1 (bản arXiv). Người đọc kỹ sẽ khựng lại.
+- Mức giảm được ghi là 39% ở abstract, 25 điểm ở intro và 35% ở hình 1 (bản arXiv). Có thể mỗi chỗ tính một kiểu, nhưng người đọc kỹ sẽ khựng lại.
 
 ## Thử áp dụng
 

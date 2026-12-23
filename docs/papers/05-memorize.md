@@ -2,6 +2,8 @@
 
 [arXiv:2505.24832](https://arxiv.org/abs/2505.24832) · ICML 2026, Honorable Mention · LLM
 
+<small>**Tác giả:** John X. Morris, Chawin Sitawarin, Chuan Guo, Narine Kokhlikyan, G. Edward Suh, Alexander M. Rush, Kamalika Chaudhuri, Saeed Mahloujifar<br>**Giấy phép bài gốc:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abstract trích theo CC0 của arXiv. Lời phân tích là của trang này.</small>
+
 **Đọc bài này để học:** cách định nghĩa lại một khái niệm quen thuộc mà người đọc không bị lạc.
 
 ## Abstract, từng câu

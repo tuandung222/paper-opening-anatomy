@@ -2,6 +2,8 @@
 
 [arXiv:2601.08828](https://arxiv.org/abs/2601.08828) · ICML 2026, Honorable Mention · CV
 
+<small>**Tác giả:** Xindi Wu, Despoina Paschalidou, Jun Gao, Antonio Torralba, Laura Leal-Taixé, Olga Russakovsky, Sanja Fidler, Jonathan Lorraine<br>**Giấy phép bài gốc:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abstract trích theo CC0 của arXiv. Lời phân tích là của trang này.</small>
+
 **Đọc bài này để học:** khuôn intro rõ ràng nhất trong bộ này, dễ dùng lại cho bài đề xuất phương pháp.
 
 ## Abstract, từng câu

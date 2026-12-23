@@ -2,6 +2,8 @@
 
 [arXiv:ID](https://arxiv.org/abs/ID) · Hội nghị, giải · Mảng
 
+<small>**Tác giả:** ...<br>**Giấy phép bài gốc:** xem ở trang arXiv. Abstract trích theo CC0 của arXiv. Lời phân tích là của trang này.</small>
+
 **Đọc bài này để học:** một câu.
 
 ## Abstract, từng câu

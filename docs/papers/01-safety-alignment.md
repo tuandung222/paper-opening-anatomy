@@ -2,6 +2,8 @@
 
 [arXiv:2406.05946](https://arxiv.org/abs/2406.05946) · ICLR 2025, Outstanding Paper · LLM
 
+<small>**Tác giả:** Xiangyu Qi, Ashwinee Panda, Kaifeng Lyu, Xiao Ma, Subhrajit Roy, Ahmad Beirami, Prateek Mittal, Peter Henderson<br>**Giấy phép bài gốc:** [giấy phép phân phối của arXiv (giữ mọi quyền khác)](https://arxiv.org/licenses/nonexclusive-distrib/1.0/). Abstract trích theo CC0 của arXiv. Lời phân tích là của trang này.</small>
+
 **Đọc bài này để học:** cách đặt tên cho một vấn đề, rồi để cái tên đó dẫn người đọc đi hết bài.
 
 ## Abstract, từng câu
