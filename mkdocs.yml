@@ -1,0 +1,72 @@
+site_name: Giải phẫu abstract và introduction
+site_description: Phân tích văn phong và cách dẫn người đọc của 13 paper được giải 2025-2026
+site_url: https://tuandung222.github.io/paper-writing-anatomy/
+repo_url: https://github.com/tuandung222/paper-writing-anatomy
+repo_name: paper-writing-anatomy
+
+theme:
+  name: material
+  language: vi
+  font: false
+  icon:
+    logo: material/book-open-page-variant
+  features:
+    - navigation.tabs
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: deep orange
+      toggle: {icon: material/weather-night, name: Chuyển sang nền tối}
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: deep orange
+      toggle: {icon: material/weather-sunny, name: Chuyển sang nền sáng}
+
+extra_css: [stylesheets/extra.css]
+
+plugins:
+  - search:
+      lang: [vi, en]
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc: {permalink: true}
+  - pymdownx.superfences
+  - pymdownx.tabbed: {alternate_style: true}
+  - pymdownx.tasklist: {custom_checkbox: true}
+  - pymdownx.snippets:
+      base_path:
+        - !relative $config_dir/snippets
+      check_paths: true
+
+validation:
+  links: {anchors: warn, not_found: warn}
+
+nav:
+  - Trang chủ: index.md
+  - Nghệ thuật viết:
+      - Dẫn người đọc: nghe-thuat/dan-nguoi-doc.md
+      - Khuôn abstract: nghe-thuat/abstract.md
+      - Khuôn introduction: nghe-thuat/introduction.md
+  - 13 paper:
+      - 1. Safety Alignment: papers/01-safety-alignment.md
+      - 2. Does RL Really: papers/02-rlvr.md
+      - 3. Flexibility Trap: papers/03-flexibility-trap.md
+      - 4. Lost in Conversation: papers/04-lost-in-conversation.md
+      - 5. How much memorize: papers/05-memorize.md
+      - 6. Evaluation Artifacts: papers/06-evaluation-artifacts.md
+      - 7. Roll the dice: papers/07-roll-the-dice.md
+      - 8. VGGT: papers/08-vggt.md
+      - 9. D4RT: papers/09-d4rt.md
+      - 10. Motion Attribution: papers/10-motion-attribution.md
+      - 11. Why Diffusion: papers/11-diffusion-memorize.md
+      - 12. Superposition: papers/12-superposition.md
+      - 13. 1000 Layers: papers/13-1000-layers.md
+  - Thực hành: thuc-hanh.md

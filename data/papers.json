@@ -1,0 +1,67 @@
+[
+ {
+  "arxiv": "2406.05946",
+  "slug": "01-safety-alignment",
+  "short": "Safety Alignment"
+ },
+ {
+  "arxiv": "2504.13837",
+  "slug": "02-rlvr",
+  "short": "Does RL Really"
+ },
+ {
+  "arxiv": "2601.15165",
+  "slug": "03-flexibility-trap",
+  "short": "Flexibility Trap"
+ },
+ {
+  "arxiv": "2505.06120",
+  "slug": "04-lost-in-conversation",
+  "short": "Lost in Conversation"
+ },
+ {
+  "arxiv": "2505.24832",
+  "slug": "05-memorize",
+  "short": "How much memorize"
+ },
+ {
+  "arxiv": "2612.15599",
+  "slug": "06-evaluation-artifacts",
+  "short": "Evaluation Artifacts"
+ },
+ {
+  "arxiv": "2504.15266",
+  "slug": "07-roll-the-dice",
+  "short": "Roll the dice"
+ },
+ {
+  "arxiv": "2503.11651",
+  "slug": "08-vggt",
+  "short": "VGGT"
+ },
+ {
+  "arxiv": "2512.08924",
+  "slug": "09-d4rt",
+  "short": "D4RT"
+ },
+ {
+  "arxiv": "2601.08828",
+  "slug": "10-motion-attribution",
+  "short": "Motion Attribution"
+ },
+ {
+  "arxiv": "2505.17638",
+  "slug": "11-diffusion-memorize",
+  "short": "Why Diffusion"
+ },
+ {
+  "arxiv": "2505.10465",
+  "slug": "12-superposition",
+  "short": "Superposition"
+ },
+ {
+  "arxiv": "2503.14858",
+  "slug": "13-1000-layers",
+  "short": "1000 Layers"
+ }
+]

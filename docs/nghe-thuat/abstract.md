@@ -1,0 +1,58 @@
+# Khuôn abstract
+
+13 abstract trong bộ này dài **132-261 từ**, gồm **5-11 câu**. Phần lớn đi qua cùng một chuỗi câu hỏi:
+
+| Bước | Người đọc đang hỏi | Số câu thường gặp |
+|---|---|---|
+| 1 | Chuyện gì đang diễn ra? | 1-2 |
+| 2 | Có gì không ổn, hoặc chưa ai biết? | 1 |
+| 3 | Các bạn làm gì? | 1-2 |
+| 4 | Tìm ra gì? | 1-3 |
+| 5 | Vì sao lại thế? | 0-2 |
+| 6 | Vậy thì sao? | 1 |
+
+## Ba cách mở đầu
+
+| Cách mở | Dùng khi | Ví dụ |
+|---|---|---|
+| **Bối cảnh rồi khoảng trống** | Bài phát hiện, bài phân tích | [2](../papers/02-rlvr.md), [3](../papers/03-flexibility-trap.md), [4](../papers/04-lost-in-conversation.md), [6](../papers/06-evaluation-artifacts.md), [11](../papers/11-diffusion-memorize.md), [12](../papers/12-superposition.md), [13](../papers/13-1000-layers.md) |
+| **Vào thẳng vấn đề** | Vấn đề tự nó đã đáng lo hoặc rất rõ | [1](../papers/01-safety-alignment.md), [9](../papers/09-d4rt.md), [10](../papers/10-motion-attribution.md) |
+| **Vào thẳng đóng góp** | Người đọc đã biết rõ bài toán | [5](../papers/05-memorize.md), [7](../papers/07-roll-the-dice.md), [8](../papers/08-vggt.md) |
+
+Người mới viết nên chọn cách đầu. Cách thứ ba nhanh nhất nhưng dễ mất người đọc ngoài ngành.
+
+## Câu mở đầu
+
+- **Càng ngắn càng tốt.** Bài 4 mở bằng 7 từ, bài 1 bằng 11 từ, bài 11 bằng 13 từ.
+- **Phải đúng và cụ thể.** Kiểu câu "AI đã đạt nhiều thành tựu" hợp với mọi paper, nên không nói gì về paper của bạn.
+
+## Câu cuối
+
+Câu cuối là câu được nhớ. Có bốn kiểu tốt:
+
+| Kiểu | Ví dụ |
+|---|---|
+| Thông điệp cho cả lĩnh vực | [1](../papers/01-safety-alignment.md), [2](../papers/02-rlvr.md), [6](../papers/06-evaluation-artifacts.md) |
+| Nói lại phát hiện bằng lời thường | [4](../papers/04-lost-in-conversation.md) |
+| Điều bất ngờ còn lại | [13](../papers/13-1000-layers.md) |
+| Phạm vi áp dụng rộng hơn | [8](../papers/08-vggt.md), [12](../papers/12-superposition.md) |
+
+## Con số
+
+- Một hoặc hai con số là đủ. Mỗi con số cần mốc so sánh: tăng từ đâu, hơn ai.
+- Đặt con số ở cuối câu.
+- Con số trong abstract phải khớp với intro, hình và bảng. Xem điểm trừ của [bài 4](../papers/04-lost-in-conversation.md).
+
+## Khung điền
+
+=== "Bài phát hiện"
+
+    > [Sự thật ngắn về lĩnh vực]. It is widely assumed that [niềm tin]. We test this by [cách làm]. Surprisingly, [kết quả trái ngược]: [con số và mốc so sánh]. This happens because [cơ chế]. We call this effect [tên]. Our results suggest that [thông điệp].
+
+=== "Bài phương pháp"
+
+    > Despite [tiến bộ], [điều vẫn chưa làm được]. We present [tên], a [loại] that [làm gì]. The key idea is [một động từ]. This lets [tên] [khả năng mới]. On [bài toán], [tên] [con số] over [mốc so sánh]. [Ý nghĩa rộng hơn].
+
+=== "Bài giải thích"
+
+    > [Quy luật quan sát được]. Why it holds is unclear. We propose that [giả thuyết], meaning that [giải nghĩa]. When [điều kiện yếu], [kết quả 1]; when [điều kiện mạnh], [kết quả 2]. Real [hệ thống] fall in the second case. This explains [hiện tượng] and predicts [điều kiểm chứng được].

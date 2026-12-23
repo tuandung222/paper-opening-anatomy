@@ -1,0 +1,25 @@
+:root {
+  --md-text-font: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --rhythm-short: #e8590c;
+  --rhythm-mid: #8fa8a4;
+  --rhythm-long: #0b7a6b;
+}
+[data-md-color-scheme="slate"] {
+  --rhythm-short: #ff922b;
+  --rhythm-mid: #5f7672;
+  --rhythm-long: #38d9b9;
+}
+.md-typeset { font-size: .82rem; line-height: 1.7; }
+.md-typeset table:not([class]) { font-size: .74rem; }
+
+.rhythm { overflow-x: auto; margin: 1.2em 0; }
+.rhythm svg { display: block; height: auto; max-width: none; }
+.r-short { fill: var(--rhythm-short); }
+.r-mid { fill: var(--rhythm-mid); }
+.r-long { fill: var(--rhythm-long); }
+.r-label { fill: var(--md-default-fg-color--light); font-size: 11px; }
+
+.key { display: inline-block; width: .7em; height: .7em; border-radius: 2px; }
+.key-short { background: var(--rhythm-short); }
+.key-mid { background: var(--rhythm-mid); }
+.key-long { background: var(--rhythm-long); }
