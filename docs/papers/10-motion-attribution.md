@@ -104,7 +104,7 @@ Bấm **Mở bản gốc tại đây** để đọc nguyên văn đoạn đó, t
 
 <div class="cau" markdown>
 
-**[Đoạn 1 ↗](https://arxiv.org/html/2601.08828v2#S1.p1.1)** Chuyển động là linh hồn của video. Câu hỏi nghiên cứu tách riêng một dòng <small>3 câu, 41 từ</small>
+**[Đoạn 1 ↗](https://arxiv.org/html/2601.08828v2#S1.p1.1)** Chuyển động là linh hồn của video. Câu hỏi nghiên cứu tách riêng một dòng <small>3 câu, 40 từ</small>
 { .nhan #i1 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2601.08828v2#S1.p1.1">Mở bản gốc tại đây</button>
@@ -126,7 +126,7 @@ Ba câu: cái gì là cốt lõi, vì sao, và điều chưa biết. Câu hỏi 
 
 <div class="cau" markdown>
 
-**[Đoạn 2 ↗](https://arxiv.org/html/2601.08828v2#S1.p1.3)** **Why it matters.** Dữ liệu định hình mô hình, chuyển động cũng vậy <small>8 câu, 145 từ</small>
+**[Đoạn 2 ↗](https://arxiv.org/html/2601.08828v2#S1.p1.3)** **Why it matters.** Dữ liệu định hình mô hình, chuyển động cũng vậy <small>8 câu, 141 từ</small>
 { .nhan #i2 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2601.08828v2#S1.p1.3">Mở bản gốc tại đây</button>

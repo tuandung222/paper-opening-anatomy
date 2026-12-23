@@ -126,7 +126,7 @@ Bấm **Mở bản gốc tại đây** để đọc nguyên văn đoạn đó, t
 
 <div class="cau" markdown>
 
-**[Đoạn 1 ↗](https://arxiv.org/html/2505.17638v2#S1.p1.1)** Diffusion là gì, hoạt động ra sao <small>4 câu, 121 từ</small>
+**[Đoạn 1 ↗](https://arxiv.org/html/2505.17638v2#S1.p1.1)** Diffusion là gì, hoạt động ra sao <small>4 câu, 115 từ</small>
 { .nhan #i1 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2505.17638v2#S1.p1.1">Mở bản gốc tại đây</button>
@@ -146,7 +146,7 @@ Bấm **Mở bản gốc tại đây** để đọc nguyên văn đoạn đó, t
 
 <div class="cau" markdown>
 
-**[Đoạn 2 ↗](https://arxiv.org/html/2505.17638v2#S1.p2.1)** Câu đố, các lời giải thích có sẵn, vì sao chưa đủ <small>8 câu, 215 từ</small>
+**[Đoạn 2 ↗](https://arxiv.org/html/2505.17638v2#S1.p2.1)** Câu đố, các lời giải thích có sẵn, vì sao chưa đủ <small>8 câu, 212 từ</small>
 { .nhan #i2 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2505.17638v2#S1.p2.1">Mở bản gốc tại đây</button>
@@ -173,7 +173,7 @@ Bấm **Mở bản gốc tại đây** để đọc nguyên văn đoạn đó, t
 
 <div class="cau" markdown>
 
-**[Đoạn 3 ↗](https://arxiv.org/html/2505.17638v2#S1.SS0.SSS0.Px1.p1.1)** Bức tranh lý thuyết đầy đủ, bám hình 1 <small>11 câu, 407 từ</small>
+**[Đoạn 3 ↗](https://arxiv.org/html/2505.17638v2#S1.SS0.SSS0.Px1.p1.1)** Bức tranh lý thuyết đầy đủ, bám hình 1 <small>11 câu, 406 từ</small>
 { .nhan #i3 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2505.17638v2#S1.SS0.SSS0.Px1.p1.1">Mở bản gốc tại đây</button>
@@ -196,7 +196,7 @@ Có trật tự, nhưng 11 câu dài liên tiếp. Không câu nào dưới 20 t
 
 <div class="cau" markdown>
 
-**[Đoạn 4 ↗](https://arxiv.org/html/2505.17638v2#S1.SS0.SSS0.Px1.p2.1)** Các đóng góp và cách chúng ghép lại <small>8 câu, 199 từ</small>
+**[Đoạn 4 ↗](https://arxiv.org/html/2505.17638v2#S1.SS0.SSS0.Px1.p2.1)** Các đóng góp và cách chúng ghép lại <small>8 câu, 194 từ</small>
 { .nhan #i4 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2505.17638v2#S1.SS0.SSS0.Px1.p2.1">Mở bản gốc tại đây</button>
@@ -215,7 +215,7 @@ Cả hai nửa thí nghiệm và lý thuyết đều quay về hình 1 (câu 3 v
 
 <div class="cau" markdown>
 
-**[Đoạn 5-8 ↗](https://arxiv.org/html/2505.17638v2#S1.I1.i1.p1.1)** Công trình liên quan <small>13 câu, 356 từ</small>
+**[Đoạn 5-8 ↗](https://arxiv.org/html/2505.17638v2#S1.I1.i1.p1.1)** Công trình liên quan <small>13 câu, 350 từ</small>
 { .nhan #i5 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2505.17638v2#S1.I1.i1.p1.1">Mở bản gốc tại đây</button>
@@ -238,7 +238,7 @@ Mỗi đoạn một nhóm công trình. Ba trong bốn đoạn (5, 6, 8) kết b
 
 <div class="cau" markdown>
 
-**[Đoạn 9-14 ↗](https://arxiv.org/html/2505.17638v2#S1.SS0.SSS0.Px3.p1.1)** Thiết lập toán học, quay lại câu hỏi ở câu cuối <small>16 câu, 351 từ</small>
+**[Đoạn 9-14 ↗](https://arxiv.org/html/2505.17638v2#S1.SS0.SSS0.Px3.p1.1)** Thiết lập toán học, quay lại câu hỏi ở câu cuối <small>16 câu, 345 từ</small>
 { .nhan #i9 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2505.17638v2#S1.SS0.SSS0.Px3.p1.1">Mở bản gốc tại đây</button>
@@ -269,8 +269,8 @@ Phần này là thiết lập toán, không phải intro theo nghĩa thường. 
 ## Chỗ còn khó đọc
 
 - Phép loại trừ ở đoạn 2 chưa thật chặt. [I2.6](https://arxiv.org/html/2505.17638v2#S1.p2.1) nói hiện tượng xuất hiện cả khi các cơ chế cũ *có mặt*. Muốn loại trừ, phải cho thấy nó còn đó khi chúng *vắng mặt*. Hãy học nhịp văn, nhưng viết lập luận chặt hơn, như khung bên dưới.
-- Đoạn 3 có 11 câu, trung bình 37 từ mỗi câu. Đây là đoạn nặng nhất trong cả 13 bài. Nên tách theo ba chế độ.
-- Intro gộp cả công trình liên quan lẫn thiết lập toán, nên dài 1.649 từ. Phần đáng học là đoạn 1-4.
+- Đoạn 3 có 11 câu, 406 từ, trung bình 37 từ mỗi câu. Đây là đoạn dài nhất trong cả 13 bài. Nên tách theo ba chế độ.
+- Intro gộp cả công trình liên quan lẫn thiết lập toán, nên dài 1.622 từ. Phần đáng học là đoạn 1-4.
 - Trong intro, chữ *regime* được dùng cho nhiều thứ khác nhau.
 
 ## Thử áp dụng

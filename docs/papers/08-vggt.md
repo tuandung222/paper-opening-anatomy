@@ -82,7 +82,7 @@ Bấm **Mở bản gốc tại đây** để đọc nguyên văn đoạn đó, t
 
 <div class="cau" markdown>
 
-**[Đoạn 1 ↗](https://arxiv.org/html/2503.11651v1#S1.p1.1)** Bài toán trong một câu, rồi lịch sử: hình học trước, học máy lấn dần <small>5 câu, 109 từ</small>
+**[Đoạn 1 ↗](https://arxiv.org/html/2503.11651v1#S1.p1.1)** Bài toán trong một câu, rồi lịch sử: hình học trước, học máy lấn dần <small>5 câu, 108 từ</small>
 { .nhan #i1 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2503.11651v1#S1.p1.1">Mở bản gốc tại đây</button>
@@ -152,7 +152,7 @@ Câu 3 đến 5 giữ nguyên chủ ngữ (*VGGT, It, it*), nên ba thông tin �
 
 <div class="cau" markdown>
 
-**[Đoạn 4 ↗](https://arxiv.org/html/2503.11651v1#S1.p4.1)** Không: transformer gần như tiêu chuẩn, cộng nhiều dữ liệu <small>5 câu, 124 từ</small>
+**[Đoạn 4 ↗](https://arxiv.org/html/2503.11651v1#S1.p4.1)** Không: transformer gần như tiêu chuẩn, cộng nhiều dữ liệu <small>5 câu, 119 từ</small>
 { .nhan #i4 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2503.11651v1#S1.p4.1">Mở bản gốc tại đây</button>
@@ -173,7 +173,7 @@ Một phép loại suy ba bước: giống họ về cách làm, họ đa dụng
 
 <div class="cau" markdown>
 
-**[Đoạn 5 ↗](https://arxiv.org/html/2503.11651v1#S1.p5.1)** So với mô hình 3D lớn khác: họ làm một việc, đây làm tất cả <small>5 câu, 102 từ</small>
+**[Đoạn 5 ↗](https://arxiv.org/html/2503.11651v1#S1.p5.1)** So với mô hình 3D lớn khác: họ làm một việc, đây làm tất cả <small>5 câu, 99 từ</small>
 { .nhan #i5 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2503.11651v1#S1.p5.1">Mở bản gốc tại đây</button>

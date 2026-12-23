@@ -113,7 +113,7 @@ Bấm **Mở bản gốc tại đây** để đọc nguyên văn đoạn đó, t
 
 <div class="cau" markdown>
 
-**[Đoạn 1 ↗](https://arxiv.org/html/2406.05946v1#S1.p1.1)** Alignment quan trọng nhưng dễ vỡ <small>5 câu, 146 từ</small>
+**[Đoạn 1 ↗](https://arxiv.org/html/2406.05946v1#S1.p1.1)** Alignment quan trọng nhưng dễ vỡ <small>5 câu, 142 từ</small>
 { .nhan #i1 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2406.05946v1#S1.p1.1">Mở bản gốc tại đây</button>
@@ -163,7 +163,7 @@ Câu 3 ngắn nhất đoạn (12 từ) và là chỗ đổi hướng. Câu 5 kh�
 
 <div class="cau" markdown>
 
-**[Đoạn 3 ↗](https://arxiv.org/html/2406.05946v1#S1.p3.1)** Đóng góp 1: chứng minh vấn đề có thật <small>7 câu, 185 từ</small>
+**[Đoạn 3 ↗](https://arxiv.org/html/2406.05946v1#S1.p3.1)** Đóng góp 1: chứng minh vấn đề có thật <small>7 câu, 182 từ</small>
 { .nhan #i3 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2406.05946v1#S1.p3.1">Mở bản gốc tại đây</button>

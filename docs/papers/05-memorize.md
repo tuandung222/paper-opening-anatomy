@@ -135,7 +135,7 @@ Câu 2 dài nhưng có *either... or* làm khung, và mỗi thuật ngữ đi k�
 
 <div class="cau" markdown>
 
-**[Đoạn 3 ↗](https://arxiv.org/html/2505.24832v3#S1.p3.1)** Vì sao sinh ra được chưa chắc là đã thuộc, kết bằng ví dụ phép cộng <small>6 câu, 133 từ</small>
+**[Đoạn 3 ↗](https://arxiv.org/html/2505.24832v3#S1.p3.1)** Vì sao sinh ra được chưa chắc là đã thuộc, kết bằng ví dụ phép cộng <small>6 câu, 131 từ</small>
 { .nhan #i3 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2505.24832v3#S1.p3.1">Mở bản gốc tại đây</button>
@@ -160,7 +160,7 @@ Một phản biện đầy đủ: nêu quan điểm, bác, lý do, xét cả cá
 
 <div class="cau" markdown>
 
-**[Đoạn 4 ↗](https://arxiv.org/html/2505.24832v3#S1.p4.1)** Định nghĩa mới bằng độ nén, tách hai thành phần <small>6 câu, 172 từ</small>
+**[Đoạn 4 ↗](https://arxiv.org/html/2505.24832v3#S1.p4.1)** Định nghĩa mới bằng độ nén, tách hai thành phần <small>6 câu, 170 từ</small>
 { .nhan #i4 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2505.24832v3#S1.p4.1">Mở bản gốc tại đây</button>

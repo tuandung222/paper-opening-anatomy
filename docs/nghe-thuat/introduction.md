@@ -19,7 +19,7 @@ Một intro tốt là một chuỗi hỏi đáp. Người đọc không thấy c
 
 Chọn khung theo loại bài, thay chữ trong ngoặc vuông, rồi sửa lại cho ra giọng của bạn. Mỗi khung có năm đoạn, vì hai trong ba đoạn đầu của bảng trên được gộp làm một. Số nhỏ là số đoạn, chỗ ==tô vàng== là phần giữ nguyên từ khung.
 
-Đề tài và số liệu trong ví dụ là giả định, dùng chung với [khung abstract](abstract.md#khung-ien) để bạn so hai phần với nhau. Đây mới là bộ xương, khoảng 200 từ. Intro trong bộ này dài 312-1649 từ, nên khi viết thật hãy thêm chi tiết vào đoạn công trình trước, đoạn cách làm và đoạn kết quả.
+Đề tài và số liệu trong ví dụ là giả định, dùng chung với [khung abstract](abstract.md#khung-ien) để bạn so hai phần với nhau. Đây mới là bộ xương, khoảng 200 từ. Intro trong bộ này dài 312-1622 từ, nên khi viết thật hãy thêm chi tiết vào đoạn công trình trước, đoạn cách làm và đoạn kết quả.
 
 Cả ba khung đều nói *bài này làm gì* ở đoạn 3, giống 6 trong 13 bài.
 
@@ -166,7 +166,7 @@ Phần này đếm trên chính 13 introduction. Các bài được gọi bằng
 | Đoạn 3 | 6 | [2](../papers/02-rlvr.md#i3), [3](../papers/03-flexibility-trap.md#i3), [4](../papers/04-lost-in-conversation.md#i3), [8](../papers/08-vggt.md#i3), [9](../papers/09-d4rt.md#i3), [13](../papers/13-1000-layers.md#i3) |
 | Đoạn 4 | 3 | [5](../papers/05-memorize.md#i4), [10](../papers/10-motion-attribution.md#i4), [12](../papers/12-superposition.md#i4) |
 
-Không bài nào nói ngay ở đoạn 1, cũng không bài nào để sau đoạn 4. Tính theo số từ thì khác nhau nhiều: bài 7 nói khi mới đi được 16% intro, bài 12 đợi tới 63%.
+Không bài nào nói ngay ở đoạn 1, cũng không bài nào để sau đoạn 4. Tính theo số từ thì khác nhau nhiều: bài 7 nói khi mới đi được 16% intro, bài 12 đợi tới 62%.
 
 ### Câu cuối của đoạn 1
 

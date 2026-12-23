@@ -136,7 +136,7 @@ Bấm **Mở bản gốc tại đây** để đọc nguyên văn đoạn đó, t
 
 <div class="cau" markdown>
 
-**[Đoạn 1 ↗](https://arxiv.org/html/2612.15599v2#S1.p1.1)** Đánh giá AI tạo sinh khó hơn vì có quá nhiều lựa chọn thiết kế <small>7 câu, 199 từ</small>
+**[Đoạn 1 ↗](https://arxiv.org/html/2612.15599v2#S1.p1.1)** Đánh giá AI tạo sinh khó hơn vì có quá nhiều lựa chọn thiết kế <small>7 câu, 195 từ</small>
 { .nhan #i1 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2612.15599v2#S1.p1.1">Mở bản gốc tại đây</button>
@@ -162,7 +162,7 @@ Câu 4 và 5 là một cặp so sánh. Tác giả không nói suông là "phức
 
 <div class="cau" markdown>
 
-**[Đoạn 2 ↗](https://arxiv.org/html/2612.15599v2#S1.p2.1)** Chọn lọc hồ sơ làm ví dụ, bốn lý do <small>8 câu, 214 từ</small>
+**[Đoạn 2 ↗](https://arxiv.org/html/2612.15599v2#S1.p2.1)** Chọn lọc hồ sơ làm ví dụ, bốn lý do <small>8 câu, 213 từ</small>
 { .nhan #i2 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2612.15599v2#S1.p2.1">Mở bản gốc tại đây</button>
@@ -207,7 +207,7 @@ Câu trả lời này sinh ra câu hỏi kia: *In light of these findings, we th
 
 <div class="cau" markdown>
 
-**[Đoạn 4 ↗](https://arxiv.org/html/2612.15599v2#S1.p4.1)** Khung phương pháp mượn từ khoa học xã hội <small>5 câu, 155 từ</small>
+**[Đoạn 4 ↗](https://arxiv.org/html/2612.15599v2#S1.p4.1)** Khung phương pháp mượn từ khoa học xã hội <small>5 câu, 154 từ</small>
 { .nhan #i4 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2612.15599v2#S1.p4.1">Mở bản gốc tại đây</button>

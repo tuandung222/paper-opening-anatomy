@@ -125,7 +125,7 @@ Bấm **Mở bản gốc tại đây** để đọc nguyên văn đoạn đó, t
 
 <div class="cau" markdown>
 
-**[Đoạn 1 ↗](https://arxiv.org/html/2504.13837v5#S1.p1.1)** Kể công bằng về RLVR và lý do người ta tin nó <small>8 câu, 210 từ</small>
+**[Đoạn 1 ↗](https://arxiv.org/html/2504.13837v5#S1.p1.1)** Kể công bằng về RLVR và lý do người ta tin nó <small>8 câu, 202 từ</small>
 { .nhan #i1 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2504.13837v5#S1.p1.1">Mở bản gốc tại đây</button>
@@ -172,7 +172,7 @@ Chỉ hai câu. Đoạn ngắn sau đoạn tám câu khiến câu hỏi nổi h�
 
 <div class="cau" markdown>
 
-**[Đoạn 3 ↗](https://arxiv.org/html/2504.13837v5#S1.p3.1)** Vì sao thước đo cũ không trả lời được, vì sao cần pass@k <small>7 câu, 162 từ</small>
+**[Đoạn 3 ↗](https://arxiv.org/html/2504.13837v5#S1.p3.1)** Vì sao thước đo cũ không trả lời được, vì sao cần pass@k <small>7 câu, 160 từ</small>
 { .nhan #i3 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2504.13837v5#S1.p3.1">Mở bản gốc tại đây</button>

@@ -107,7 +107,7 @@ Bấm **Mở bản gốc tại đây** để đọc nguyên văn đoạn đó, t
 
 <div class="cau" markdown>
 
-**[Đoạn 1 ↗](https://arxiv.org/html/2601.15165v4#S1.p1.1)** Diffusion LLM hấp dẫn vì linh hoạt: hai ưu điểm <small>2 câu, 62 từ</small>
+**[Đoạn 1 ↗](https://arxiv.org/html/2601.15165v4#S1.p1.1)** Diffusion LLM hấp dẫn vì linh hoạt: hai ưu điểm <small>2 câu, 61 từ</small>
 { .nhan #i1 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2601.15165v4#S1.p1.1">Mở bản gốc tại đây</button>
@@ -125,7 +125,7 @@ Câu 2 hứa đúng hai thứ: giải mã song song, và sinh theo thứ tự b�
 
 <div class="cau" markdown>
 
-**[Đoạn 2 ↗](https://arxiv.org/html/2601.15165v4#S1.p2.1)** Ưu điểm 1 đã rõ, ưu điểm 2 chưa ai kiểm tra kỹ <small>4 câu, 93 từ</small>
+**[Đoạn 2 ↗](https://arxiv.org/html/2601.15165v4#S1.p2.1)** Ưu điểm 1 đã rõ, ưu điểm 2 chưa ai kiểm tra kỹ <small>4 câu, 91 từ</small>
 { .nhan #i2 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2601.15165v4#S1.p2.1">Mở bản gốc tại đây</button>
@@ -148,7 +148,7 @@ Niềm tin được dựng trên hai trụ: lý thuyết (câu 2) và thực ngh
 
 <div class="cau" markdown>
 
-**[Đoạn 3 ↗](https://arxiv.org/html/2601.15165v4#S1.p3.1)** Quan sát ngược trực giác, cách đo, kết quả <small>5 câu, 131 từ</small>
+**[Đoạn 3 ↗](https://arxiv.org/html/2601.15165v4#S1.p3.1)** Quan sát ngược trực giác, cách đo, kết quả <small>5 câu, 128 từ</small>
 { .nhan #i3 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2601.15165v4#S1.p3.1">Mở bản gốc tại đây</button>
@@ -192,7 +192,7 @@ Cả đoạn là một câu. Nó đóng phần *cái gì* và mở phần *vì s
 
 <div class="cau" markdown>
 
-**[Đoạn 5 ↗](https://arxiv.org/html/2601.15165v4#S1.p5.1)** Cơ chế: token rẽ nhánh, đối mặt hay né tránh, đặt tên hiện tượng <small>9 câu, 177 từ</small>
+**[Đoạn 5 ↗](https://arxiv.org/html/2601.15165v4#S1.p5.1)** Cơ chế: token rẽ nhánh, đối mặt hay né tránh, đặt tên hiện tượng <small>9 câu, 174 từ</small>
 { .nhan #i5 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2601.15165v4#S1.p5.1">Mở bản gốc tại đây</button>
@@ -220,7 +220,7 @@ Chín câu kể như một câu chuyện có trước có sau: gặp ngã rẽ, 
 
 <div class="cau" markdown>
 
-**[Đoạn 6 ↗](https://arxiv.org/html/2601.15165v4#S1.p6.1)** Cái giá của việc giữ sự linh hoạt <small>4 câu, 76 từ</small>
+**[Đoạn 6 ↗](https://arxiv.org/html/2601.15165v4#S1.p6.1)** Cái giá của việc giữ sự linh hoạt <small>4 câu, 74 từ</small>
 { .nhan #i6 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2601.15165v4#S1.p6.1">Mở bản gốc tại đây</button>

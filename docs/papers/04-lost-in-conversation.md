@@ -118,7 +118,7 @@ Bấm **Mở bản gốc tại đây** để đọc nguyên văn đoạn đó, t
 
 <div class="cau" markdown>
 
-**[Đoạn 1 ↗](https://arxiv.org/html/2505.06120v1#S1.p1.1)** LLM dùng để trò chuyện, người dùng hay nói thiếu, nhưng benchmark lại giả định nói đủ <small>4 câu, 96 từ</small>
+**[Đoạn 1 ↗](https://arxiv.org/html/2505.06120v1#S1.p1.1)** LLM dùng để trò chuyện, người dùng hay nói thiếu, nhưng benchmark lại giả định nói đủ <small>4 câu, 95 từ</small>
 { .nhan #i1 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2505.06120v1#S1.p1.1">Mở bản gốc tại đây</button>
@@ -141,7 +141,7 @@ Bấm **Mở bản gốc tại đây** để đọc nguyên văn đoạn đó, t
 
 <div class="cau" markdown>
 
-**[Đoạn 2 ↗](https://arxiv.org/html/2505.06120v1#S1.p2.1)** Benchmark nhiều lượt đã có, nhưng các lượt tách rời nhau <small>2 câu, 72 từ</small>
+**[Đoạn 2 ↗](https://arxiv.org/html/2505.06120v1#S1.p2.1)** Benchmark nhiều lượt đã có, nhưng các lượt tách rời nhau <small>2 câu, 71 từ</small>
 { .nhan #i2 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2505.06120v1#S1.p2.1">Mở bản gốc tại đây</button>
@@ -239,7 +239,7 @@ Câu 2 dựng một quy luật, câu 3 phá nó. Nhờ có câu 2, người đ�
 
 <div class="cau" markdown>
 
-**[Đoạn 7 ↗](https://arxiv.org/html/2505.06120v1#S1.p7.1)** Ý nghĩa với người dùng thật <small>2 câu, 55 từ</small>
+**[Đoạn 7 ↗](https://arxiv.org/html/2505.06120v1#S1.p7.1)** Ý nghĩa với người dùng thật <small>2 câu, 53 từ</small>
 { .nhan #i7 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2505.06120v1#S1.p7.1">Mở bản gốc tại đây</button>

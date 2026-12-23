@@ -93,7 +93,7 @@ Bấm **Mở bản gốc tại đây** để đọc nguyên văn đoạn đó, t
 
 <div class="cau" markdown>
 
-**[Đoạn 1 ↗](https://arxiv.org/html/2504.15266v4#S1.p1.1)** Có loại trí tuệ không nằm ở đúng sai. Ba ví dụ prompt <small>5 câu, 146 từ</small>
+**[Đoạn 1 ↗](https://arxiv.org/html/2504.15266v4#S1.p1.1)** Có loại trí tuệ không nằm ở đúng sai. Ba ví dụ prompt <small>5 câu, 143 từ</small>
 { .nhan #i1 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2504.15266v4#S1.p1.1">Mở bản gốc tại đây</button>
@@ -117,7 +117,7 @@ Bấm **Mở bản gốc tại đây** để đọc nguyên văn đoạn đó, t
 
 <div class="cau" markdown>
 
-**[Đoạn 2 ↗](https://arxiv.org/html/2504.15266v4#S1.p2.1)** Cú nhảy sáng tạo, rồi luận điểm nói thẳng <small>4 câu, 129 từ</small>
+**[Đoạn 2 ↗](https://arxiv.org/html/2504.15266v4#S1.p2.1)** Cú nhảy sáng tạo, rồi luận điểm nói thẳng <small>4 câu, 125 từ</small>
 { .nhan #i2 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2504.15266v4#S1.p2.1">Mở bản gốc tại đây</button>
@@ -159,7 +159,7 @@ Câu 2 nói thẳng *The thesis of this paper is that*. Ít bài dám viết v�
 
 <div class="cau" markdown>
 
-**[Đoạn 4 ↗](https://arxiv.org/html/2504.15266v4#S1.p4.1)** Vì sao không đo trên việc thật <small>4 câu, 90 từ</small>
+**[Đoạn 4 ↗](https://arxiv.org/html/2504.15266v4#S1.p4.1)** Vì sao không đo trên việc thật <small>4 câu, 88 từ</small>
 { .nhan #i4 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2504.15266v4#S1.p4.1">Mở bản gốc tại đây</button>
@@ -182,7 +182,7 @@ Nói ra điều người phản biện sẽ nói, rồi cho thấy vì sao nó k
 
 <div class="cau" markdown>
 
-**[Đoạn 5 ↗](https://arxiv.org/html/2504.15266v4#S1.p5.1)** Bài toán tối giản <small>5 câu, 112 từ</small>
+**[Đoạn 5 ↗](https://arxiv.org/html/2504.15266v4#S1.p5.1)** Bài toán tối giản <small>5 câu, 111 từ</small>
 { .nhan #i5 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2504.15266v4#S1.p5.1">Mở bản gốc tại đây</button>
@@ -203,7 +203,7 @@ Câu 1 nối thẳng đoạn trước bằng *In search of more definitive concl
 
 <div class="cau" markdown>
 
-**[Đoạn 6 ↗](https://arxiv.org/html/2504.15266v4#S1.p6.1)** Đóng góp 1: hai loại sáng tạo, một thước đo <small>5 câu, 119 từ</small>
+**[Đoạn 6 ↗](https://arxiv.org/html/2504.15266v4#S1.p6.1)** Đóng góp 1: hai loại sáng tạo, một thước đo <small>5 câu, 118 từ</small>
 { .nhan #i6 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2504.15266v4#S1.p6.1">Mở bản gốc tại đây</button>
@@ -224,7 +224,7 @@ Câu 2 và 3 cùng khuôn: *The first class... The second class...*, tên, nghĩ
 
 <div class="cau" markdown>
 
-**[Đoạn 7-8 ↗](https://arxiv.org/html/2504.15266v4#S1.p7.1)** Hai giới hạn của cách làm hiện nay <small>10 câu, 205 từ</small>
+**[Đoạn 7-8 ↗](https://arxiv.org/html/2504.15266v4#S1.p7.1)** Hai giới hạn của cách làm hiện nay <small>10 câu, 204 từ</small>
 { .nhan #i7 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2504.15266v4#S1.p7.1">Mở bản gốc tại đây</button>
@@ -242,7 +242,7 @@ Mỗi đoạn đi theo trình tự: phát hiện trước, lập luận *vì sao
 
 <div class="cau" markdown>
 
-**[Đoạn 9-10 ↗](https://arxiv.org/html/2504.15266v4#S1.p9.1)** Hai hướng đóng góp <small>9 câu, 220 từ</small>
+**[Đoạn 9-10 ↗](https://arxiv.org/html/2504.15266v4#S1.p9.1)** Hai hướng đóng góp <small>9 câu, 219 từ</small>
 { .nhan #i9 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2504.15266v4#S1.p9.1">Mở bản gốc tại đây</button>
@@ -260,7 +260,7 @@ Mỗi đoạn đi theo trình tự: phát hiện trước, lập luận *vì sao
 
 <div class="cau" markdown>
 
-**[Đoạn 11-14 ↗](https://arxiv.org/html/2504.15266v4#S1.I1.i1.p1.1)** Danh sách đóng góp <small>6 câu, 105 từ</small>
+**[Đoạn 11-14 ↗](https://arxiv.org/html/2504.15266v4#S1.I1.i1.p1.1)** Danh sách đóng góp <small>6 câu, 104 từ</small>
 { .nhan #i11 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2504.15266v4#S1.I1.i1.p1.1">Mở bản gốc tại đây</button>

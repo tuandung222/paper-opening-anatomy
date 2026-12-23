@@ -118,7 +118,7 @@ Bấm **Mở bản gốc tại đây** để đọc nguyên văn đoạn đó, t
 
 <div class="cau" markdown>
 
-**[Đoạn 1 ↗](https://arxiv.org/html/2505.10465v4#S1.p1.1)** Quy luật tỷ lệ và tầm quan trọng của nó <small>4 câu, 115 từ</small>
+**[Đoạn 1 ↗](https://arxiv.org/html/2505.10465v4#S1.p1.1)** Quy luật tỷ lệ và tầm quan trọng của nó <small>4 câu, 110 từ</small>
 { .nhan #i1 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2505.10465v4#S1.p1.1">Mở bản gốc tại đây</button>
@@ -141,7 +141,7 @@ Hiện tượng trước, tên sau. Câu 4 dùng *not only... but also* để ch
 
 <div class="cau" markdown>
 
-**[Đoạn 2 ↗](https://arxiv.org/html/2505.10465v4#S1.p2.1)** Các lời giải thích đã có và điểm yếu chung <small>5 câu, 121 từ</small>
+**[Đoạn 2 ↗](https://arxiv.org/html/2505.10465v4#S1.p2.1)** Các lời giải thích đã có và điểm yếu chung <small>5 câu, 118 từ</small>
 { .nhan #i2 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2505.10465v4#S1.p2.1">Mở bản gốc tại đây</button>
@@ -165,7 +165,7 @@ Không bác bỏ lời giải thích nào. Chỉ nêu *điều kiện* để ch�
 
 <div class="cau" markdown>
 
-**[Đoạn 3 ↗](https://arxiv.org/html/2505.10465v4#S1.p3.1)** Điều bị bỏ qua: chỗ chứa có hạn. Kết bằng câu hỏi đóng khung <small>6 câu, 191 từ</small>
+**[Đoạn 3 ↗](https://arxiv.org/html/2505.10465v4#S1.p3.1)** Điều bị bỏ qua: chỗ chứa có hạn. Kết bằng câu hỏi đóng khung <small>6 câu, 188 từ</small>
 { .nhan #i3 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2505.10465v4#S1.p3.1">Mở bản gốc tại đây</button>
@@ -179,7 +179,7 @@ Không bác bỏ lời giải thích nào. Chỉ nêu *điều kiện* để ch�
 <li><b>6</b><span>dẫn vào câu hỏi đóng khung</span></li>
 </ul>
 
-Câu 4 làm ý trừu tượng thành cụ thể bằng hai con số. Nhưng câu 4 và 5 dài 43 và 45 từ, đúng chỗ cần dễ đọc nhất.
+Câu 4 làm ý trừu tượng thành cụ thể bằng hai con số. Nhưng câu 4 và 5 đều dài 43 từ, đúng chỗ cần dễ đọc nhất.
 
 <small>**Nối sang đoạn sau:** Câu hỏi hiện ra riêng một khối</small>
 
@@ -238,7 +238,7 @@ Bố cục chuẩn thì không cần đoạn này.
 
 ## Chỗ còn khó đọc
 
-- [I3.4](https://arxiv.org/html/2505.10465v4#S1.p3.1) và [I3.5](https://arxiv.org/html/2505.10465v4#S1.p3.1) dài 43 và 45 từ liền nhau, đúng chỗ người đọc cần hiểu khoảng trống.
+- [I3.4](https://arxiv.org/html/2505.10465v4#S1.p3.1) và [I3.5](https://arxiv.org/html/2505.10465v4#S1.p3.1) liền nhau và đều dài 43 từ, đúng chỗ người đọc cần hiểu khoảng trống.
 - Đoạn 4 làm bốn việc: mô hình, trường hợp yếu, trường hợp mạnh, LLM. Nên tách đôi.
 - Đoạn 5 giới thiệu bố cục cho một bài có cấu trúc chuẩn, có thể bỏ.
 

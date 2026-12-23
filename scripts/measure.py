@@ -53,7 +53,8 @@ def split_sentences(t):
 
 
 def n_words(s):
-    return len(s.replace(CITE, "").split())
+    # Bỏ cả khoảng trắng trước trích dẫn, để dấu câu đứng sau không bị đếm thành một từ.
+    return len(re.sub(r"\s*" + re.escape(CITE), "", s).split())
 
 
 def parse(arxiv_id, abs_html, full_html):
