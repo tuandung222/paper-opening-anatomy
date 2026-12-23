@@ -2,6 +2,119 @@
 
 Một intro tốt là một chuỗi hỏi đáp. Người đọc không thấy câu hỏi, nhưng luôn nhận được câu trả lời đúng lúc họ bắt đầu thắc mắc.
 
+## Mỗi đoạn làm một việc
+
+| Đoạn | Người đọc hỏi | Câu cuối đoạn nên |
+|---|---|---|
+| 1 | Chuyện gì, sao tôi phải quan tâm? | hé ra vấn đề |
+| 2 | Vấn đề cụ thể là gì? | thành câu hỏi nghiên cứu |
+| 3 | Sao người khác chưa giải được? | chỉ ra điều còn thiếu |
+| 4 | Ý tưởng của bạn là gì? | gợi ra kết quả |
+| 5 | Có hiệu quả không, vì sao? | nối sang ý nghĩa |
+| 6 | Tóm lại đóng góp gì? | trỏ tới các mục |
+
+**Phép thử:** chép riêng câu đầu của mỗi đoạn ra một trang. Nếu đọc liền vẫn thành câu chuyện, intro đã có xương sống.
+
+## Khung điền
+
+Chọn khung theo loại bài, thay chữ trong ngoặc vuông, rồi sửa lại cho ra giọng của bạn. Mỗi khung có năm đoạn, vì hai trong ba đoạn đầu của bảng trên được gộp làm một. Số nhỏ là số đoạn, chỗ ==tô vàng== là phần giữ nguyên từ khung.
+
+Đề tài và số liệu trong ví dụ là giả định, dùng chung với [khung abstract](abstract.md#khung-ien) để bạn so hai phần với nhau. Đây mới là bộ xương, khoảng 200 từ. Intro trong bộ này dài 312-1649 từ, nên khi viết thật hãy thêm chi tiết vào đoạn công trình trước, đoạn cách làm và đoạn kết quả.
+
+Cả ba khung đều nói *bài này làm gì* ở đoạn 3, giống 6 trong 13 bài.
+
+=== "Bài phát hiện"
+
+    **Hợp với** kết quả trái với điều nhiều người tin. Gần nhất với [bài 2](../papers/02-rlvr.md), [bài 3](../papers/03-flexibility-trap.md) và [bài 13](../papers/13-1000-layers.md).
+
+    **Khung**
+
+    > <b class="so">1</b> **Niềm tin.** [Sự thật về lĩnh vực]. It is widely believed that [niềm tin], because [lý do nghe hợp lý].
+    >
+    > <b class="so">2</b> **Câu hỏi.** Yet [điều chưa ai kiểm tra]. [Vì sao cách đo quen thuộc chưa trả lời được]. We therefore ask: [câu hỏi]?
+    >
+    > <b class="so">3</b> **Cách kiểm tra.** To answer this question, we [cách làm]. This design lets us [phân biệt được điều gì].
+    >
+    > <b class="so">4</b> **Kết quả và lý do.** We find that [kết quả ngược]: [con số hoặc mốc so sánh]. The reason is that [cơ chế]. We call this effect [tên].
+    >
+    > <b class="so">5</b> **Đóng góp và thông điệp.** In short, we show that [kết luận 1], [kết luận 2], and [kết luận 3]. These results suggest that [thông điệp].
+
+    **Điền thử** (198 từ)
+
+    > <b class="so">1</b> Search engines keep popular results in a cache, so that they can answer in milliseconds. ==It is widely believed that== popular results need refreshing most often, ==because== the topics behind them seem to move fast.
+    >
+    > <b class="so">2</b> ==Yet== this belief is rarely checked against data. Cache reports track the hit rate, which tells us how often a result is reused, not whether it is still correct. ==We therefore ask==: do popular results really change more often than others?
+    >
+    > <b class="so">3</b> ==To answer this question, we== follow 10,000 cached results for one month and record every change. ==This design lets us== separate how often a result is read from how often it changes.
+    >
+    > <b class="so">4</b> ==We find that== popularity says almost nothing about change: 6% of the most popular results changed, against 7% of all others. ==The reason is that== popular queries often ask about settled facts, such as capital cities or unit conversions. ==We call this effect== the popularity illusion.
+    >
+    > <b class="so">5</b> ==In short, we show that== popular results are not the fast-changing ones, that caches spend many refreshes where little changes, ==and== that a result's own history is a better guide. ==These results suggest that== caches should refresh by rate of change, not by popularity.
+
+    Đoạn 1 nêu niềm tin kèm lý do, để người đọc cũng gật đầu. Đoạn 2 kết bằng câu hỏi, đoạn 3 mở bằng *To answer this question*, nên hai đoạn dính vào nhau. Con số 6% và 7% giống hệt [abstract mẫu](abstract.md#khung-ien): số ở hai nơi phải khớp.
+
+=== "Bài phương pháp"
+
+    **Hợp với** một cách làm mới. Gần nhất với [bài 8](../papers/08-vggt.md), [bài 9](../papers/09-d4rt.md) và [bài 10](../papers/10-motion-attribution.md).
+
+    **Khung**
+
+    > <b class="so">1</b> **Bài toán.** [Bài toán, và vì sao nó đáng làm]. [Cách làm quen thuộc]. That approach suits [trường hợp dễ], but [trường hợp khó].
+    >
+    > <b class="so">2</b> **Vì sao chưa giải được.** Prior work either [nhóm 1] or [nhóm 2]. Both [điểm chung], and neither can [điều còn thiếu].
+    >
+    > <b class="so">3</b> **Ý tưởng.** We introduce [tên], a [loại] that [làm gì]. The key idea is to [một động từ]. [Tên] first [bước 1], then [bước 2].
+    >
+    > <b class="so">4</b> **Kết quả.** On [bài toán], [tên] [kết quả, có con số] compared with [mốc so sánh]. The gain comes from [nguồn của kết quả].
+    >
+    > <b class="so">5</b> **Đóng góp và ý nghĩa.** In summary, we show that [kết luận 1], [kết luận 2], and [kết luận 3]. [Ý nghĩa rộng hơn].
+
+    **Điền thử** (213 từ)
+
+    > <b class="so">1</b> A stale answer is costly, because it looks exactly like a correct one. Most caches fight staleness by expiring every result on one fixed schedule. ==That approach suits== results that change at a similar pace, ==but== some change every minute and others stay the same for years.
+    >
+    > <b class="so">2</b> ==Prior work either== shortens the schedule for every result ==or== lets editors tag the urgent ones by hand. ==Both== treat freshness as a setting chosen in advance, ==and neither can== follow a result whose pace changes.
+    >
+    > <b class="so">3</b> ==We introduce== FreshCache, ==a== caching policy ==that== predicts how soon each result will change. ==The key idea is to== learn the lifetime of a result from its own past changes. FreshCache ==first== records when each result changed, ==then== sets it to expire just before the next change is likely.
+    >
+    > <b class="so">4</b> ==On== three query logs, FreshCache cuts stale answers by 40% ==compared with== a fixed schedule at the same hit rate. ==The gain comes from== better timing, not from extra refreshes, since both systems refresh equally often.
+    >
+    > <b class="so">5</b> ==In summary, we show that== results change at very different paces, that past changes predict the next one, ==and== that using these predictions removes many stale answers at no extra cost. Freshness is a property of each result, and caches should treat it that way.
+
+    Đoạn 1 nói rõ cách cũ hợp lúc nào, hỏng lúc nào. Đoạn 2 không kể từng công trình mà tìm điểm chung, *a setting chosen in advance*, và ý tưởng ở đoạn 3 đi ngược đúng điểm đó. Đoạn 4 trả lời luôn nghi ngờ dễ gặp nhất: hay chỉ là làm mới nhiều hơn?
+
+=== "Bài giải thích"
+
+    **Hợp với** một hiện tượng đã biết mà chưa ai rõ vì sao. Gần nhất với [bài 1](../papers/01-safety-alignment.md), [bài 11](../papers/11-diffusion-memorize.md) và [bài 12](../papers/12-superposition.md).
+
+    **Khung**
+
+    > <b class="so">1</b> **Quy luật.** [Quy luật quan sát được]. [Quy luật đó đang được dùng vào việc gì]. Why it holds, however, remains unclear.
+    >
+    > <b class="so">2</b> **Lời giải thích cũ.** Existing explanations point to [nguyên nhân thường được nêu]. They work when [điều kiện], but [thực tế khác thế nào].
+    >
+    > <b class="so">3</b> **Giả thuyết.** We propose that [giả thuyết]. Consider [ví dụ nhỏ nhất]. [Điều xảy ra trong ví dụ].
+    >
+    > <b class="so">4</b> **Kiểm tra.** We test this account by [cách làm, có một thứ chỉnh được]. When [điều kiện yếu], [kết quả 1]; when [điều kiện mạnh], [kết quả 2]. Real [hệ thống] fall in the second case.
+    >
+    > <b class="so">5</b> **Được gì.** This account explains [hiện tượng] and predicts [điều kiểm chứng được]. It also tells us [điều có ích cho người làm].
+
+    **Điền thử** (189 từ)
+
+    > <b class="so">1</b> Each time a cache doubles in size, its misses fall by roughly the same fraction. Engineers rely on this pattern to decide how much memory to buy. ==Why it holds, however, remains unclear==.
+    >
+    > <b class="so">2</b> ==Existing explanations point to== the eviction rule, that is, how a cache chooses what to drop. ==They work when== one rule is studied at a time, ==but== the same pattern appears under very different rules.
+    >
+    > <b class="so">3</b> ==We propose that== the pattern comes from repetition in the queries, not from the cache. ==Consider== a log in which ten queries return every minute, a hundred every hour, and a thousand every day. Each time the cache grows, it catches the next group.
+    >
+    > <b class="so">4</b> ==We test this account by== generating query logs in which we control how often queries repeat. ==When== queries rarely repeat, extra space barely helps; ==when== they often repeat, every doubling captures a new group of repeated queries. ==Real== search logs ==fall in the second case==.
+    >
+    > <b class="so">5</b> ==This account explains== why the pattern appears in so many systems ==and predicts== that it will weaken when results are personalized. ==It also tells us== when buying more memory stops paying off.
+
+    Ví dụ ở đoạn 3 chỉ có ba nhóm câu hỏi, đủ nhỏ để tính nhẩm. Đoạn 4 kiểm tra bằng cách chỉnh đúng một thứ. Đoạn 5 đưa ra một dự đoán, để người khác có thể kiểm tra bạn sai hay đúng.
+
+**Luyện ngay:** [viết lại introduction của 13 paper bằng ba khung này](../luyen-viet/thu-thach-intro.md).
+
 ## Năm kiểu dẫn chuyện
 
 ### Khoảng trống
@@ -93,19 +206,6 @@ Bốn cách đầu nối bằng **ý**, hai cách cuối nối bằng **hình th
 - **Không có danh sách nào, 4 bài:** 3, 4, 5, 11. Kết quả nằm luôn trong mạch kể.
 
 Danh sách đóng góp vì vậy là thói quen, không phải bắt buộc.
-
-## Mỗi đoạn làm một việc
-
-| Đoạn | Người đọc hỏi | Câu cuối đoạn nên |
-|---|---|---|
-| 1 | Chuyện gì, sao tôi phải quan tâm? | hé ra vấn đề |
-| 2 | Vấn đề cụ thể là gì? | thành câu hỏi nghiên cứu |
-| 3 | Sao người khác chưa giải được? | chỉ ra điều còn thiếu |
-| 4 | Ý tưởng của bạn là gì? | gợi ra kết quả |
-| 5 | Có hiệu quả không, vì sao? | nối sang ý nghĩa |
-| 6 | Tóm lại đóng góp gì? | trỏ tới các mục |
-
-**Phép thử:** chép riêng câu đầu của mỗi đoạn ra một trang. Nếu đọc liền vẫn thành câu chuyện, intro đã có xương sống.
 
 ## Danh sách đóng góp
 

@@ -8,7 +8,7 @@ Mỗi bài dưới đây cho bạn **dữ kiện** và **khung**. Việc của b
 
 Chữ bạn gõ chỉ lưu trong trình duyệt này, không gửi đi đâu.
 
-Ba khung nằm ở trang [Khuôn abstract](../nghe-thuat/abstract.md#khung-ien). Không phải bài nào cũng vừa khung, nên thử thách chia làm ba mức:
+Ba khung nằm ở trang [Khuôn abstract](../nghe-thuat/abstract.md#khung-ien). Xong phần này, thử tiếp [viết lại 13 introduction](thu-thach-intro.md). Không phải bài nào cũng vừa khung, nên thử thách chia làm ba mức:
 
 | Mức | Bài |
 |---|---|

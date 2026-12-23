@@ -22,7 +22,8 @@ Không phải vì câu ngắn. Trung bình mỗi câu trong intro của 13 bài 
 | Chọn từ cho đúng | [Từ vựng](luyen-viet/tu-vung.md) |
 | Tránh lỗi dịch từ tiếng Việt | [Lỗi hay gặp](luyen-viet/loi-thuong-gap.md) |
 | Luyện tập | [Bài tập có đáp án](luyen-viet/bai-tap.md) |
-| Tự viết lại abstract của 13 bài | [Thử thách](luyen-viet/thu-thach.md) |
+| Tự viết lại abstract của 13 bài | [Thử thách abstract](luyen-viet/thu-thach.md) |
+| Tự viết lại introduction của 13 bài | [Thử thách introduction](luyen-viet/thu-thach-intro.md) |
 | Sửa bản nháp đã có | [Quy trình và checklist](thuc-hanh.md) |
 
 ## 13 paper
